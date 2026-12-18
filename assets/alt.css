@@ -198,3 +198,6 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-table td:not(:first-child), .cmp-table th:not(:first-child) { text-align: right; white-space: nowrap; }
 .cmp-tip { position: absolute; z-index: 20; background: #2a2730; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 13px; pointer-events: none; }
 @media (max-width: 860px) { #cmp-rows { grid-template-columns: 1fr; } }
+
+/* beta or test build older than the stable release */
+.older { color: #e8b04a; font-size: 14px; }

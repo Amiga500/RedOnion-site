@@ -92,12 +92,33 @@
     set(prefix + "-date", "See the GitHub releases page for the current version.");
   }
 
+  // A beta or test build published before the current stable release is
+  // older than it: its card says so and loses its download button.
+  function olderThanStable(prefix, release, stable) {
+    if (!release || !stable) return;
+    if (new Date(release.published_at) >= new Date(stable.published_at)) return;
+    var el = document.getElementById(prefix + "-older");
+    if (!el) return;
+    el.textContent = "Older than the current stable release (" + version(stable) +
+      "): download the stable release above.";
+    el.hidden = false;
+    // no download button for an outdated build
+    var btn = document.getElementById(prefix + "-link");
+    if (btn) btn.hidden = true;
+  }
+
   // Stable: the newest normal release. Beta: the newest pre-release.
-  releases(MAIN).then(function (list) {
+  var mainList = releases(MAIN);
+  var stableRelease = mainList.then(function (list) {
+    return list.filter(function (r) { return !r.prerelease; })[0];
+  });
+
+  mainList.then(function (list) {
     var stable = list.filter(function (r) { return !r.prerelease; })[0];
     var beta = list.filter(function (r) { return r.prerelease; })[0];
     if (stable) fill("stable", stable);
     if (beta) fill("beta", beta);
+    olderThanStable("beta", beta, stable);
     set("total-main", number(total(list)));
   }).catch(function () {
     unavailable("stable");
@@ -107,6 +128,7 @@
   releases(TESTERS).then(function (list) {
     if (list[0]) fill("testers", list[0]);
     set("total-testers", number(total(list)));
+    stableRelease.then(function (stable) { olderThanStable("testers", list[0], stable); }, function () {});
   }).catch(function () { unavailable("testers"); });
 
   releases(CORES).then(function (list) {
