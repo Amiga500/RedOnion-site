@@ -204,8 +204,11 @@ footer a:hover { color: var(--text); }
 .site-header nav { margin-left: auto; margin-right: 22px; }
 @media (max-width: 860px) {
   .site-header .wrap { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
-  .site-header nav { order: 3; width: 100%; margin: 6px 0 0; overflow-x: auto; }
-  nav ul { gap: 16px; white-space: nowrap; }
+  /* the menu wraps onto more rows instead of scrolling sideways; the
+     header then scrolls away with the page, so it does not fill a phone screen */
+  .site-header { position: static; }
+  .site-header nav { order: 3; width: 100%; margin: 6px 0 0; }
+  nav ul { flex-wrap: wrap; gap: 6px 16px; white-space: nowrap; }
 }
 
 .cards.two { grid-template-columns: 1fr 1fr; }
@@ -241,6 +244,6 @@ ul.recent a { color: var(--text); }
 @media (max-width: 520px) { .hero-shots img { max-width: 100%; width: 100%; } .hero-shots img:nth-child(2) { transform: none; } }
 
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-@media (max-width: 860px) { html { scroll-padding-top: 112px; } }
+@media (max-width: 860px) { html { scroll-padding-top: 12px; } }
 .theme:hover { text-decoration: none; border-color: var(--accent-hi); }
 [hidden] { display: none !important; }
