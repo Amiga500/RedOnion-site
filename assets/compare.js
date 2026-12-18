@@ -2,13 +2,14 @@
 // ("At a glance"): measured on a Miyoo Mini+ or a PC, or counted in the
 // code of both projects; the boot and game cache rows are robcodedev's figures
 // (boot: Onion 4.4.0 beta against RedOnion 4.6.1 tester 7 on the same
-// device; game cache: Open MainUI against the stock MainUI). Each row has its own scale.
+// device; game cache and idle CPU: Open MainUI against the stock MainUI). Each row has its own scale.
 (function () {
   "use strict";
 
   var ROWS = [
     { label: "Boot to the main menu, from the green LED (same device, by robcodedev)", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower" },
     { label: "From the boot logo to the main menu (same device, by robcodedev)", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower" },
+    { label: "CPU use while idle in the menus (Open MainUI, figures by robcodedev)", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
     { label: "Rebuilding the game cache (Open MainUI, figures by robcodedev)", onion: 300, red: 1, show: ["~300 s", "~1 s"], better: "lower" },
     { label: "Processes started to launch a game", onion: 25, red: 2, show: ["~25", "~2"], better: "lower" },
     { label: "SD card writes per volume step", onion: 14, red: 1, show: ["~14", "1"], better: "lower" },
