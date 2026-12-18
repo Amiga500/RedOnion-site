@@ -172,3 +172,29 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 @media (max-width: 520px) { .foot { grid-template-columns: 1fr 1fr; } }
 .devices-list .dev-img { width: 62px; height: 65px; flex: none; object-fit: contain; filter: drop-shadow(0 4px 8px rgba(0,0,0,.45)); }
 #development p.sub { max-width: 880px; line-height: 1.6; }
+
+/* RedOnion and Onion comparison */
+.cmp { --c-onion: #4f86c6; --c-red: #e0507a; }
+.cmp-legend { display: flex; gap: 20px; font-size: 14px; color: var(--text); margin-bottom: 8px; }
+.cmp-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+.sw.onion { background: var(--c-onion); }
+.sw.red { background: var(--c-red); }
+#cmp-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 36px; }
+.cmp-row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.cmp-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.cmp-label { font-weight: 600; font-size: 15px; }
+.cmp-better { color: var(--dim); font-size: 13px; white-space: nowrap; }
+.cmp-line { display: flex; align-items: center; gap: 10px; margin: 4px 0; outline: none; }
+.cmp-line:focus-visible { box-shadow: 0 0 0 2px var(--accent-hi); border-radius: 4px; }
+.cmp-track { flex: 1; height: 14px; }
+.cmp-bar { height: 14px; border-radius: 0 4px 4px 0; }
+.cmp-bar.onion { background: var(--c-onion); }
+.cmp-bar.red { background: var(--c-red); }
+.cmp-val { width: 78px; flex: none; font-size: 14px; color: var(--text); font-variant-numeric: tabular-nums; }
+.cmp-table { margin-top: 14px; color: var(--dim); font-size: 14px; }
+.cmp-table summary { cursor: pointer; color: var(--accent-hi); }
+.cmp-table table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+.cmp-table th, .cmp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.cmp-table td:not(:first-child), .cmp-table th:not(:first-child) { text-align: right; white-space: nowrap; }
+.cmp-tip { position: absolute; z-index: 20; background: #2a2730; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 13px; pointer-events: none; }
+@media (max-width: 860px) { #cmp-rows { grid-template-columns: 1fr; } }

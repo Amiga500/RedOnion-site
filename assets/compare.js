@@ -1,0 +1,72 @@
+// RedOnion and Onion side by side. Figures from docs/TECHNICAL.md
+// ("At a glance"): measured on a Miyoo Mini+ or a PC, or counted in the
+// code of both projects. Each row has its own scale.
+(function () {
+  "use strict";
+
+  var ROWS = [
+    { label: "Processes started to launch a game", onion: 25, red: 2, show: ["~25", "~2"], better: "lower" },
+    { label: "SD card writes per volume step", onion: 14, red: 1, show: ["~14", "1"], better: "lower" },
+    { label: "Processes for the blue-light check, every 15 s", onion: 20, red: 0, show: ["~20", "0"], better: "lower" },
+    { label: "Memory leaked per MainUI cache lookup", onion: 570, red: 0, show: ["~570 KB", "0"], better: "lower" },
+    { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
+    { label: "Automated tests", onion: 1, red: 2450, show: ["1", "2,450"], better: "higher" }
+  ];
+
+  var rows = document.getElementById("cmp-rows");
+  var tbody = document.querySelector("#cmp-table tbody");
+  var tip = document.getElementById("cmp-tip");
+  if (!rows) return;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function bar(kind, value, max, shown, row) {
+    var line = el("div", "cmp-line");
+    var track = el("div", "cmp-track");
+    var b = el("div", "cmp-bar " + kind);
+    b.style.width = (value > 0 ? Math.max(1.5, value / max * 100) : 0) + "%";
+    track.appendChild(b);
+    line.appendChild(track);
+    line.appendChild(el("span", "cmp-val", shown));
+    var name = kind === "red" ? "RedOnion" : "Onion";
+    line.tabIndex = 0;
+    line.setAttribute("aria-label", row.label + ", " + name + ": " + shown);
+    function show(ev) {
+      tip.textContent = name + ": " + shown + " (" + row.better + " is better)";
+      tip.hidden = false;
+      var r = line.getBoundingClientRect();
+      tip.style.left = (r.left + window.scrollX + 8) + "px";
+      tip.style.top = (r.top + window.scrollY - 34) + "px";
+    }
+    line.addEventListener("mouseenter", show);
+    line.addEventListener("focus", show);
+    line.addEventListener("mouseleave", function () { tip.hidden = true; });
+    line.addEventListener("blur", function () { tip.hidden = true; });
+    return line;
+  }
+
+  ROWS.forEach(function (r) {
+    var max = Math.max(r.onion, r.red);
+    var item = el("div", "cmp-row");
+    var head = el("div", "cmp-head");
+    head.appendChild(el("span", "cmp-label", r.label));
+    head.appendChild(el("span", "cmp-better", r.better + " is better"));
+    item.appendChild(head);
+    item.appendChild(bar("onion", r.onion, max, r.show[0], r));
+    item.appendChild(bar("red", r.red, max, r.show[1], r));
+    rows.appendChild(item);
+
+    if (tbody) {
+      var tr = el("tr");
+      tr.appendChild(el("td", "", r.label + " (" + r.better + " is better)"));
+      tr.appendChild(el("td", "", r.show[0]));
+      tr.appendChild(el("td", "", r.show[1]));
+      tbody.appendChild(tr);
+    }
+  });
+})();
