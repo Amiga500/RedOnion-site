@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedOnion: custom firmware for the Miyoo Mini family</title>
+<meta name="description" content="RedOnion is an independent fork of Onion for the Miyoo Mini, Mini v4, Mini+ and Mini Flip, with fixes, performance improvements and new features tested on real hardware.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/alt.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/favicon.png" alt=""><span><b>Red</b>Onion</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html#download">Download</a></li><li><a href="index.html#downloads">Channels</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="install.html">Install</a></li>
+        <li><a href="themes.html">Themes</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#development">Development</a></li>
+        <li><a href="index.html#support">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn donate" href="index.html#support">Donate</a>
+  </div>
+</header>
+
+<main>
+  <div class="alt-top wrap">
+    <div class="alt-left">
+      <div class="alt-brand">
+        <img src="assets/img/mark.png" alt="">
+        <div>
+          <h1><span>Red</span>Onion</h1>
+          <p class="tagline">Custom firmware for the Miyoo Mini family.</p>
+        </div>
+      </div>
+      <hr class="rule">
+      <p class="lead">An independent fork of Onion. It keeps Onion's menus, themes, emulators and folder layout, and adds fixes, performance improvements and new features developed and tested on real hardware.</p>
+
+      <div class="panel">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Supported devices</h2>
+        <ul class="devices-list">
+          <li><div><b>Miyoo Mini</b><span>The original model, v2 and v3.</span></div></li>
+          <li><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
+          <li><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
+          <li><div><b>Miyoo Mini Flip</b><span>Clamshell model.</span></div></li>
+        </ul>
+        <p class="panel-foot">Games, saves, BIOS files and themes from Onion work without changes.</p>
+      </div>
+    </div>
+
+    <div class="alt-right">
+      <div class="panel" id="download">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>Latest release</h2>
+        <p class="rel-name">RedOnion <span id="stable-version"></span></p>
+        <p class="rel-date" id="stable-date">&nbsp;</p>
+        <hr>
+        <p class="rel-what"><b>Download (SD card ZIP)</b><br><span>For new installations and manual updates.</span></p>
+        <a class="big-dl" id="stable-zip" href="https://github.com/Amiga500/Onion/releases/latest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+          <span><b>Download RedOnion</b><small id="stable-meta">ZIP</small></span>
+        </a>
+        <div class="ota">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>
+          <div><b>OTA updates</b><span>Already on RedOnion? Update over Wi-Fi from the OTA application.</span></div>
+          <a class="btn small" href="install.html">How it works</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6zM14 2v6h6"/></svg>Installation</h2>
+        <ol class="steps">
+          <li><b>Back up your SD card</b><span>Recommended before any change: at least <code>Roms</code>, <code>Saves</code> and <code>BIOS</code>.</span></li>
+          <li><b>Copy RedOnion to the card</b><span>Already on Onion? Extract the ZIP onto the card and replace the files. Games, saves and settings stay.</span></li>
+          <li><b>Boot and play</b><span>Insert the card and power on the device. The installer updates the system.</span></li>
+        </ol>
+        <a class="panel-foot link" href="install.html">New SD card or clean install: full guide</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relbar wrap">
+    <span>All releases, release notes and previous versions are on GitHub.</span>
+    <a class="btn" href="https://github.com/Amiga500/Onion/releases">View GitHub releases</a>
+  </div>
+
+  <div class="quick wrap">
+    <a href="https://github.com/Amiga500/Onion/releases/latest">Stable</a>
+    <a href="https://github.com/Amiga500/Onion/releases">Beta</a>
+    <a href="https://github.com/Amiga500/RedOnion-testers/releases">Testers</a>
+    <a href="install.html#testers">Enable testers</a>
+    <a href="themes.html">Themes</a>
+    <a href="https://github.com/Amiga500/RedOnion-cores/releases">Cores</a>
+    <a href="https://github.com/Amiga500/Onion/issues">Issues</a>
+    <a href="https://github.com/Amiga500/Onion/pulls">Pull requests</a>
+    <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>
+    <a href="https://ko-fi.com/redonion">Ko-fi</a>
+    <a href="https://www.paypal.com/donate/?hosted_button_id=8AYM4PQA2R7MY">PayPal</a>
+  </div>
+
+  <section id="downloads">
+    <div class="wrap">
+      <h2>Other channels</h2>
+      <p class="sub">Public betas and test builds come before the stable release. The OTA application installs them over Wi-Fi.</p>
+      <div class="cards">
+        <div class="card channel">
+          <span class="tag beta">Beta</span>
+          <h3 id="beta-version">Public beta</h3>
+          <p><span id="beta-date">New features before the stable release.</span><br><span class="count" id="beta-count">&nbsp;</span></p>
+          <p id="beta-note">Public betas, for users who want new features first and can report problems.</p>
+          <a class="btn" id="beta-link" href="https://github.com/Amiga500/Onion/releases">Download</a>
+        </div>
+        <div class="card channel">
+          <span class="tag testers">Testers</span>
+          <h3 id="testers-version">Test builds</h3>
+          <p><span id="testers-date">Early builds for testing.</span><br><span class="count" id="testers-count">&nbsp;</span></p>
+          <p>Early builds that may contain bugs. <a href="install.html#testers">How to enable the testers channel</a>.</p>
+          <a class="btn" id="testers-link" href="https://github.com/Amiga500/RedOnion-testers/releases">Download</a>
+        </div>
+        <div class="card channel">
+          <span class="tag cores">Cores</span>
+          <h3>RetroArch cores</h3>
+          <p><span id="cores-date">Test builds of cores.</span></p>
+          <p>Test builds of RetroArch cores, not yet verified on every device.</p>
+          <a class="btn" id="cores-link" href="https://github.com/Amiga500/RedOnion-cores/releases">Download</a>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div><b id="total-main">&ndash;</b><span>RedOnion downloads</span></div>
+        <div><b id="total-testers">&ndash;</b><span>test build downloads</span></div>
+        <div><b id="total-cores">&ndash;</b><span>core package downloads</span></div>
+        <div><b id="total-themes">&ndash;</b><span><a href="themes.html">themes</a> in the repository</span></div>
+      </div>
+      <p class="fine">Counts from GitHub, including updates installed through the OTA application.</p>
+    </div>
+  </section>
+
+  <section id="development">
+    <div class="wrap">
+      <h2>Development</h2>
+      <p class="sub">RedOnion is developed by a small team of developers and testers with long experience in software development, embedded systems, custom firmware and ARM cross-compilation. The code combines hand-written, AI-assisted and AI-generated work; every change is reviewed, covered by automated tests where possible and tested on real Miyoo hardware before release. More in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/DEVELOPMENT.md">development philosophy</a>. Below: open bug reports and pull requests on GitHub.</p>
+      <div class="cards">
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/Amiga500/Onion/issues"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 0 1 4 4v3a4 4 0 0 1-8 0v-3a4 4 0 0 1 4-4zM12 8V5M9 5l1.5 2M15 5l-1.5 2M8 12H4M20 12h-4M8 16l-3 2M16 16l3 2"/></svg>Open issues</a><span class="big" id="open-issues">&ndash;</span></h3>
+          <ul class="recent" id="issues-list"></ul>
+          <a class="more" href="https://github.com/Amiga500/Onion/issues">All open issues</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/Amiga500/Onion/pulls"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9v6M18 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>Open pull requests</a><span class="big" id="open-pulls">&ndash;</span></h3>
+          <ul class="recent" id="pulls-list"></ul>
+          <a class="more" href="https://github.com/Amiga500/Onion/pulls">All open pull requests</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/Amiga500/Onion"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>Contribute</a></h3>
+          <p>Bug reports with the device model, the RedOnion version and the steps to reproduce help the most.</p>
+          <ul class="recent">
+            <li><a href="https://github.com/Amiga500/Onion/issues/new">Report a bug</a></li>
+            <li><a href="https://github.com/Amiga500/Onion/pulls">Open a pull request</a></li>
+            <li><a href="install.html#testers">Become a tester</a></li>
+            <li><a href="https://www.reddit.com/r/RedOnionOfficial/">Ask on Reddit</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="sub">15 accent colours and 7 theme styles, all changed from Tweaks.</p>
+      <div class="shots">
+        <figure><img src="assets/img/main-menu-blue.png" alt="Main menu with the blue accent" width="640" height="480" loading="lazy"><figcaption>Main menu, blue accent</figcaption></figure>
+        <figure><img src="assets/img/main-menu-dark.png" alt="Main menu in the Dark style" width="640" height="480" loading="lazy"><figcaption>Main menu, Dark style</figcaption></figure>
+        <figure><img src="assets/img/games-carousel-gold.png" alt="Console carousel with the gold accent" width="640" height="480" loading="lazy"><figcaption>Console carousel</figcaption></figure>
+        <figure><img src="assets/img/games-grid-purple-ms-dos.png" alt="Console grid with the purple accent" width="640" height="480" loading="lazy"><figcaption>Console grid</figcaption></figure>
+        <figure><img src="assets/img/games-list-fuchsia.png" alt="Console list with console pictures and the fuchsia accent" width="640" height="480" loading="lazy"><figcaption>Console list with pictures</figcaption></figure>
+        <figure><img src="assets/img/search-red.png" alt="Search keyboard with the red accent" width="640" height="480" loading="lazy"><figcaption>Search</figcaption></figure>
+        <figure><img src="assets/img/main-menu-gradient.png" alt="Main menu in the Gradient style" width="640" height="480" loading="lazy"><figcaption>Main menu, Gradient style</figcaption></figure>
+        <figure><img src="assets/img/look-and-feel-red.png" alt="Accent colour and theme style settings with the red accent" width="640" height="480" loading="lazy"><figcaption>Look and feel in Tweaks</figcaption></figure>
+        <figure><img src="assets/img/apps-blue.png" alt="Apps list with the blue accent" width="640" height="480" loading="lazy"><figcaption>Apps</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Features</h2>
+      <p class="sub">Everything Onion does, with the following additions.</p>
+      <div class="cards">
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>User interface</span></h3>
+          <ul>
+            <li>Open MainUI, an open-source launcher by robcodedev, in place of Miyoo's closed-source MainUI.</li>
+            <li>Console views as a carousel, grid or list, with video previews in the game lists.</li>
+            <li>Game Info menu with box art, screenshots, maps, walkthroughs and PDF manuals.</li>
+            <li>Selectable accent colours and theme styles.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Performance and reliability</span></h3>
+          <ul>
+            <li>Faster game launches, menus, sleep, volume control and GameSwitcher.</li>
+            <li>Lower CPU use while the launcher is idle.</li>
+            <li>Settings, key mapping, recent games and play history written safely and recovered after a power loss.</li>
+            <li>Fixes for crashes, memory leaks, lost settings and clock errors inherited from Onion.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.5 1.7L15 14H9l-1.5 1.7A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 13h.01"/></svg>Games and updates</span></h3>
+          <ul>
+            <li>GameSwitcher previews, Save and Load for Neo Geo, arcade, PS1 and large GBA games.</li>
+            <li>Additional cores and emulators.</li>
+            <li>Updates over Wi-Fi through the OTA application, with a stable and a beta channel.</li>
+            <li>More than 2,000 automated tests run before every release, plus testing on real hardware.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="sub">All RedOnion projects are on GitHub.</p>
+      <div class="cards">
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/Amiga500/Onion"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10"/></svg>RedOnion</a></h3>
+          <p>Source code, releases, release notes and issue tracker.</p>
+          <a class="more" href="https://github.com/Amiga500/Onion">github.com/Amiga500/Onion</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="themes.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-2 0-1.4 1-2 2.2-2H18a3 3 0 0 0 3-3c0-6-4-11-9-11z"/></svg>Themes</a></h3>
+          <p>Themes for RedOnion. Authors can submit their themes with a pull request.</p>
+          <a class="more" href="themes.html">Browse the themes</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/Amiga500/RedOnion-testers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6l-5 10a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V2"/></svg>Test builds</a></h3>
+          <p>Early builds for testers, published before a beta or stable release. They may contain bugs: use them only to help with testing and report what you find.</p>
+          <a class="more" href="https://github.com/Amiga500/RedOnion-testers">github.com/Amiga500/RedOnion-testers</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="https://github.com/robcodedev/onionos-mainui-opensource"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Open MainUI</a></h3>
+          <p>The open-source launcher used by RedOnion, developed by robcodedev.</p>
+          <a class="more" href="https://github.com/robcodedev/onionos-mainui-opensource">robcodedev/onionos-mainui-opensource</a>
+        </div>
+        <div class="card">
+          <h3 class="label"><a href="https://www.reddit.com/r/RedOnionOfficial/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg>Community</a></h3>
+          <p>News, help and discussion.</p>
+          <a class="more" href="https://www.reddit.com/r/RedOnionOfficial/">r/RedOnionOfficial on Reddit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="wrap center">
+      <h2>Support the project</h2>
+      <p class="sub">If you appreciate the project and would like to support its continued development, donations are welcome.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://ko-fi.com/redonion">Ko-fi</a>
+        <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=8AYM4PQA2R7MY">PayPal</a>
+        <a class="btn" href="https://github.com/Amiga500/Onion/issues">Report an issue</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about">
+      <a class="brand" href="index.html"><img src="assets/img/favicon.png" alt=""><span><b>Red</b>Onion</span></a>
+      <p>RedOnion is released under the GPL-3.0 licence and provided "as is", without warranty. No games or BIOS files are included.</p>
+      <p>RedOnion is not an official Onion release and is not affiliated with the Onion team or Miyoo.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Project</h4>
+      <a href="https://github.com/Amiga500/Onion">Source code</a>
+      <a href="https://github.com/Amiga500/Onion/releases">Releases</a>
+      <a href="https://github.com/Amiga500/RedOnion-testers/releases">Test builds</a>
+      <a href="https://github.com/Amiga500/RedOnion-cores/releases">Cores</a>
+      <a href="themes.html">Themes</a>
+    </div>
+    <div class="foot-col">
+      <h4>Community</h4>
+      <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>
+      <a href="https://github.com/Amiga500/Onion/issues">Issues</a>
+      <a href="https://ko-fi.com/redonion">Ko-fi</a>
+      <a href="https://www.paypal.com/donate/?hosted_button_id=8AYM4PQA2R7MY">PayPal</a>
+    </div>
+    <div class="foot-col">
+      <h4>Onion</h4>
+      <a href="https://github.com/robcodedev/onionos-mainui-opensource">Open MainUI</a>
+      <a href="https://github.com/OnionUI/Onion">Onion</a>
+      <a href="https://onionui.github.io/docs">Onion documentation</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

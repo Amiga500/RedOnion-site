@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install RedOnion</title>
+<meta name="description" content="How to install RedOnion on a Miyoo Mini, Mini v4, Mini+ or Mini Flip, and how to update it.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/alt.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/favicon.png" alt=""><span><b>Red</b>Onion</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html#download">Download</a></li><li><a href="index.html#downloads">Channels</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="install.html" aria-current="page">Install</a></li>
+        <li><a href="themes.html">Themes</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#development">Development</a></li>
+        <li><a href="index.html#support">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn donate" href="index.html#support">Donate</a>
+  </div>
+</header>
+
+<div class="page-head wrap">
+  <img src="assets/img/mark.png" alt="">
+  <div>
+    <h1>Install RedOnion</h1>
+    <hr class="rule">
+  </div>
+</div>
+<main class="wrap page-alt">
+  <p class="lead">RedOnion runs on the Miyoo Mini, Mini v4, Mini+ and Mini Flip. Games, saves, BIOS files and themes from Onion work without changes.</p>
+
+  <div class="notice"><b>Important:</b> always back up your SD card before installing or updating.</div>
+
+  <div class="panel wide">
+    <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Before you start</h2>
+    <ul class="dim plain">
+      <li><b>The release ZIP</b> holds seven folders: <code>.tmp_update</code>, <code>BIOS</code>, <code>Media</code>, <code>miyoo</code>, <code>miyoo354</code>, <code>RetroArch</code> and <code>Themes</code>. Extract the ZIP and copy all seven to the root of the card; do not copy the ZIP itself.</li>
+      <li><b><code>.tmp_update</code> starts with a dot</b>, so it is hidden on some systems. Show hidden files before copying (on a Mac, Command+Shift+. in Finder). Despite its name it must stay on the card: RedOnion runs from it.</li>
+      <li><b>Use a good SD card</b> from a known brand, such as SanDisk or Samsung. The card supplied with the device is slow and can lose data.</li>
+      <li><b>Firmware:</b> if the installer shows a firmware notice and stops, update the device firmware first, as described in the <a href="https://onionui.github.io/docs/installation">Onion installation guide</a>.</li>
+    </ul>
+  </div>
+
+  <div class="grid2">
+    <div class="col">
+      <div class="panel">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>Switching from Onion or updating by hand</h2>
+        <ol class="steps">
+          <li><b>Back up your SD card</b><span>Recommended before any change: at least the <code>Roms</code>, <code>Saves</code> and <code>BIOS</code> folders.</span></li>
+          <li><b>Download the latest release</b><span>From the <a href="https://github.com/Amiga500/Onion/releases/latest">Releases page</a>, or with the button on the <a href="index.html">home page</a>.</span></li>
+          <li><b>Copy it to the card</b><span>Copy the seven folders onto the card and replace the existing files. Windows: answer Yes to replace. Mac: choose Merge for folders and Replace for files. Linux: <code>cp -r extracted-folder/. /path/to/card</code> (the <code>/.</code> also copies <code>.tmp_update</code>). Games, saves, BIOS files, themes and settings stay.</span></li>
+          <li><b>Boot</b><span>Insert the card and power on the device. The installer updates the system and keeps your settings. Hold MENU while it starts to choose between Update, Reinstall (reset settings) and Update OS/RetroArch only.</span></li>
+        </ol>
+        <p class="panel-foot">This is also how to update a model without Wi-Fi.</p>
+      </div>
+
+      <div class="panel">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6zM14 2v6h6"/></svg>New SD card or clean install</h2>
+        <ol class="steps">
+          <li><b>Back up your SD card</b><span>At least the <code>Roms</code>, <code>Saves</code>, <code>BIOS</code> and <code>Screenshots</code> folders, and the themes you added in <code>Themes</code>.</span></li>
+          <li><b>Format the card as FAT32</b><span>Not exFAT. Windows: cards up to 32 GB with the built-in format; larger cards with <a href="https://rufus.ie">Rufus</a> (Boot selection: Non bootable, Partition scheme: MBR, File system: Large FAT32, Cluster size: 32 KB). Mac: Disk Utility, select the card itself, Erase, format MS-DOS (FAT), scheme Master Boot Record. More details in the <a href="https://onionui.github.io/docs/installation/fresh#format-your-sd-card-as-fat32-not-exfat">Onion formatting guide</a>.</span></li>
+          <li><b>Copy RedOnion</b><span>Copy the seven folders of the release onto the empty card, then copy back your folders and themes.</span></li>
+          <li><b>Boot and play</b><span>Insert the card and power on the device. The installer does the rest. ROMs go in the matching folder under <code>Roms</code>, BIOS files in <code>BIOS</code>.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="panel">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>Updates</h2>
+        <p class="dim">On the Mini+ and Mini Flip, later versions are installed through the OTA application, over Wi-Fi. On the other models, or without Wi-Fi, copy the new release onto the card as described on the left. The <b>stable</b> channel receives tested releases; the <b>beta</b> channel receives public betas first.</p>
+      </div>
+
+      <div class="panel" id="testers">
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6l-5 10a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V2"/></svg>Testers channel</h2>
+        <p class="dim">Test builds come before a beta or stable release. They can contain bugs, so use them only if you want to help with testing and report what you find.</p>
+        <ol class="steps">
+          <li><b>Open the card on a computer</b><span>Turn the device off and put the SD card in a computer.</span></li>
+          <li><b>Find the config folder</b><span>Open <code>.tmp_update</code>, then <code>config</code>. The folder starts with a dot, so it may be hidden: show hidden files in your file manager.</span></li>
+          <li><b>Create the file</b><span>An empty file named <code>.otaTesters</code>, with no extension: <code>.tmp_update/config/.otaTesters</code>.</span></li>
+          <li><b>Choose the channel</b><span>Put the card back, turn the device on and open the OTA application: the channel list now includes <b>testers</b>.</span></li>
+        </ol>
+        <p class="panel-foot">To leave it, delete the file and choose stable or beta in the OTA application. Test builds are also on <a href="https://github.com/Amiga500/RedOnion-testers/releases">RedOnion-testers</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="panel">
+      <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-2 0-1.4 1-2 2.2-2H18a3 3 0 0 0 3-3c0-6-4-11-9-11z"/></svg>Themes</h2>
+      <p class="dim">Themes already on your card stay when you update. More themes are on the <a href="themes.html">themes page</a>.</p>
+    </div>
+    <div class="panel">
+      <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18v.5"/></svg>Disclaimer</h2>
+      <ul class="dim plain">
+        <li>RedOnion is provided "as is", without warranty, as stated in sections 15 and 16 of the GPL-3.0 licence. The authors and contributors are not responsible for damage to devices, SD cards, batteries or data.</li>
+        <li>Overclocking, undervolting and similar settings run the hardware outside its default limits and may cause instability, data corruption, overheating, faster battery wear or permanent damage. They are used at your own risk.</li>
+        <li>No games or BIOS files are included. Users are responsible for the content on their devices and for complying with local laws.</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-about">
+      <a class="brand" href="index.html"><img src="assets/img/favicon.png" alt=""><span><b>Red</b>Onion</span></a>
+      <p>RedOnion is released under the GPL-3.0 licence and provided "as is", without warranty. No games or BIOS files are included.</p>
+      <p>RedOnion is not an official Onion release and is not affiliated with the Onion team or Miyoo.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Project</h4>
+      <a href="https://github.com/Amiga500/Onion">Source code</a>
+      <a href="https://github.com/Amiga500/Onion/releases">Releases</a>
+      <a href="https://github.com/Amiga500/RedOnion-testers/releases">Test builds</a>
+      <a href="https://github.com/Amiga500/RedOnion-cores/releases">Cores</a>
+      <a href="themes.html">Themes</a>
+    </div>
+    <div class="foot-col">
+      <h4>Community</h4>
+      <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>
+      <a href="https://github.com/Amiga500/Onion/issues">Issues</a>
+      <a href="https://ko-fi.com/redonion">Ko-fi</a>
+      <a href="https://www.paypal.com/donate/?hosted_button_id=8AYM4PQA2R7MY">PayPal</a>
+    </div>
+    <div class="foot-col">
+      <h4>Onion</h4>
+      <a href="https://github.com/robcodedev/onionos-mainui-opensource">Open MainUI</a>
+      <a href="https://github.com/OnionUI/Onion">Onion</a>
+      <a href="https://onionui.github.io/docs">Onion documentation</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
