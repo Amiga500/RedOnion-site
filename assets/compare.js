@@ -2,7 +2,9 @@
 // ("At a glance"): measured on a Miyoo Mini+ or a PC, or counted in the
 // code of both projects; the boot and game cache rows are robcodedev's figures
 // (boot: Onion 4.4.0 beta against RedOnion 4.6.1 tester 7 on the same
-// device; game cache and idle CPU: Open MainUI against the stock MainUI). Each row has its own scale.
+// device; game cache and idle CPU: Open MainUI against the stock MainUI).
+// Automated tests: 4.6.1 Tester 7, 2,625 C unit tests and 509 shell
+// script tests, all passing. Each row has its own scale.
 (function () {
   "use strict";
 
@@ -16,7 +18,7 @@
     { label: "Processes for the blue-light check, every 15 s", onion: 20, red: 0, show: ["~20", "0"], better: "lower" },
     { label: "Memory leaked per MainUI cache lookup", onion: 570, red: 0, show: ["~570 KB", "0"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
-    { label: "Automated tests", onion: 1, red: 2450, show: ["1", "2,450"], better: "higher" }
+    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 3134, show: ["1", "3,134"], better: "higher" }
   ];
 
   var rows = document.getElementById("cmp-rows");
