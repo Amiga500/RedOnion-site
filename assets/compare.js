@@ -29,7 +29,8 @@
     var line = el("div", "cmp-line");
     var track = el("div", "cmp-track");
     var b = el("div", "cmp-bar " + kind);
-    b.style.width = (value > 0 ? Math.max(1.5, value / max * 100) : 0) + "%";
+    // A zero still shows a short bar, so the row does not look empty (Rob)
+    b.style.width = value > 0 ? Math.max(1.5, value / max * 100) + "%" : "5px";
     track.appendChild(b);
     line.appendChild(track);
     line.appendChild(el("span", "cmp-val", shown));
