@@ -119,6 +119,8 @@ section p.sub { color: var(--dim); margin: 0 0 26px; }
 .page ol, .page ul { padding-left: 22px; }
 .page li { margin: 6px 0; }
 code {
+  /* long paths break instead of widening their box on narrow screens */
+  overflow-wrap: anywhere;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 5px;

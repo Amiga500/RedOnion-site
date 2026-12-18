@@ -93,7 +93,7 @@
   }
 
   // A beta or test build published before the current stable release is
-  // older than it: its card says so and loses its download button.
+  // older than it: its card says so and its download button is disabled.
   function olderThanStable(prefix, release, stable) {
     if (!release || !stable) return;
     if (new Date(release.published_at) >= new Date(stable.published_at)) return;
@@ -102,9 +102,13 @@
     el.textContent = "Older than the current stable release (" + version(stable) +
       "): download the stable release above.";
     el.hidden = false;
-    // no download button for an outdated build
+    // the download button stays in place, greyed out and not clickable
     var btn = document.getElementById(prefix + "-link");
-    if (btn) btn.hidden = true;
+    if (btn) {
+      btn.removeAttribute("href");
+      btn.setAttribute("aria-disabled", "true");
+      btn.classList.add("disabled");
+    }
   }
 
   // Stable: the newest normal release. Beta: the newest pre-release.
