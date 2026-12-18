@@ -1,10 +1,12 @@
 // RedOnion and Onion side by side. Figures from docs/TECHNICAL.md
 // ("At a glance"): measured on a Miyoo Mini+ or a PC, or counted in the
-// code of both projects. Each row has its own scale.
+// code of both projects; the game cache row is robcodedev's figure for
+// Open MainUI against the stock MainUI. Each row has its own scale.
 (function () {
   "use strict";
 
   var ROWS = [
+    { label: "Rebuilding the game cache (Open MainUI, figures by robcodedev)", onion: 300, red: 1, show: ["~300 s", "~1 s"], better: "lower" },
     { label: "Processes started to launch a game", onion: 25, red: 2, show: ["~25", "~2"], better: "lower" },
     { label: "SD card writes per volume step", onion: 14, red: 1, show: ["~14", "1"], better: "lower" },
     { label: "Processes for the blue-light check, every 15 s", onion: 20, red: 0, show: ["~20", "0"], better: "lower" },
