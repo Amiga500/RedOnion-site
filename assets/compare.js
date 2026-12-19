@@ -1,24 +1,31 @@
-// RedOnion and Onion side by side. Figures from docs/TECHNICAL.md
-// ("At a glance"): measured on a Miyoo Mini+ or a PC, or counted in the
-// code of both projects; the boot and game cache rows are robcodedev's figures
+// RedOnion and Onion side by side. Checked again 18/12/2026: blue-light
+// check (upstream blue_light.sh through system(): 49 PIDs) and launch
+// parsing (upstream launch_game up to the services kill: 35 PIDs; RedOnion
+// tester 7: 11) counted on a Mini+ and on a PC with busybox, same results;
+// volume step: upstream settings_save() fsyncs 14 files; cache lookup leak:
+// upstream cacheDB.h, 5,000-row cache with real row sizes: 0.15 to 1.3 MB
+// and 1 fd per lookup depending on the game's position, ~0.7 MB average (PC);
+// Play Activity: 67.7 vs 33.4 ms (PC); NEON: 7 asm + 2 intrinsics, none
+// upstream; 7 asm kernels 1.4-2.9x plain C on a Mini+. Otherwise counted in the code of both projects; the boot and game cache rows are robcodedev's figures
 // (boot: Onion 4.4.0 beta against RedOnion 4.6.1 tester 7 on the same
 // device; game cache and idle CPU: Open MainUI against the stock MainUI).
-// Automated tests: 4.6.1 Tester 7, 2,625 C unit tests and 509 shell
-// script tests, all passing. Each row has its own scale.
+// Automated tests: 4.6.1 Tester 7, 2,625 in total (2,118 C unit tests and
+// 507 shell script tests), all passing. Each row has its own scale.
 (function () {
   "use strict";
 
   var ROWS = [
     { label: "Boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower" },
-    { label: "From the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower" },
-    { label: "CPU use while idle in the menus (Open MainUI)", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
-    { label: "Rebuilding a large game cache (Open MainUI)", onion: 300, red: 1, show: ["~300 s", "~1 s"], better: "lower" },
-    { label: "Processes started to launch a game", onion: 25, red: 2, show: ["~25", "~2"], better: "lower" },
-    { label: "SD card writes per volume step", onion: 14, red: 1, show: ["~14", "1"], better: "lower" },
-    { label: "Processes for the blue-light check, every 15 s", onion: 20, red: 0, show: ["~20", "0"], better: "lower" },
-    { label: "Memory leaked per MainUI cache lookup", onion: 570, red: 0, show: ["~570 KB", "0"], better: "lower" },
+    { label: "From the end of the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower" },
+    { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
+    { label: "Rebuilding a large game cache", onion: 300, red: 1, show: ["~300 s", "~1 s"], better: "lower" },
+    { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
+    { label: "Files written to the SD card per volume step", onion: 14, red: 1, show: ["14", "1"], better: "lower" },
+    { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
+    { label: "Memory leaked per cache lookup, 5,000 games (PC)", onion: 700, red: 0, show: ["~0.7 MB", "0"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
-    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 3134, show: ["1", "3,134"], better: "higher" }
+    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2625, show: ["1", "2,625"], better: "higher" },
+    { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
 
   var rows = document.getElementById("cmp-rows");
