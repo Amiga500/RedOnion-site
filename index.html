@@ -18,6 +18,7 @@
       <ul>
         <li><a href="index.html#download">Download</a></li><li><a href="index.html#downloads">Channels</a></li>
         <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html">Install</a></li>
         <li><a href="themes.html">Themes</a></li>
         <li><a href="index.html#projects">Projects</a></li>
@@ -139,7 +140,12 @@
   <section id="compare">
     <div class="wrap">
       <h2>RedOnion and Onion</h2>
-      <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The boot and game cache figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta and RedOnion 4.6.1 Tester 7 on the same device; game cache and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion. The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Since it started from Onion 4.4.0 beta, RedOnion has more than 450 bug fixes, in the code it shares with Onion and in its own. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
+      <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The boot and game cache figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta and RedOnion 4.6.1 Tester 7 on the same device; game cache and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion. The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
+      <div class="stats hl">
+        <div><b>459</b><span>Bug fixes since RedOnion started from Onion 4.4.0 beta, in the code it shares with Onion and in its own. <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/BUG-FIXES.md">See the full list</a></span></div>
+        <div><b>2,625</b><span>Automated tests, all passing, run before every release (Onion: 1)</span></div>
+        <div><b>~10 s</b><span>Boot to the main menu from the green LED (Onion: ~17 s)</span></div>
+      </div>
       <div class="panel cmp">
         <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Onion</span><span><i class="sw red"></i>RedOnion</span></div>
         <div id="cmp-rows"></div>
@@ -149,6 +155,48 @@
         </details>
       </div>
       <div class="cmp-tip" id="cmp-tip" role="status" hidden></div>
+    </div>
+  </section>
+
+  <section id="fixes">
+    <div class="wrap">
+      <h2>Bug fixes</h2>
+      <p class="sub"><b>459 bug fixes</b> since RedOnion started from Onion 4.4.0 beta, counted one by one in the commit history up to 4.6.1 Tester 7. They cover the code RedOnion shares with Onion and its own additions. Some examples:</p>
+      <div class="cards two">
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l1.5 2.5M16 2l-1.5 2.5M9 7h6a3 3 0 0 1 3 3v4a6 6 0 0 1-12 0v-4a3 3 0 0 1 3-3zM12 11v8M3 13h3M18 13h3M4 7l2.5 2M20 7l-2.5 2"/></svg>Standby, power and battery</span></h3>
+          <ul>
+            <li>A read-only SD card no longer reboots the device in a loop. <a href="https://github.com/Amiga500/Onion/commit/414697f3">414697f3</a></li>
+            <li>A hung battery reading no longer blocks the buttons for good. <a href="https://github.com/Amiga500/Onion/commit/748f9cc5">748f9cc5</a></li>
+            <li>A keymon crash while entering standby no longer leaves programs frozen. <a href="https://github.com/Amiga500/Onion/commit/708cd65a">708cd65a</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l1.5 2.5M16 2l-1.5 2.5M9 7h6a3 3 0 0 1 3 3v4a6 6 0 0 1-12 0v-4a3 3 0 0 1 3-3zM12 11v8M3 13h3M18 13h3M4 7l2.5 2M20 7l-2.5 2"/></svg>Settings and saved data</span></h3>
+          <ul>
+            <li>Settings cut short by a power loss are no longer copied over the saved ones. <a href="https://github.com/Amiga500/Onion/commit/d8d59d6d">d8d59d6d</a></li>
+            <li>A saved value with a leading zero (08) no longer makes the device reboot at every start. <a href="https://github.com/Amiga500/Onion/commit/0009a433">0009a433</a></li>
+            <li>Long play sessions are no longer deleted from the play history. <a href="https://github.com/Amiga500/Onion/commit/e2d7ef27">e2d7ef27</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l1.5 2.5M16 2l-1.5 2.5M9 7h6a3 3 0 0 1 3 3v4a6 6 0 0 1-12 0v-4a3 3 0 0 1 3-3zM12 11v8M3 13h3M18 13h3M4 7l2.5 2M20 7l-2.5 2"/></svg>Games and menus</span></h3>
+          <ul>
+            <li>The GameSwitcher no longer crashes with cores that had no system name. <a href="https://github.com/Amiga500/Onion/commit/05109730">05109730</a></li>
+            <li>Favorites and Recents maintenance no longer starts a game. <a href="https://github.com/Amiga500/Onion/commit/ba57ff9a">ba57ff9a</a></li>
+            <li>An interrupted Kids Mode save swap no longer deletes the parent's saves. <a href="https://github.com/Amiga500/Onion/commit/2da8968c">2da8968c</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l1.5 2.5M16 2l-1.5 2.5M9 7h6a3 3 0 0 1 3 3v4a6 6 0 0 1-12 0v-4a3 3 0 0 1 3-3zM12 11v8M3 13h3M18 13h3M4 7l2.5 2M20 7l-2.5 2"/></svg>Updates and installation</span></h3>
+          <ul>
+            <li>The beta channel always offers the newest beta. <a href="https://github.com/Amiga500/Onion/commit/eb87c304">eb87c304</a></li>
+            <li>No more stale "Update available!", and never an older build. <a href="https://github.com/Amiga500/Onion/commit/70486efe">70486efe</a></li>
+            <li>POWER at the installer prompt no longer deletes the installer. <a href="https://github.com/Amiga500/Onion/commit/d47d65b4">d47d65b4</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="fixes-all"><a class="btn" href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/BUG-FIXES.md">See all 459 fixes</a> <span>Each one links to its commit, which describes the problem and the fix.</span></p>
     </div>
   </section>
 
