@@ -10,7 +10,7 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
 .alt-left, .alt-right { display: flex; flex-direction: column; gap: 18px; }
 
 .alt-brand { display: flex; align-items: center; gap: 22px; padding: 18px 0 0 6px; }
-.alt-brand .mark { flex: none; display: block; width: 118px; aspect-ratio: 168 / 166; background: var(--logo, #9e2c45);
+.alt-brand .mark, .page-head .mark { flex: none; display: block; width: 118px; aspect-ratio: 168 / 166; background: var(--logo, #9e2c45);
   -webkit-mask: url(img/mark.png) center / contain no-repeat; mask: url(img/mark.png) center / contain no-repeat; }
 .alt-brand > div { min-width: 0; }
 .alt-brand h1 { font-size: clamp(44px, 6vw, 66px); line-height: 1; margin: 0; letter-spacing: -0.02em; }
@@ -126,7 +126,7 @@ section p.sub { font-size: 16px; }
 
 /* Inner pages (install.html, themes.html) */
 .page-head { display: flex; align-items: center; gap: 22px; padding-top: 34px; padding-bottom: 8px; }
-.page-head img { width: 76px; }
+.page-head .mark { width: 76px; }
 .page-head h1 { font-size: 48px; line-height: 1.05; margin: 0; letter-spacing: -0.02em; }
 .page-head .rule { margin: 14px 0 0; }
 .page-alt { padding-bottom: 40px; }
@@ -150,7 +150,7 @@ ul.plain li { margin-bottom: 8px; }
   .relbar { flex-direction: column; align-items: flex-start; }
   .ota { flex-wrap: wrap; }
   .ota .btn.small { margin-left: 42px; }
-  .page-head img { width: 56px; }
+  .page-head .mark { width: 56px; }
   .page-head h1 { font-size: 30px; }
 }
 
@@ -294,9 +294,9 @@ html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: 
    (dark version) or lighter (light version) than every accent, so the two bars
    differ in lightness too: checked for all 15 with colour blindness simulated. */
 html[data-accent] .cmp { --c-red: var(--accent-hi); }
-/* The big logo and the big "Red" take the accent of the day (the logo in
-   its main shade, as on the device); the small logo and name in the header
+/* The big logo (home, Install, Themes) and the big "Red" take the accent of
+   the day (the logo in its main shade, as on the device); the small logo and name in the header
    stay red. */
 html[data-accent] { --logo: var(--accent); }
 html[data-accent] .alt-brand h1 span { color: var(--accent-hi); }
-@supports not ((mask-image: url(x)) or (-webkit-mask-image: url(x))) { .alt-brand .mark { background: url(img/mark.png) center / contain no-repeat; } }
+@supports not ((mask-image: url(x)) or (-webkit-mask-image: url(x))) { .alt-brand .mark, .page-head .mark { background: url(img/mark.png) center / contain no-repeat; } }
