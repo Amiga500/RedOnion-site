@@ -54,7 +54,7 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
   align-items: center;
   justify-content: center;
   gap: 16px;
-  background: linear-gradient(180deg, var(--accent-hi), var(--accent));
+  background: linear-gradient(180deg, var(--grad-top), var(--accent-dk));
   color: #fff;
   border-radius: 10px;
   padding: 14px 18px;
@@ -250,3 +250,41 @@ html[data-theme="light"] .panel, html[data-theme="light"] .card, html[data-theme
 html[data-theme="light"] .theme-toggle .sun { display: block; }
 html[data-theme="light"] .theme-toggle .moon { display: none; }
 @media (max-width: 860px) { .theme-toggle { margin-left: auto; } }
+
+/* Accent colour of the day (the 15 of Tweaks, res/accent/palette.txt); red is the default above.
+   The logo, the word "Red" and the RedOnion bars of the chart stay red. */
+:root { --accent-dk: #782036; --grad-top: #c43c5b; --brand: #c43c5b; }
+html[data-theme="light"] { --brand: #b3304f; }
+.brand b, .alt-brand h1 span { color: var(--brand); }
+html[data-accent="blue"] { --accent: #1F6AD6; --accent-hi: #4A94FF; --accent-dk: #154FA3; --grad-top: #1F6AD6; --glow: rgba(31, 106, 214, 0.22); }
+html[data-theme="light"][data-accent="blue"] { --accent-hi: #1F6AD6; --glow: rgba(31, 106, 214, 0.1); }
+html[data-accent="purple"] { --accent: #6A3FA0; --accent-hi: #9C6CD9; --accent-dk: #502F7A; --grad-top: #6A3FA0; --glow: rgba(106, 63, 160, 0.22); }
+html[data-theme="light"][data-accent="purple"] { --accent-hi: #6A3FA0; --glow: rgba(106, 63, 160, 0.1); }
+html[data-accent="teal"] { --accent: #1A7A60; --accent-hi: #39A588; --accent-dk: #135D49; --grad-top: #1A7A60; --glow: rgba(26, 122, 96, 0.22); }
+html[data-theme="light"][data-accent="teal"] { --accent-hi: #1A7A60; --glow: rgba(26, 122, 96, 0.1); }
+html[data-accent="pink"] { --accent: #A83A78; --accent-hi: #E468AE; --accent-dk: #802B5B; --grad-top: #A83A78; --glow: rgba(168, 58, 120, 0.22); }
+html[data-theme="light"][data-accent="pink"] { --accent-hi: #A83A78; --glow: rgba(168, 58, 120, 0.1); }
+html[data-accent="orange"] { --accent: #B5541C; --accent-hi: #F58849; --accent-dk: #893F13; --grad-top: #B5541C; --glow: rgba(181, 84, 28, 0.22); }
+html[data-theme="light"][data-accent="orange"] { --accent-hi: #B5541C; --glow: rgba(181, 84, 28, 0.1); }
+html[data-accent="green"] { --accent: #39853C; --accent-hi: #5FB462; --accent-dk: #2A652D; --grad-top: #39853C; --glow: rgba(57, 133, 60, 0.22); }
+html[data-theme="light"][data-accent="green"] { --accent-hi: #39853C; --glow: rgba(57, 133, 60, 0.1); }
+html[data-accent="gold"] { --accent: #917016; --accent-hi: #C49F3A; --accent-dk: #6E550F; --grad-top: #917016; --glow: rgba(145, 112, 22, 0.22); }
+html[data-theme="light"][data-accent="gold"] { --accent-hi: #917016; --glow: rgba(145, 112, 22, 0.1); }
+html[data-accent="graphite"] { --accent: #5E6470; --accent-hi: #838A98; --accent-dk: #474C55; --grad-top: #5E6470; --glow: rgba(94, 100, 112, 0.22); }
+html[data-theme="light"][data-accent="graphite"] { --accent-hi: #5E6470; --glow: rgba(94, 100, 112, 0.1); }
+html[data-accent="coral"] { --accent: #C8463F; --accent-hi: #FF766E; --accent-dk: #98342E; --grad-top: #C8463F; --glow: rgba(200, 70, 63, 0.22); }
+html[data-theme="light"][data-accent="coral"] { --accent-hi: #C8463F; --glow: rgba(200, 70, 63, 0.1); }
+html[data-accent="brown"] { --accent: #8C5B38; --accent-hi: #BE875F; --accent-dk: #6A4529; --grad-top: #8C5B38; --glow: rgba(140, 91, 56, 0.22); }
+html[data-theme="light"][data-accent="brown"] { --accent-hi: #8C5B38; --glow: rgba(140, 91, 56, 0.1); }
+html[data-accent="olive"] { --accent: #5E6A12; --accent-hi: #82902D; --accent-dk: #47510D; --grad-top: #5E6A12; --glow: rgba(94, 106, 18, 0.22); }
+html[data-theme="light"][data-accent="olive"] { --accent-hi: #5E6A12; --glow: rgba(94, 106, 18, 0.1); }
+html[data-accent="cyan"] { --accent: #168191; --accent-hi: #3AB2C4; --accent-dk: #0F626E; --grad-top: #168191; --glow: rgba(22, 129, 145, 0.22); }
+html[data-theme="light"][data-accent="cyan"] { --accent-hi: #168191; --glow: rgba(22, 129, 145, 0.1); }
+html[data-accent="navy"] { --accent: #3C509E; --accent-hi: #687ED6; --accent-dk: #2C3C78; --grad-top: #3C509E; --glow: rgba(60, 80, 158, 0.22); }
+html[data-theme="light"][data-accent="navy"] { --accent-hi: #3C509E; --glow: rgba(60, 80, 158, 0.1); }
+html[data-accent="fuchsia"] { --accent: #BF2699; --accent-hi: #FF56D5; --accent-dk: #911B74; --grad-top: #BF2699; --glow: rgba(191, 38, 153, 0.22); }
+html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: rgba(191, 38, 153, 0.1); }
+.accent-note { color: var(--dim); font-size: 14px; margin: 0 0 0 6px; }
+.foot-about .accent-note { margin: 10px 0 0; }
+.accent-note button { font: inherit; color: var(--accent-hi); background: none; border: 0; border-bottom: 1px dashed var(--accent-hi); padding: 0; cursor: pointer; }
+.accent-note .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: 0; }

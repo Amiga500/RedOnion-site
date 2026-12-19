@@ -18,3 +18,26 @@
   });
   label();
 })();
+
+// Accent colour of the day: the name in the notes, and a click shows the next
+// one (kept for this visit only). The <head> script sets it before drawing.
+(function () {
+  "use strict";
+  var A = ["red", "blue", "purple", "teal", "pink", "orange", "green", "gold", "graphite", "coral", "brown", "olive", "cyan", "navy", "fuchsia"];
+  function cur() { return document.documentElement.getAttribute("data-accent") || "red"; }
+  function cap(n) { return n.charAt(0).toUpperCase() + n.slice(1); }
+  function show() {
+    var b = document.querySelectorAll(".accent-name");
+    for (var i = 0; i < b.length; i++) b[i].textContent = cap(cur());
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.classList || !t.classList.contains("accent-name")) return;
+    var n = A[(A.indexOf(cur()) + 1) % A.length];
+    if (n === "red") document.documentElement.removeAttribute("data-accent");
+    else document.documentElement.setAttribute("data-accent", n);
+    try { sessionStorage.setItem("accent", n); } catch (x) {}
+    show();
+  });
+  show();
+})();
