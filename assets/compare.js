@@ -9,7 +9,9 @@
 // upstream; 7 asm kernels 1.4-2.9x plain C on a Mini+. Otherwise counted in the code of both projects; the boot and game cache rows are robcodedev's figures
 // (boot: Onion 4.4.0 beta against RedOnion 4.6.1 tester 7 on the same
 // device; game cache and idle CPU: Open MainUI against the stock MainUI;
-// game cache on the same set, 5,000 arcade games and 15,000 images, 19/12).
+// game cache on the same set, 5,000 arcade games and 15,000 images, 19/12;
+// global search on all consoles, stock MainUI against Open MainUI, about
+// 4,000 results, 58 s against 2 s, robcodedev 19/12: "an extreme search").
 // Automated tests: 4.6.1 Tester 7, 2,625 in total (2,118 C unit tests and
 // 507 shell script tests), all passing. Each row has its own scale.
 (function () {
@@ -20,6 +22,7 @@
     { label: "From the end of the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower" },
     { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
+    { label: "Global search on all consoles, ~4,000 results", onion: 58, red: 2, show: ["58 s", "2 s"], better: "lower" },
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Files written to the SD card per volume step", onion: 14, red: 1, show: ["14", "1"], better: "lower" },
     { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
