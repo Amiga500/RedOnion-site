@@ -204,3 +204,5 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .btn.disabled { opacity: 0.4; pointer-events: none; cursor: default; }
 /* two side-by-side panels of the same height */
 .grid2.even { align-items: stretch; }
+/* consecutive paragraphs in a panel */
+.panel p.dim + p.dim { margin-top: 10px; }
