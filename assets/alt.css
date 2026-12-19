@@ -249,3 +249,4 @@ html[data-theme="light"] .panel, html[data-theme="light"] .card, html[data-theme
 .theme-toggle .sun { display: none; }
 html[data-theme="light"] .theme-toggle .sun { display: block; }
 html[data-theme="light"] .theme-toggle .moon { display: none; }
+@media (max-width: 860px) { .theme-toggle { margin-left: auto; } }
