@@ -1,4 +1,4 @@
-// Download cards and counters, from assets/data.json (refreshed every hour
+// Download cards and counters, from assets/data.json (refreshed every 15 minutes
 // by the Pages workflow) or, when it is missing, from the GitHub API
 // (no token: 60 requests an hour per visitor, this page makes 3, plus
 // 2 to the search API, which allows 10 a minute).
@@ -28,7 +28,7 @@
     });
   }
 
-  // assets/data.json, written every hour by the Pages workflow
+  // assets/data.json, written every 15 minutes by the Pages workflow
   // (scripts/build-data.mjs): no API limit for visitors. Missing (a local
   // copy, or before the first run): the API is asked directly.
   var DATA = fetch("assets/data.json", { cache: "no-cache" }).then(function (r) {

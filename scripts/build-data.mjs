@@ -1,6 +1,6 @@
 // Writes the data the site shows (releases, download counts, open issues
 // and pull requests) as JSON on stdout. Run by .github/workflows/pages.yml
-// every hour with the workflow's token, so visitors read assets/data.json
+// every 15 minutes with the workflow's token, so visitors read assets/data.json
 // from the site itself instead of the GitHub API (60 requests an hour per
 // visitor without a token). site.js falls back to the API when the file is
 // missing, for example when the page is opened from a local copy.
