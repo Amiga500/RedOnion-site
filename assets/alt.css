@@ -174,7 +174,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 #development p.sub { max-width: 880px; line-height: 1.6; }
 
 /* RedOnion and Onion comparison */
-.cmp { --c-onion: #9d80d5; --c-red: #e0507a; }
+.cmp { --c-onion: #75707b; --c-red: #e0507a; }
 .cmp-legend { display: flex; gap: 20px; font-size: 14px; color: var(--text); margin-bottom: 8px; }
 .cmp-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
 .sw.onion { background: var(--c-onion); }
@@ -233,7 +233,7 @@ html[data-theme="light"] {
   --amber: #8a5a00;
   color-scheme: light;
 }
-html[data-theme="light"] .cmp { --c-onion: #7a5cc0; --c-red: #c43c5b; }
+html[data-theme="light"] .cmp { --c-onion: #8a8590; --c-red: #c43c5b; }
 html[data-theme="light"] .tag.stable { background: #e3f3e8; color: #1f6b3a; }
 html[data-theme="light"] .tag.beta { background: #f6eccc; color: #7a5a00; }
 html[data-theme="light"] .tag.testers { background: #f8e1e8; color: #9b2c47; }
