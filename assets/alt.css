@@ -174,7 +174,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 #development p.sub { max-width: 880px; line-height: 1.6; }
 
 /* RedOnion and Onion comparison */
-.cmp { --c-onion: #75707b; --c-red: #e0507a; }
+.cmp { --c-onion: #4f4b55; --c-red: #e0507a; }
 .cmp-legend { display: flex; gap: 20px; font-size: 14px; color: var(--text); margin-bottom: 8px; }
 .cmp-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
 .sw.onion { background: var(--c-onion); }
@@ -233,7 +233,7 @@ html[data-theme="light"] {
   --amber: #8a5a00;
   color-scheme: light;
 }
-html[data-theme="light"] .cmp { --c-onion: #8a8590; --c-red: #c43c5b; }
+html[data-theme="light"] .cmp { --c-onion: #bdb8c2; --c-red: #c43c5b; }
 html[data-theme="light"] .tag.stable { background: #e3f3e8; color: #1f6b3a; }
 html[data-theme="light"] .tag.beta { background: #f6eccc; color: #7a5a00; }
 html[data-theme="light"] .tag.testers { background: #f8e1e8; color: #9b2c47; }
@@ -288,3 +288,8 @@ html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: 
 .foot-about .accent-note { margin: 10px 0 0; }
 .accent-note button { font: inherit; color: var(--accent-hi); background: none; border: 0; border-bottom: 1px dashed var(--accent-hi); padding: 0; cursor: pointer; }
 .accent-note .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: 0; }
+/* The RedOnion bars follow the accent of the day: its light shade on the dark
+   version, its own shade on the light one. Onion stays a neutral grey, darker
+   (dark version) or lighter (light version) than every accent, so the two bars
+   differ in lightness too: checked for all 15 with colour blindness simulated. */
+html[data-accent] .cmp { --c-red: var(--accent-hi); }
