@@ -6,6 +6,12 @@
   --dim: #a7a1ac;
   --accent: #a12d47;
   --accent-hi: #c43c5b;
+  --header-bg: rgba(18, 17, 20, 0.92);
+  --panel-a: rgba(28, 26, 31, 0.92);
+  --glow: rgba(161, 45, 71, 0.22);
+  --tip-bg: #2a2730;
+  --frame: #232026;
+  --amber: #e8b04a;
   --radius: 10px;
   --wide: 1080px;
 }
@@ -33,7 +39,7 @@ img { max-width: 100%; display: block; }
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(18, 17, 20, 0.92);
+  background: var(--header-bg);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
 }
@@ -239,7 +245,7 @@ ul.recent a { color: var(--text); }
   width: 300px;
   max-width: 30%;
   border-radius: 10px;
-  border: 6px solid #232026;
+  border: 6px solid var(--frame);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 .hero-shots img:nth-child(2) { transform: translateY(-12px); }
