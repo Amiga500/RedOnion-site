@@ -10,7 +10,7 @@
     return r.json();
   }).then(function (d) {
     if (!d || !d.count) return;
-    el.textContent = d.count + " visits to this website since December 2026.";
+    el.textContent = d.count + (d.count === "1" ? " visit" : " visits") + " to this website since December 2026.";
     el.hidden = false;
   }).catch(function () {});
 })();
