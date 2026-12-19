@@ -202,3 +202,5 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 /* beta or test build older than the stable release */
 .older { color: #e8b04a; font-size: 14px; }
 .btn.disabled { opacity: 0.4; pointer-events: none; cursor: default; }
+/* two side-by-side panels of the same height */
+.grid2.even { align-items: stretch; }
