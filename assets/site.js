@@ -1,4 +1,5 @@
-// Download cards and counters, read in the browser from the GitHub API
+// Download cards and counters, from assets/data.json (refreshed every hour
+// by the Pages workflow) or, when it is missing, from the GitHub API
 // (no token: 60 requests an hour per visitor, this page makes 3, plus
 // 2 to the search API, which allows 10 a minute).
 // The OTA application downloads the same release zips, so the counts
@@ -27,8 +28,18 @@
     });
   }
 
+  // assets/data.json, written every hour by the Pages workflow
+  // (scripts/build-data.mjs): no API limit for visitors. Missing (a local
+  // copy, or before the first run): the API is asked directly.
+  var DATA = fetch("assets/data.json", { cache: "no-cache" }).then(function (r) {
+    return r.ok ? r.json() : null;
+  }).catch(function () { return null; });
+
   function releases(repo) {
-    return getJSON(API + repo + "/releases?per_page=100").then(function (list) {
+    return DATA.then(function (d) {
+      if (d && d.releases && d.releases[repo]) return d.releases[repo];
+      return getJSON(API + repo + "/releases?per_page=100");
+    }).then(function (list) {
       // Newest first by publication date: the API order is by creation
       // date, which is the same for every release in RedOnion-testers.
       return list.filter(function (r) { return !r.draft; }).sort(function (a, b) {
@@ -146,9 +157,11 @@
   // Open issues and pull requests: counts from the search API, the five
   // most recent of each listed with their titles (text set, never HTML).
   function openItems(kind, countId, listId) {
-    getJSON("https://api.github.com/search/issues?q=" +
-      encodeURIComponent("repo:" + MAIN + " is:open is:" + kind) + "&sort=created&order=desc&per_page=5")
-      .then(function (res) {
+    DATA.then(function (d) {
+      if (d && d.search && d.search[kind]) return d.search[kind];
+      return getJSON("https://api.github.com/search/issues?q=" +
+        encodeURIComponent("repo:" + MAIN + " is:open is:" + kind) + "&sort=created&order=desc&per_page=5");
+    }).then(function (res) {
         set(countId, number(res.total_count));
         var ul = document.getElementById(listId);
         if (!ul) return;
