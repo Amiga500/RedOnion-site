@@ -182,4 +182,16 @@
     var n = (index.themes || []).length;
     set("total-themes", n ? number(n) : "Soon");
   }).catch(function () {});
+
+  // Screenshots in a new random order at every visit (Fisher-Yates);
+  // without JavaScript they stay in the order of the page.
+  var shots = document.querySelector(".shots");
+  if (shots) {
+    var figs = Array.prototype.slice.call(shots.children);
+    for (var i = figs.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = figs[i]; figs[i] = figs[j]; figs[j] = t;
+    }
+    figs.forEach(function (f) { shots.appendChild(f); });
+  }
 })();
