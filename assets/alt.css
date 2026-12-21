@@ -256,10 +256,10 @@ html[data-theme="light"] .panel, html[data-theme="light"] .card, html[data-theme
 html[data-theme="light"] .theme-toggle .sun { display: block; }
 html[data-theme="light"] .theme-toggle .moon { display: none; }
 @media (max-width: 1079px) { .theme-toggle, .accent-toggle { margin-left: auto; } }
-/* Accent button, beside the light/dark one: a palette whose dots take the accent; a click shows the next colour.
+/* Accent button, after the light/dark one (beside Donate): a palette whose dots take the accent; a click shows the next colour.
    With it the header needs the full width (1040 px): below that the menu goes on its own row. */
 .accent-toggle .dot { fill: var(--accent-hi); stroke: none; }
-@media (max-width: 1079px) { .accent-toggle + .theme-toggle { margin-left: 0; } }
+@media (max-width: 1079px) { .theme-toggle + .accent-toggle { margin-left: 0; } }
 
 /* Accent colour of the day (the 15 of Tweaks, res/accent/palette.txt); red is the default above.
    The logo, the word "Red" and the RedOnion bars of the chart stay red. */
