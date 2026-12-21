@@ -20,6 +20,9 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
 .alt-brand h1 span { color: var(--accent-hi); }
 .tagline { color: var(--dim); font-size: 21px; margin: 10px 0 0; }
 .rule { width: 90px; border: 0; border-top: 3px solid var(--accent); margin: 6px 0 0 6px; }
+/* On the home page the bar is as wide as the logo above it, and starts with it. */
+.alt-left > .rule { width: 118px; margin-left: 6px; }
+@media (max-width: 520px) { .alt-left > .rule { width: 72px; margin-left: 0; } }
 .alt-left .lead { color: var(--dim); font-size: 18px; margin: 0 0 4px 6px; }
 
 .panel {
