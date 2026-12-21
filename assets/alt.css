@@ -293,7 +293,7 @@ html[data-accent="fuchsia"] { --accent: #BF2699; --accent-hi: #FF56D5; --accent-
 html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: rgba(191, 38, 153, 0.1); }
 .accent-note { color: var(--dim); font-size: 14px; margin: 0 0 0 6px; }
 .foot-about .accent-note { margin: 10px 0 0; }
-.accent-note button { font: inherit; color: var(--accent-hi); background: none; border: 0; border-bottom: 1px dashed var(--accent-hi); padding: 0; cursor: pointer; }
+.accent-note button { font: inherit; color: var(--accent-hi); background: none; border: 0; border-bottom: 1px solid var(--accent-hi); padding: 0; cursor: pointer; }
 .accent-note .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: 0; }
 /* The RedOnion bars follow the accent of the day: its light shade on the dark
    version, its own shade on the light one. Onion stays a neutral grey, darker
