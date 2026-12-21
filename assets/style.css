@@ -60,7 +60,7 @@ img { max-width: 100%; display: block; }
 .brand:hover { text-decoration: none; }
 .brand img { width: 30px; height: 30px; }
 .brand b { color: var(--accent-hi); }
-nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+nav ul { list-style: none; display: flex; gap: 16px; margin: 0; padding: 0; white-space: nowrap; }
 nav a { color: var(--dim); font-size: 15px; }
 nav a:hover, nav a[aria-current="page"] { color: var(--text); text-decoration: none; }
 
@@ -209,8 +209,9 @@ footer a:hover { color: var(--text); }
 
 .btn.donate { padding: 7px 16px; font-size: 15px; background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn.donate:hover { background: var(--accent-hi); }
-.site-header nav { margin-left: auto; margin-right: 22px; }
-@media (max-width: 860px) {
+.site-header nav { margin-left: auto; margin-right: 14px; }
+.site-header .brand { margin-right: 18px; }
+@media (max-width: 1079px) {
   .site-header .wrap { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
   /* the menu wraps onto more rows instead of scrolling sideways; the
      header then scrolls away with the page, so it does not fill a phone screen */

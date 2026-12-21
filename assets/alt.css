@@ -255,7 +255,11 @@ html[data-theme="light"] .panel, html[data-theme="light"] .card, html[data-theme
 .theme-toggle .sun { display: none; }
 html[data-theme="light"] .theme-toggle .sun { display: block; }
 html[data-theme="light"] .theme-toggle .moon { display: none; }
-@media (max-width: 860px) { .theme-toggle { margin-left: auto; } }
+@media (max-width: 1079px) { .theme-toggle, .accent-toggle { margin-left: auto; } }
+/* Accent button, beside the light/dark one: a palette whose dots take the accent; a click shows the next colour.
+   With it the header needs the full width (1040 px): below that the menu goes on its own row. */
+.accent-toggle .dot { fill: var(--accent-hi); stroke: none; }
+@media (max-width: 1079px) { .accent-toggle + .theme-toggle { margin-left: 0; } }
 
 /* Accent colour of the day (the 15 of Tweaks, res/accent/palette.txt); red is the default above.
    The logo, the word "Red" and the RedOnion bars of the chart stay red. */
@@ -292,7 +296,7 @@ html[data-accent="fuchsia"] { --accent: #BF2699; --accent-hi: #FF56D5; --accent-
 html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: rgba(191, 38, 153, 0.1); }
 .accent-note { color: var(--dim); font-size: 14px; margin: 0 0 0 6px; }
 .foot-about .accent-note { margin: 10px 0 0; }
-.accent-note button { font: inherit; color: var(--accent-hi); background: none; border: 0; border-bottom: 1px solid var(--accent-hi); padding: 0; cursor: pointer; }
+.accent-note .accent-name { color: var(--accent-hi); }
 .accent-note .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: 0; }
 /* The RedOnion bars follow the accent of the day: its light shade on the dark
    version, its own shade on the light one. Onion stays a neutral grey, darker
