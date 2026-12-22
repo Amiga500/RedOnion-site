@@ -173,6 +173,9 @@ footer a:hover { color: var(--text); }
 /* Download channels */
 .channel { position: relative; display: flex; flex-direction: column; text-align: center; }
 .channel .btn { margin-top: auto; align-self: center; }
+/* In the accent only when it can be clicked (see .btn.disabled) */
+.channel .btn:not(.disabled) { background: var(--accent); border-color: var(--accent); color: #fff; }
+.channel .btn:not(.disabled):hover { background: var(--accent-hi); border-color: var(--accent-hi); }
 .channel h3 { font-size: 24px; margin-top: 10px; }
 /* A tab on the card's top edge */
 .tag {
