@@ -176,6 +176,10 @@ footer a:hover { color: var(--text); }
 /* In the accent only when it can be clicked (see .btn.disabled) */
 .channel .btn:not(.disabled) { background: var(--accent); border-color: var(--accent); color: #fff; }
 .channel .btn:not(.disabled):hover { background: var(--accent-hi); border-color: var(--accent-hi); }
+/* Testers: outlined like its label, filled under the pointer */
+.channel .tag.testers ~ .btn:not(.disabled) { background: transparent; border-color: var(--accent-hi); color: var(--accent-hi); }
+html:not([data-accent]):not([data-theme="light"]) .channel .tag.testers ~ .btn:not(.disabled) { border-color: #e2627f; color: #e2627f; }
+html .channel .tag.testers ~ .btn:not(.disabled):hover, html:not([data-accent]):not([data-theme="light"]) .channel .tag.testers ~ .btn:not(.disabled):hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 .channel h3 { font-size: 24px; margin-top: 10px; }
 /* A tab on the card's top edge */
 .tag {
