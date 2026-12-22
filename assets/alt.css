@@ -318,3 +318,10 @@ html[data-accent] .cmp { --c-red: var(--accent-hi); }
 html[data-accent] { --logo: var(--accent); }
 html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--accent-hi); }
 @supports not ((mask-image: url(x)) or (-webkit-mask-image: url(x))) { .alt-brand .mark, .page-head .mark, .brand .mark { background: url(img/mark.png) center / contain no-repeat; } }
+
+/* Tablets, two columns: a third card alone on the last row takes all of it */
+@media (min-width: 521px) and (max-width: 800px) {
+  .cards:not(.two) > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+/* A long link does not widen its card past the page */
+.cards > * { min-width: 0; overflow-wrap: anywhere; }
