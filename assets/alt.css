@@ -160,8 +160,13 @@ ul.plain li { margin-bottom: 8px; }
   .alt-brand h1 { font-size: 38px; }
   .tagline { font-size: 17px; }
   .relbar { flex-direction: column; align-items: flex-start; }
-  .ota { flex-wrap: wrap; }
-  .ota .btn.small { margin-left: 42px; }
+  .ota { display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: start; }
+  .ota .btn.small { grid-column: 2; margin-left: 0; justify-self: start; }
+  .rel-name { font-size: 34px; }
+  .big-dl { padding: 14px 10px; gap: 12px; }
+  .big-dl svg { width: 30px; height: 30px; flex: none; }
+  .big-dl b { font-size: 19px; white-space: nowrap; }
+  .big-dl small { font-size: 13.5px; }
   .page-head .mark { width: 56px; }
   .page-head h1 { font-size: 30px; }
 }
