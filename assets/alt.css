@@ -66,6 +66,12 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
   border-radius: 10px;
   padding: 14px 18px;
 }
+/* The logo, large and faint, cut by the left edge */
+.big-dl { position: relative; overflow: hidden; }
+.big-dl::before { content: ""; position: absolute; left: -16px; top: 50%; width: 124px; aspect-ratio: 168 / 166; transform: translateY(-50%);
+  background: #fff; opacity: 0.16; pointer-events: none;
+  -webkit-mask: url(img/mark.png) center / contain no-repeat; mask: url(img/mark.png) center / contain no-repeat; }
+.big-dl > * { position: relative; }
 .big-dl:hover { text-decoration: none; filter: brightness(1.08); }
 .big-dl svg { width: 34px; height: 34px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .big-dl b { display: block; font-size: 21px; }
