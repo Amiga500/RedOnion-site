@@ -192,8 +192,10 @@ footer a:hover { color: var(--text); }
   border-radius: 6px;
 }
 .tag.stable { background: #1f3b2a; color: #7fd39a; }
-.tag.beta { background: #e8b04a; color: #241a00; }
-.tag.testers { background: #c43c5b; color: #ffffff; }
+.tag.beta { background: var(--accent); color: #ffffff; box-shadow: inset 0 0 0 1.5px var(--accent); }
+.tag.testers { background: var(--panel); color: var(--accent-hi); box-shadow: inset 0 0 0 1.5px currentColor; }
+/* The dark red is too dim for small text */
+html:not([data-accent]):not([data-theme="light"]) .tag.testers { color: #e2627f; }
 .count { color: var(--text); font-weight: 600; }
 
 .stats {
