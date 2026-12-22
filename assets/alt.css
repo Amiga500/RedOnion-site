@@ -241,8 +241,6 @@ html[data-theme="light"] {
 }
 html[data-theme="light"] .cmp { --c-onion: #bdb8c2; --c-red: #c43c5b; }
 html[data-theme="light"] .tag.stable { background: #e3f3e8; color: #1f6b3a; }
-html[data-theme="light"] .tag.beta { background: #f6eccc; color: #7a5a00; }
-html[data-theme="light"] .tag.testers { background: #f8e1e8; color: #9b2c47; }
 html[data-theme="light"] .tag.cores { background: #e1ecf7; color: #1f4f7a; }
 html[data-theme="light"] .hero-shots img { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); }
 html[data-theme="light"] .devices-list .dev-img { filter: drop-shadow(0 4px 8px rgba(0,0,0,.22)); }
