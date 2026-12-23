@@ -119,10 +119,9 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
   justify-content: space-between;
   gap: 16px;
   border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
   padding-top: 14px;
   padding-bottom: 14px;
-  margin-bottom: 26px;
+  margin-bottom: 0;
   color: var(--dim);
 }
 
@@ -373,3 +372,9 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
   .alt-right .steps { flex: 1; display: flex; flex-direction: column; }
   .alt-right .steps li { flex: 1; }
 }
+
+/* project links beside the releases button */
+.relbar nav { display: flex; align-items: center; gap: 10px 22px; flex-wrap: wrap; }
+.relbar nav a:not(.btn) { color: var(--accent-hi); font-weight: 600; font-size: 15px; white-space: nowrap; }
+@media (max-width: 900px) { .relbar { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 520px) { .relbar { text-align: center; } .relbar nav { width: 100%; justify-content: center; } .relbar nav .btn { width: 100%; text-align: center; } }

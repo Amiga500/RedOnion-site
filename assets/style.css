@@ -240,16 +240,6 @@ ul.recent li { padding: 6px 0; border-bottom: 1px solid var(--line); line-height
 ul.recent a { color: var(--text); }
 @media (max-width: 520px) { .cards.two { grid-template-columns: 1fr; row-gap: 30px; } }
 
-.quick { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding-bottom: 36px; }
-.quick a {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 6px 14px;
-  font-size: 14px;
-  color: var(--text);
-}
-.quick a:hover { border-color: var(--accent-hi); text-decoration: none; }
 .center { text-align: center; }
 
 .hero { padding-top: 28px; }
