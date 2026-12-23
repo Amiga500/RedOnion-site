@@ -219,6 +219,8 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-table th, .cmp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
 .cmp-table td:not(:first-child), .cmp-table th:not(:first-child) { text-align: right; white-space: nowrap; }
 .cmp-tip { position: absolute; z-index: 20; background: var(--tip-bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 13px; pointer-events: none; }
+/* On a tablet or a phone the link of a large figure is on a line of its own */
+@media (max-width: 1080px) { .stats .own-line { display: block; } }
 @media (max-width: 860px) { #cmp-rows { grid-template-columns: 1fr; } }
 @media (max-width: 430px) { .cmp-val { width: 60px; } .cmp-track:has(.dev) { gap: 6px; } .cmp-dev { font-size: 12px; } }
 
