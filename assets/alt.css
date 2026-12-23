@@ -347,10 +347,13 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
 .proof b { font-size: 32px; line-height: 1; color: var(--accent-hi); }
 @media (min-width: 801px) { .stats.hl.two { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 700px) {
-  .fixhero { flex-wrap: wrap; gap: 12px 18px; padding: 18px; }
+  /* the number and "bug fixes" on one line, the text and the button below */
+  .fixhero { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px 16px; padding: 18px; }
   .fixhero .n { font-size: 64px; }
-  .fixhero .t { flex-basis: 100%; }
-  .fixhero .btn { width: 100%; text-align: center; }
+  .fixhero .t { display: contents; }
+  .fixhero .t b { font-size: 28px; line-height: 1.1; margin: 0; }
+  .fixhero .t span, .fixhero .btn { grid-column: 1 / -1; }
+  .fixhero .btn { text-align: center; }
   .proof { margin-left: 0; }
   .proof a { flex-direction: column; align-items: flex-start; gap: 4px; }
 }
