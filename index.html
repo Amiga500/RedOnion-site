@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0)n=A[Math.floor(Date.now()/864e5)%A.length];if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261223j">
-<link rel="stylesheet" href="assets/alt.css?v=20261223t">
+<link rel="stylesheet" href="assets/alt.css?v=20261223u">
 </head>
 <body>
 
@@ -138,39 +138,170 @@
   <section id="features">
     <div class="wrap">
       <h2>Features</h2>
-      <p class="sub">Everything Onion does, with the following additions.</p>
+      <p class="sub">Everything Onion does, with the following additions. The latest stable release comes first.</p>
       <div class="cards">
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>User interface</span></h3>
-          <ul>
-            <li>Open MainUI, an open-source launcher by robcodedev, in place of Miyoo's closed-source MainUI.</li>
-            <li>Console views as a carousel, grid or list, with video previews in the game lists.</li>
-            <li>Flat ROM lists: all the games of a console in one list, including those in subfolders.</li>
-            <li>Apps as a grid or a list; each app can be hidden or moved.</li>
-            <li>Game Info menu with box art, screenshots, maps, walkthroughs and PDF manuals.</li>
-            <li>Selectable accent colours and theme styles.</li>
-            <li>Tweaks on six tiles, with a search that finds any setting by a few letters of its name.</li>
-            <li>Swap A/B in menus, for those who prefer B to confirm.</li>
-          </ul>
+          <div class="pages">
+            <div class="pg">
+              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
+              <ul>
+                <li>Flat ROM lists: all the games of a console in one list, including those in subfolders.</li>
+                <li>Apps as a grid or a list; each app can be hidden or moved.</li>
+                <li>Classic or rounded covers, with adjustable width and alignment.</li>
+                <li>Tweaks on six tiles, with a search that finds any setting by a few letters of its name.</li>
+                <li>Swap A/B in menus, for those who prefer B to confirm.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Look</span></h4>
+              <ul>
+                <li>15 accent colours, also on the charging animation and the RetroArch menu title.</li>
+                <li>Seven theme styles for Silky RedOnion.</li>
+                <li>Works with all 248 themes of the Onion theme repository.</li>
+                <li>Console pictures in the grid, the list and the carousel.</li>
+                <li>Volume and brightness indicator on the edge, at the top or at the bottom.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Menus</span></h4>
+              <ul>
+                <li>Consoles can be hidden, shown and reordered from Tweaks.</li>
+                <li>A description for every option in Tweaks.</li>
+                <li>Folders in the game lists show the number of games they contain.</li>
+                <li>The latest screenshot as the cover of a game that has none, if you want it.</li>
+                <li>A better keyboard, with cursor, Select All, Shift and Caps Lock.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.5.0</h4>
+              <ul>
+                <li>Console page as a carousel, grid or list.</li>
+                <li>Video previews in the game lists.</li>
+                <li>Game Info menu with box art, screenshots, maps, walkthroughs and PDF manuals.</li>
+                <li>Saved Games, with a preview of every save state.</li>
+                <li>New console pictures by KyleBing.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.4.0</h4>
+              <ul>
+                <li>Open MainUI, an open-source launcher by robcodedev, in place of Miyoo's closed-source MainUI.</li>
+                <li>Button hints in the same order as the buttons, across the whole system.</li>
+                <li>X and Y in the menu can open the game options, mark a favourite or start an app.</li>
+                <li>Covers for the folders in the game lists.</li>
+              </ul>
+            </div>
+          </div>
         </div>
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Performance and reliability</span></h3>
-          <ul>
-            <li>Faster game launches, menus, sleep, volume control and GameSwitcher.</li>
-            <li>Lower CPU use while the launcher is idle.</li>
-            <li>Settings, key mapping, recent games and play history written safely and recovered after a power loss.</li>
-            <li>Fixes for crashes, memory leaks, lost settings and clock errors inherited from Onion.</li>
-          </ul>
+          <div class="pages">
+            <div class="pg">
+              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
+              <ul>
+                <li>RetroArch with V-Sync on: no more pops and crackles after a few minutes of play.</li>
+                <li>Lower CPU use while a long name scrolls.</li>
+                <li>SSH, FTP and the other services start when Wi-Fi is turned on from the menu.</li>
+                <li>More than 2,600 automated tests before every release, plus tests on real hardware.</li>
+                <li>More than 450 bug fixes since Onion 4.4.0 beta.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Stability</span></h4>
+              <ul>
+                <li>Automatic recovery when the button service or the battery monitor crashes.</li>
+                <li>GameSwitcher takes back control from a game that stops responding.</li>
+                <li>The original MainUI starts if Open MainUI fails several times in a row.</li>
+                <li>The sleep timer no longer interrupts Wi-Fi transfers.</li>
+                <li>More reliable battery level on the Miyoo Mini.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Your data</span></h4>
+              <ul>
+                <li>Critical system files written safely, so that a power loss does not damage them.</li>
+                <li>Better recovery from interrupted installations and updates.</li>
+                <li>The SD card is unmounted cleanly before restarting.</li>
+                <li>A damaged settings file no longer replaces the good copy.</li>
+                <li>Renamed consoles, visibility and order kept over package updates.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.5.0</h4>
+              <ul>
+                <li>A clean restart after an installation.</li>
+                <li>A notice at boot when the SD card was not shut down cleanly.</li>
+                <li>Brightness and volume set with the buttons are no longer reset when leaving Tweaks.</li>
+                <li>The battery level is shown while charging on the Mini+ and Mini Flip.</li>
+                <li>Each ROM folder is searched once, without duplicates.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.4.0</h4>
+              <ul>
+                <li>Faster game launches, menus, sleep, volume control and GameSwitcher.</li>
+                <li>Lower CPU use: idle menus and apps no longer keep a core busy.</li>
+                <li>Settings, key mapping, recent games and play history recovered after a power loss.</li>
+                <li>One file written to the SD card per volume step, in place of 14.</li>
+                <li>Wi-Fi starts in the background, without holding the boot.</li>
+              </ul>
+            </div>
+          </div>
         </div>
         <div class="card">
-          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.5 1.7L15 14H9l-1.5 1.7A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 13h.01"/></svg>Games and updates</span></h3>
-          <ul>
-            <li>GameSwitcher previews, Save and Load for Neo Geo, arcade, PS1 and large GBA games.</li>
-            <li>Additional cores and emulators.</li>
-            <li>Updates over Wi-Fi through the OTA application, with a stable and a beta channel.</li>
-            <li>More than 2,600 automated tests run before every release, plus testing on real hardware.</li>
-            <li>More than 450 bug fixes since RedOnion started from Onion 4.4.0 beta.</li>
-          </ul>
+          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.5 1.7L15 14H9l-1.5 1.7A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 13h.01"/></svg>Games, apps and updates</span></h3>
+          <div class="pages">
+            <div class="pg">
+              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
+              <ul>
+                <li>Ambient Radio in RedAmp: ten presets of music generated on the device.</li>
+                <li>dsfast for DraStic, an optional package by cacuracaptors.</li>
+                <li>Easy Netplay: joining a session works again.</li>
+                <li>Zipped games are extracted into a cache folder, emptied at every boot.</li>
+                <li>Hidden and reordered apps keep their setting over an update.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Apps</span></h4>
+              <ul>
+                <li>MiniCinema, a video player with resume, chapters, subtitles and audio tracks.</li>
+                <li>RedAmp, a music player with internet radio, playlists, equalizer and skins.</li>
+                <li>SD Card Doctor: diagnostics, speed tests and a file system check.</li>
+                <li>DisplayCal, AudioTune and Button Lab, for the screen, the sound and the buttons.</li>
+                <li>Favorites Editor, to change your favourites from a computer.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.6.0 <span>Games</span></h4>
+              <ul>
+                <li>Kids Mode by Veuks, with a PIN, a session timer and saves of its own.</li>
+                <li>An optional All games list, with every console in one place.</li>
+                <li>GameTank, with experimental support.</li>
+                <li>Screen recorder with four profiles, from 10 to 30 frames per second.</li>
+                <li>Updates over Wi-Fi through a new graphical OTA application.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.5.0</h4>
+              <ul>
+                <li>A core for one game or for the whole system, kept after updates.</li>
+                <li>Finished games can be hidden from the lists, and brought back.</li>
+                <li>Sega Saturn, with experimental support.</li>
+                <li>Fixes for multi-disc games and their covers.</li>
+              </ul>
+            </div>
+            <div class="pg">
+              <h4>RedOnion 4.4.0</h4>
+              <ul>
+                <li>GameSwitcher previews, Save and Load for Neo Geo, arcade, PS1 and large GBA games.</li>
+                <li>GameSwitcher crashes resolved in Game &amp; Watch and eleven other cores.</li>
+                <li>Mini Flip support, ported from Onion's development branch.</li>
+                <li>Games with a $ in their file name start.</li>
+                <li>The SSH key of the device survives updates.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -384,6 +515,7 @@
 <script src="assets/site.js?v=20261223k"></script>
 <script src="assets/compare.js?v=20261223h"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="assets/pages.js?v=20261223a"></script>
 <script src="assets/theme.js?v=20261223p"></script>
 </body>
 </html>

@@ -412,3 +412,23 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 /* the links of the projects at the same height */
 #projects .card { display: flex; flex-direction: column; }
 #projects .card .more { margin-top: auto; }
+/* Features: every card is a row of pages with dots under it (pages.js) */
+#features .card { display: flex; flex-direction: column; min-width: 0; }
+#features h4 { margin: 0 0 10px; font-size: 15px; font-weight: 700; color: var(--accent-hi); text-align: center; }
+#features h4 span { font-weight: 600; color: var(--dim); }
+#features h4 span::before { content: "\00b7"; margin: 0 5px 0 2px; }
+#features h4 .new { margin-left: 6px; padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; background: var(--accent); white-space: nowrap; }
+#features h4 .new::before { content: none; }
+#features .pg + .pg { margin-top: 16px; }
+#features .pages li + li { margin-top: 6px; }
+#features .pages.on { display: flex; flex: 1; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+#features .pages.on::-webkit-scrollbar { display: none; }
+#features .pages.on .pg { flex: 0 0 100%; min-width: 0; margin: 0; padding: 0 2px; scroll-snap-align: start; scroll-snap-stop: always; }
+#features .dots { display: flex; justify-content: center; margin-top: 12px; }
+#features .dots button { width: 26px; height: 26px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+#features .dots button::before { content: ""; width: 9px; height: 9px; border-radius: 5px; background: var(--dim); opacity: 0.45; transition: width .2s, opacity .2s, background .2s; }
+#features .dots button:hover::before { opacity: 0.8; }
+#features .dots button[aria-current]::before { width: 20px; background: var(--accent-hi); opacity: 1; }
+.pages-stop { width: 28px; height: 28px; margin-left: 8px; padding: 5px; border: 0; background: none; color: var(--dim); cursor: pointer; vertical-align: middle; }
+.pages-stop:hover { color: var(--accent-hi); }
+.pages-stop svg { display: block; width: 18px; height: 18px; fill: currentColor; }
