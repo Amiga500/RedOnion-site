@@ -334,7 +334,7 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
 
 /* the number of bug fixes, large, at the top of its section */
 .fixhero { display: flex; align-items: center; gap: 28px; padding: 22px 28px; margin: 0 0 18px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--panel); }
-.fixhero .n { font-size: 84px; line-height: 1; font-weight: 800; color: var(--accent-hi); }
+.fixhero .n { font-size: 68px; line-height: 1; font-weight: 800; color: var(--accent-hi); }
 .fixhero .t { flex: 1; }
 .fixhero .t b { display: block; font-size: 24px; margin-bottom: 4px; }
 .fixhero .t span { color: var(--dim); }
