@@ -378,3 +378,11 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
 .relbar nav a:not(.btn) { color: var(--accent-hi); font-weight: 600; font-size: 15px; white-space: nowrap; }
 @media (max-width: 900px) { .relbar { flex-direction: column; align-items: flex-start; } }
 @media (max-width: 520px) { .relbar { text-align: center; } .relbar nav { width: 100%; justify-content: center; } .relbar nav .btn { width: 100%; text-align: center; } }
+
+/* Development: titles in the centre with their count, "All open ..." at the bottom */
+.dev .card { display: flex; flex-direction: column; }
+.dev h3.label { justify-content: center; min-height: 34px; margin-bottom: 14px; }
+.dev h3.label .big { margin: 0; line-height: 1; }
+.dev .more { margin-top: auto; text-align: center; }
+.dev .none { text-align: center; }
+.dev .none { color: var(--dim); border: 0; }

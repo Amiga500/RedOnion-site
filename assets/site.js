@@ -159,6 +159,12 @@
         set(countId, number(res.total_count));
         var ul = document.getElementById(listId);
         if (!ul) return;
+        if (!res.items.length) {
+          var none = document.createElement("li");
+          none.className = "none";
+          none.textContent = kind === "issue" ? "No open issues right now." : "No open pull requests right now.";
+          ul.appendChild(none);
+        }
         res.items.forEach(function (item) {
           var li = document.createElement("li");
           var a = document.createElement("a");
