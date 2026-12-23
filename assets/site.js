@@ -92,10 +92,10 @@
     var count = zip ? zip.download_count : downloads(release);
     if (zip) link(prefix + "-zip", zip.browser_download_url);
     set(prefix + "-meta", "ZIP" + (zip ? " \u00b7 " + (zip.size / 1048576).toFixed(0) + " MB" : "") +
-      " \u00b7 " + number(count) + " downloads");
+      " \u00b7 " + number(count) + (count === 1 ? " download" : " downloads"));
     set(prefix + "-version", version(release));
     set(prefix + "-date", "Published " + day(release.published_at));
-    set(prefix + "-count", number(count) + " downloads");
+    set(prefix + "-count", number(count) + (count === 1 ? " download" : " downloads"));
     link(prefix + "-link", release.html_url);
   }
 
@@ -104,22 +104,16 @@
   }
 
   // A beta or test build published before the current stable release is
-  // older than it: its card says so and its download button is disabled.
+  // older than it: its card says so and its button goes to the stable one.
   function olderThanStable(prefix, release, stable) {
     if (!release || !stable) return;
     if (new Date(release.published_at) >= new Date(stable.published_at)) return;
     var el = document.getElementById(prefix + "-older");
     if (!el) return;
-    el.textContent = "Older than the current stable release (" + version(stable) +
-      "): download the stable release above.";
+    el.textContent = "Older than the current stable release.";
     el.hidden = false;
-    // the download button stays in place, greyed out and not clickable
-    var btn = document.getElementById(prefix + "-link");
-    if (btn) {
-      btn.removeAttribute("href");
-      btn.setAttribute("aria-disabled", "true");
-      btn.classList.add("disabled");
-    }
+    set(prefix + "-link", "Get stable " + version(stable));
+    link(prefix + "-link", "#download");
   }
 
   // Stable: the newest normal release. Beta: the newest pre-release.

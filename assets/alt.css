@@ -238,8 +238,6 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 /* Bug fixes section */
 #fixes .card li a { font-family: ui-monospace, monospace; font-size: 12px; color: var(--dim); white-space: nowrap; }
 #fixes .card li a:hover { color: var(--accent-hi); }
-.fixes-all { margin-top: 18px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.fixes-all span { color: var(--dim); font-size: 14px; }
 
 /* Light version: chosen with the button in the header, kept in localStorage */
 html[data-theme="light"] {
@@ -334,3 +332,26 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
 }
 /* A long link does not widen its card past the page */
 .cards > * { min-width: 0; overflow-wrap: anywhere; }
+
+/* the number of bug fixes, large, at the top of its section */
+.fixhero { display: flex; align-items: center; gap: 28px; padding: 22px 28px; margin: 0 0 18px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--panel); }
+.fixhero .n { font-size: 84px; line-height: 1; font-weight: 800; color: var(--accent-hi); }
+.fixhero .t { flex: 1; }
+.fixhero .t b { display: block; font-size: 24px; margin-bottom: 4px; }
+.fixhero .t span { color: var(--dim); }
+.fixhero .btn { padding: 12px 22px; font-size: 17px; white-space: nowrap; background: var(--accent); border-color: var(--accent); color: #fff; }
+.fixhero .btn:hover { background: var(--accent-hi); border-color: var(--accent-hi); }
+/* the same number and the tests, under the introduction */
+.proof { display: flex; gap: 12px; margin: 16px 0 4px 6px; }
+.proof a { flex: 1; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--dim); font-size: 15px; line-height: 1.25; }
+.proof a:hover { border-color: var(--accent-hi); text-decoration: none; }
+.proof b { font-size: 32px; line-height: 1; color: var(--accent-hi); }
+@media (min-width: 801px) { .stats.hl.two { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) {
+  .fixhero { flex-wrap: wrap; gap: 12px 18px; padding: 18px; }
+  .fixhero .n { font-size: 64px; }
+  .fixhero .t { flex-basis: 100%; }
+  .fixhero .btn { width: 100%; text-align: center; }
+  .proof { margin-left: 0; }
+  .proof a { flex-direction: column; align-items: flex-start; gap: 4px; }
+}

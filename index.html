@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0)n=A[Math.floor(Date.now()/864e5)%A.length];if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261221k">
-<link rel="stylesheet" href="assets/alt.css?v=20261223g">
+<link rel="stylesheet" href="assets/alt.css?v=20261223h">
 </head>
 <body>
 
@@ -44,6 +44,10 @@
       </div>
       <hr class="rule">
       <p class="lead">Custom firmware based on Onion. It keeps Onion's menus, themes, emulators and folder layout, and adds fixes, performance improvements and new features developed and tested on real hardware.</p>
+      <div class="proof">
+        <a href="#fixes"><b>461</b>bug fixes since Onion 4.4.0 beta</a>
+        <a href="#compare"><b>2,638</b>automated tests before every release</a>
+      </div>
       <p class="accent-note"><span class="sw"></span>Today's accent colour: <span class="accent-name">Red</span>. RedOnion has 15, chosen in Tweaks.</p>
 
       <div class="panel">
@@ -144,8 +148,7 @@
     <div class="wrap">
       <h2>RedOnion and Onion</h2>
       <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The boot, game cache and global search figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta and RedOnion 4.6.1 Tester 7 on the same device; the 4.6.2 figures are from a test build, not released yet, on another Miyoo Mini+, counted on the video frames of 4 cold boots; game cache, global search and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion; game cache with 5,000 arcade games and 15,000 images; global search with about 4,000 results (an extreme search: Onion slows down with more results). The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
-      <div class="stats hl">
-        <div><b>461</b><span>Bug fixes since RedOnion started from Onion 4.4.0 beta, in the code it shares with Onion and in its own. <a class="own-line" href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/BUG-FIXES.md">See the full list</a></span></div>
+      <div class="stats hl two">
         <div><b>2,638</b><span>Automated tests, all passing, run before every release (Onion:&nbsp;1)</span></div>
         <div><b>~9.3 s</b><span>Boot to the main menu from the green LED, 4.6.2 test build<br>(4.6.1: ~10&nbsp;s, Onion: ~17&nbsp;s)</span></div>
       </div>
@@ -164,7 +167,12 @@
   <section id="fixes">
     <div class="wrap">
       <h2>Bug fixes</h2>
-      <p class="sub"><b>461 bug fixes</b> since RedOnion started from Onion 4.4.0 beta, counted one by one in the commit history up to 4.6.1. They cover the code RedOnion shares with Onion and its own additions. Some examples:</p>
+      <div class="fixhero">
+        <div class="n">461</div>
+        <div class="t"><b>bug fixes</b><span>Since RedOnion started from Onion 4.4.0 beta, counted one by one in the commit history up to 4.6.1. They cover the code RedOnion shares with Onion and its own additions.</span></div>
+        <a class="btn" href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/BUG-FIXES.md">See all 461 fixes</a>
+      </div>
+      <p class="sub">Some examples. Each one links to its commit, which describes the problem and the fix.</p>
       <div class="cards two">
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l1.5 2.5M16 2l-1.5 2.5M9 7h6a3 3 0 0 1 3 3v4a6 6 0 0 1-12 0v-4a3 3 0 0 1 3-3zM12 11v8M3 13h3M18 13h3M4 7l2.5 2M20 7l-2.5 2"/></svg>Standby, power and battery</span></h3>
@@ -199,7 +207,6 @@
           </ul>
         </div>
       </div>
-      <p class="fixes-all"><a class="btn" href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/BUG-FIXES.md">See all 461 fixes</a> <span>Each one links to its commit, which describes the problem and the fix.</span></p>
     </div>
   </section>
 
@@ -379,7 +386,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261220a"></script>
+<script src="assets/site.js?v=20261223h"></script>
 <script src="assets/compare.js?v=20261223h"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="assets/theme.js?v=20261221f"></script>
