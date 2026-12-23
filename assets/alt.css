@@ -399,3 +399,16 @@ h2.label, h3.label { justify-content: center; text-align: center; }
 @media (min-width: 1100px) { #features h3.label .t { letter-spacing: 0.03em; white-space: nowrap; } }
 /* a section reached from a link takes the keyboard, without a frame */
 section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
+/* narrow screens: the download right after the introduction, before the devices */
+@media (max-width: 1000px) {
+  .alt-left, .alt-right { display: contents; }
+  .alt-left > .panel { order: 2; }
+  .alt-right > .panel:first-child { order: 1; }
+  .alt-right > .panel:last-child { order: 3; }
+}
+.cmp-table + .cmp-table { margin-top: 8px; }
+.cmp-table > p { color: var(--dim); font-size: 15px; margin: 10px 0 0; }
+#fixes .fixhero { margin-top: 18px; }
+/* the links of the projects at the same height */
+#projects .card { display: flex; flex-direction: column; }
+#projects .card .more { margin-top: auto; }
