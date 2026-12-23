@@ -355,7 +355,7 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
   .fixhero .t span, .fixhero .btn { grid-column: 1 / -1; }
   .fixhero .btn { text-align: center; }
   .proof { margin-left: 0; }
-  .proof a { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .proof a { flex-direction: column; align-items: center; text-align: center; gap: 4px; }
 }
 
 /* Two columns: the panels of a row start and end at the same height, and the
