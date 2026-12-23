@@ -392,3 +392,10 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
 
 /* captions in the middle, under their picture */
 figcaption { text-align: center; }
+
+/* every card and panel title in the middle, as in Development */
+h2.label, h3.label { justify-content: center; text-align: center; }
+/* so that the longest title of three cards in a row stays on one line */
+@media (min-width: 1100px) { #features h3.label .t { letter-spacing: 0.03em; white-space: nowrap; } }
+/* a section reached from a link takes the keyboard, without a frame */
+section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }

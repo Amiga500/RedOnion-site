@@ -44,3 +44,30 @@
   });
   show();
 })();
+
+// A menu link left its #section in the address, and every refresh then went
+// back to that section. A link to a section of this page now only scrolls;
+// one from outside works as before and is taken off the address once there.
+(function () {
+  if (!window.history || !history.replaceState) return;
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest && e.target.closest("a[href*='#']");
+    if (!a || a.target || a.pathname.replace(/index\.html$/, "") !== location.pathname.replace(/index\.html$/, "") ||
+        a.host !== location.host || a.hash.length < 2) return;
+    var to = document.getElementById(a.hash.slice(1));
+    if (!to) return;
+    e.preventDefault();
+    // a step of its own in the history: Back returns to where the reader was
+    history.pushState(null, "", location.pathname + location.search);
+    to.scrollIntoView();
+    // the keyboard goes on from the section, as with a normal link
+    if (!to.hasAttribute("tabindex")) to.setAttribute("tabindex", "-1");
+    to.focus({ preventScroll: true });
+  });
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+    }, 600);
+  });
+})();
