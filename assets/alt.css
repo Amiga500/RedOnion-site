@@ -208,6 +208,10 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-bar { height: 14px; border-radius: 0 4px 4px 0; }
 .cmp-bar.onion { background: var(--c-onion); }
 .cmp-bar.red { background: var(--c-red); }
+/* A build not released yet: darker oblique lines on the accent, its name beside it */
+.cmp-bar.red.dev { background: repeating-linear-gradient(135deg, rgba(0,0,0,0) 0 5px, rgba(0,0,0,.38) 5px 10px), var(--c-red); flex: none; }
+.cmp-track:has(.dev) { display: flex; align-items: center; gap: 8px; }
+.cmp-dev { color: var(--dim); font-size: 13px; line-height: 14px; white-space: nowrap; }
 .cmp-val { width: 78px; flex: none; font-size: 14px; color: var(--text); font-variant-numeric: tabular-nums; }
 .cmp-table { margin-top: 14px; color: var(--dim); font-size: 14px; }
 .cmp-table summary { cursor: pointer; color: var(--accent-hi); }
@@ -216,6 +220,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-table td:not(:first-child), .cmp-table th:not(:first-child) { text-align: right; white-space: nowrap; }
 .cmp-tip { position: absolute; z-index: 20; background: var(--tip-bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 13px; pointer-events: none; }
 @media (max-width: 860px) { #cmp-rows { grid-template-columns: 1fr; } }
+@media (max-width: 430px) { .cmp-val { width: 60px; } .cmp-track:has(.dev) { gap: 6px; } .cmp-dev { font-size: 12px; } }
 
 /* beta or test build older than the stable release */
 .older { color: var(--amber); font-size: 14px; }
