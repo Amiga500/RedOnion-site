@@ -53,9 +53,9 @@
   b.type = "button";
   b.className = "pages-stop";
   function label() {
-    b.innerHTML = stopped ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
-      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
-    b.title = stopped ? "Turn the pages automatically" : "Stop turning the pages";
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' +
+      (stopped ? 'M8 5v14l11-7z"/></svg>Play' : 'M7 5h4v14H7zM13 5h4v14h-4z"/></svg>Pause');
+    b.title = stopped ? "Play: turn the pages automatically" : "Pause: stop turning the pages";
     b.setAttribute("aria-label", b.title);
   }
   b.addEventListener("click", function () {
@@ -64,7 +64,7 @@
     label();
   });
   label();
-  root.querySelector(".sub").appendChild(b);
+  root.querySelector(".wrap").insertBefore(b, root.querySelector(".cards"));
 
   var wrap = root.querySelector(".cards");
   wrap.addEventListener("mouseenter", function () { over = true; });

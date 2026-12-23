@@ -429,6 +429,9 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 #features .dots button::before { content: ""; width: 9px; height: 9px; border-radius: 5px; background: var(--dim); opacity: 0.45; transition: width .2s, opacity .2s, background .2s; }
 #features .dots button:hover::before { opacity: 0.8; }
 #features .dots button[aria-current]::before { width: 20px; background: var(--accent-hi); opacity: 1; }
-.pages-stop { width: 28px; height: 28px; margin-left: 8px; padding: 5px; border: 0; background: none; color: var(--dim); cursor: pointer; vertical-align: middle; }
-.pages-stop:hover { color: var(--accent-hi); }
-.pages-stop svg { display: block; width: 18px; height: 18px; fill: currentColor; }
+/* the button that stops them: at the right edge, over the last card */
+#features .wrap { position: relative; }
+.pages-stop { position: absolute; top: 29.6px; right: 20px; min-width: 104px; height: 40px; padding: 0 16px 0 12px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); border-radius: 20px; background: var(--panel); color: var(--text); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.pages-stop:hover { border-color: var(--accent-hi); }
+.pages-stop svg { display: block; width: 22px; height: 22px; fill: var(--accent-hi); }
+@media (max-width: 900px) { .pages-stop { position: static; display: flex; margin: -12px 0 12px auto; } }
