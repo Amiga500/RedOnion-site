@@ -7,7 +7,7 @@
   padding-bottom: 22px;
 }
 body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, var(--glow), transparent 70%) no-repeat; }
-.alt-left, .alt-right { display: flex; flex-direction: column; gap: 18px; }
+.alt-left, .alt-right, .alt-intro { display: flex; flex-direction: column; gap: 18px; }
 
 .alt-brand { display: flex; align-items: center; gap: 22px; padding: 18px 0 0 6px; }
 /* The small logo in the header and footer: the same mark, in the accent of the day. */
@@ -21,8 +21,8 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
 .tagline { color: var(--dim); font-size: 21px; margin: 10px 0 0; }
 .rule { width: 90px; border: 0; border-top: 3px solid var(--accent); margin: 6px 0 0 6px; }
 /* On the home page the bar is as wide as the logo above it, and starts with it. */
-.alt-left > .rule { width: 118px; margin-left: 6px; }
-@media (max-width: 520px) { .alt-left > .rule { width: 72px; margin-left: 0; } }
+.alt-intro > .rule { width: 118px; margin-left: 6px; }
+@media (max-width: 520px) { .alt-intro > .rule { width: 72px; margin-left: 0; } }
 .alt-left .lead { color: var(--dim); font-size: 18px; margin: 0 0 4px 6px; }
 
 .panel {
@@ -354,4 +354,22 @@ html[data-accent] .alt-brand h1 span, html[data-accent] .brand b { color: var(--
   .fixhero .btn { width: 100%; text-align: center; }
   .proof { margin-left: 0; }
   .proof a { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+/* Two columns: the panels of a row start and end at the same height, and the
+   introduction starts at the edge of the panel below it. */
+.alt-intro > .alt-brand { padding-left: 0; }
+.alt-intro > .rule, .alt-intro > .lead, .alt-intro > .accent-note, .alt-intro > .proof { margin-left: 0; }
+@media (min-width: 1001px) {
+  .alt-top { grid-template-rows: auto auto; }
+  .alt-left, .alt-right { display: contents; }
+  .alt-intro { grid-area: 1 / 1; }
+  .alt-right > .panel:first-child { grid-area: 1 / 2; }
+  .alt-left > .panel { grid-area: 2 / 1; }
+  .alt-right > .panel:last-child { grid-area: 2 / 2; }
+  .alt-intro > .proof { margin-top: auto; margin-bottom: 0; }
+  .alt-right > .panel { display: flex; flex-direction: column; }
+  .alt-right > .panel .ota { margin-top: auto; }
+  .alt-right .steps { flex: 1; display: flex; flex-direction: column; }
+  .alt-right .steps li { flex: 1; }
 }
