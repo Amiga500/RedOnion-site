@@ -16,8 +16,8 @@
 // boots on a Mini+ (23/12/2026), from the first frame without the Miyoo logo to
 // the first with the whole menu: 2.03 s in each, one frame is 0.03 s. From
 // the first frame with the green LED on: 9.25 s in three, 8.69 s in one.
-// Automated tests: 4.6.1 Tester 7, 2,625 in total (2,118 C unit tests and
-// 507 shell script tests), all passing. Each row has its own scale.
+// Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
+// 510 shell script tests), all passing. Each row has its own scale.
 (function () {
   "use strict";
 
@@ -34,7 +34,7 @@
     { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
     { label: "Memory leaked per cache lookup, 5,000 games (PC)", onion: 700, red: 0, show: ["~0.7 MB", "0"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
-    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2625, show: ["1", "2,625"], better: "higher" },
+    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher" },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
 
