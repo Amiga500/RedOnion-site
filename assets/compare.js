@@ -16,16 +16,20 @@
 // boots on a Mini+ (23/12/2026), from the first frame without the Miyoo logo to
 // the first with the whole menu: 2.03 s in each, one frame is 0.03 s. From
 // the first frame with the green LED on: 9.25 s in three, 8.69 s in one.
+// Fast boot, an option, off by default (1200 MHz, no overclock, no RedOnion
+// logo): 4.6.2-dev11, same method and console, 4 cold boots: 1.10, 0.93, 0.90
+// and 0.90 s from the Miyoo logo, 8.36 s from the LED in the two where it is
+// seen coming on.
 // Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
 // 510 shell script tests), all passing. Each row has its own scale.
 (function () {
   "use strict";
 
   var ROWS = [
-    { label: "Boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
-      dev: { value: 9.25, show: "~9.3 s", name: "4.6.2 test build" } },
-    { label: "From the end of the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
-      dev: { value: 2.03, show: "~2.0 s", name: "4.6.2 test build" } },
+    { label: "Mini+: boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
+      dev: [{ value: 9.25, show: "~9.3 s", name: "4.6.2 test build" }, { value: 8.36, show: "~8.4 s", name: "4.6.2, fast boot on" }] },
+    { label: "Mini+: end of the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
+      dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
     { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
     { label: "Global search on all consoles, ~4,000 results", onion: 58, red: 2, show: ["58 s", "2 s"], better: "lower" },
@@ -50,7 +54,7 @@
     return e;
   }
 
-  function bar(kind, value, max, shown, row) {
+  function bar(kind, value, max, shown, row, dev) {
     var line = el("div", "cmp-line");
     var track = el("div", "cmp-track");
     var b = el("div", "cmp-bar " + kind);
@@ -60,9 +64,9 @@
     line.appendChild(track);
     line.appendChild(el("span", "cmp-val", shown));
     var name = kind === "onion" ? "Onion" : "RedOnion";
-    if (kind === "red dev") {
-      name += " " + row.dev.name;
-      track.appendChild(el("span", "cmp-dev", row.dev.name));
+    if (dev) {
+      name += " " + dev;
+      track.appendChild(el("span", "cmp-dev", dev));
     }
     line.tabIndex = 0;
     line.setAttribute("aria-label", row.label + ", " + name + ": " + shown);
@@ -89,14 +93,14 @@
     item.appendChild(head);
     item.appendChild(bar("onion", r.onion, max, r.show[0], r));
     item.appendChild(bar("red", r.red, max, r.show[1], r));
-    if (r.dev) item.appendChild(bar("red dev", r.dev.value, max, r.dev.show, r));
+    (r.dev || []).forEach(function (d) { item.appendChild(bar("red dev", d.value, max, d.show, r, d.name)); });
     rows.appendChild(item);
 
     if (tbody) {
       var tr = el("tr");
       tr.appendChild(el("td", "", r.label + " (" + r.better + " is better)"));
       tr.appendChild(el("td", "", r.show[0]));
-      tr.appendChild(el("td", "", r.show[1] + (r.dev ? " (" + r.dev.name + ": " + r.dev.show + ")" : "")));
+      tr.appendChild(el("td", "", r.show[1] + (r.dev || []).map(function (d) { return " (" + d.name + ": " + d.show + ")"; }).join("")));
       tbody.appendChild(tr);
     }
   });

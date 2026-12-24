@@ -331,9 +331,9 @@
   <section id="compare">
     <div class="wrap">
       <h2>RedOnion and Onion</h2>
-      <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The 4.6.2 figures are from a test build, not released yet.</p>
+      <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The 4.6.2 figures are from test builds.</p>
       <div class="stats hl">
-        <div><b>~9.3 s</b><span>Boot to the main menu, 4.6.2 test build<br>(4.6.1: ~10&nbsp;s, Onion: ~17&nbsp;s)</span></div>
+        <div><b>~9.3 s</b><span>Boot to the main menu, 4.6.2 test build<br>(fast boot: ~8.4&nbsp;s, Onion: ~17&nbsp;s)</span></div>
         <div><b>~1 s</b><span>Game cache, 5,000 arcade games<br>(Onion: 330&nbsp;s)</span></div>
         <div><b>2 s</b><span>Global search, ~4,000 results<br>(Onion: 58&nbsp;s)</span></div>
       </div>
@@ -346,7 +346,7 @@
         </details>
         <details class="cmp-table">
           <summary>How it was measured</summary>
-          <p>The boot, game cache and global search figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta and RedOnion 4.6.1 Tester 7 on the same device; the 4.6.2 figures are from a test build, not released yet, on another Miyoo Mini+, counted on the video frames of 4 cold boots; game cache, global search and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion; game cache with 5,000 arcade games and 15,000 images; global search with about 4,000 results (an extreme search: Onion slows down with more results). The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
+          <p>The boot, game cache and global search figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta and RedOnion 4.6.1 Tester 7 on the same device; the 4.6.2 figures are from test builds on another Miyoo Mini+, counted on the video frames of 4 cold boots; fast boot is an option of 4.6.2, off by default, without the RedOnion logo, counted the same way (the time from the LED on 2 of the 4 boots); game cache, global search and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion; game cache with 5,000 arcade games and 15,000 images; global search with about 4,000 results (an extreme search: Onion slows down with more results). The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
         </details>
       </div>
       <div class="cmp-tip" id="cmp-tip" role="status" hidden></div>
@@ -513,7 +513,7 @@
 </footer>
 
 <script src="assets/site.js?v=20261223k"></script>
-<script src="assets/compare.js?v=20261223h"></script>
+<script src="assets/compare.js?v=20261223w"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="assets/pages.js?v=20261223b"></script>
 <script src="assets/theme.js?v=20261223p"></script>
