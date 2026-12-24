@@ -28,7 +28,7 @@
   var ROWS = [
     { label: "Mini+: boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
       dev: [{ value: 9.25, show: "~9.3 s", name: "4.6.2 test build" }, { value: 8.36, show: "~8.4 s", name: "4.6.2, fast boot on" }] },
-    { label: "Mini+: end of the boot logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
+    { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
     { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },

@@ -435,3 +435,18 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 .pages-stop:hover { border-color: var(--accent-hi); }
 .pages-stop svg { display: block; width: 22px; height: 22px; fill: var(--accent-hi); }
 @media (max-width: 900px) { .pages-stop { position: static; display: flex; margin: -12px 0 12px auto; } }
+
+/* The next version: three pictures with their text, the rest and the button below */
+.nextrel figure { margin: 0; padding: 14px; }
+.nextrel img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.nextrel figcaption { margin-top: 14px; text-align: center; color: var(--dim); font-size: 15px; line-height: 1.45; }
+.nextrel figcaption b { display: block; margin-bottom: 4px; color: var(--text); font-size: 18px; }
+.next-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 20px; }
+.next-foot p { margin: 0; color: var(--dim); }
+.next-foot .btn { flex: none; white-space: nowrap; }
+@media (min-width: 521px) {
+  /* tablets: the three stay on one row */
+  .cards.nextrel { grid-template-columns: repeat(3, 1fr); }
+  .cards.nextrel:not(.two) > :last-child:nth-child(odd) { grid-column: auto; }
+}
+@media (max-width: 700px) { .next-foot { display: block; } .next-foot .btn { display: block; margin-top: 14px; text-align: center; } }
