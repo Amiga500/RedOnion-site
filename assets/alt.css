@@ -626,3 +626,10 @@ nav a.nav-new:hover { color: var(--text); }
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 @media (min-width: 701px) { .cards.nextrel.duo { grid-template-columns: 1fr 1fr; } .nextrel.duo .wide { grid-column: 1 / -1; } }
 @media (max-width: 700px) { .nextrel .trio { grid-template-columns: 1fr 1fr; gap: 8px; } .nextrel .trio img:first-child { grid-column: 1 / -1; } }
+
+/* Above the header: the way to the next version. Only the dot keeps beating, slowly */
+.next-bar { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 8px 16px; background: var(--accent); color: #fff; font-size: 14.5px; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: none; }
+.next-bar:hover { text-decoration: underline; color: #fff; }
+.live-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+@keyframes live-beat { 50% { opacity: .15; } }
+@media (prefers-reduced-motion: no-preference) { .live-dot { animation: live-beat 1.6s ease-in-out infinite; } }
