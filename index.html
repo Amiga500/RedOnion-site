@@ -5,10 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RedOnion: custom firmware for the Miyoo Mini family</title>
 <meta name="description" content="RedOnion is a custom firmware based on Onion for the Miyoo Mini, Mini v4, Mini+ and Mini Flip, with fixes, performance improvements and new features tested on real hardware.">
+<link rel="canonical" href="https://amiga500.github.io/RedOnion-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RedOnion">
+<meta property="og:title" content="RedOnion: custom firmware for the Miyoo Mini family">
+<meta property="og:description" content="RedOnion is a custom firmware based on Onion for the Miyoo Mini, Mini v4, Mini+ and Mini Flip, with fixes, performance improvements and new features tested on real hardware.">
+<meta property="og:url" content="https://amiga500.github.io/RedOnion-site/">
+<meta property="og:image" content="https://amiga500.github.io/RedOnion-site/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The RedOnion logo beside screenshots of the main menu and the console carousel">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0)n=A[Math.floor(Date.now()/864e5)%A.length];if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
-<link rel="stylesheet" href="assets/style.css?v=20261223j">
-<link rel="stylesheet" href="assets/alt.css?v=20261223x">
+<link rel="stylesheet" href="assets/style.css?v=20261225y">
+<link rel="stylesheet" href="assets/alt.css?v=20261225y">
 </head>
 <body>
 
@@ -17,14 +28,15 @@
     <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>Red</b>Onion</span></a>
     <nav>
       <ul>
-        <li><a href="index.html#download">Download</a></li><li><a href="index.html#downloads">Channels</a></li>
-        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#download">Download</a></li>
+        <li><a href="index.html#downloads">Channels</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
         <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html">Install</a></li>
         <li><a href="themes.html">Themes</a></li>
+        <li><a href="faq.html">FAQ</a></li>
         <li><a href="index.html#development">Development</a></li>
-        <li><a href="index.html#projects">Projects</a></li>
-        <li></li>
       </ul>
     </nav>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to the light version"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button class="theme-toggle accent-toggle" id="accent-toggle" type="button" aria-label="Show the next accent colour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.7-.8 1.7-1.6 0-.9-.7-1.3-.7-2.2 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5z"/><circle class="dot" cx="7.6" cy="11.2" r="1.9"/><circle class="dot" cx="10.8" cy="7.4" r="1.9"/><circle class="dot" cx="15.4" cy="8.4" r="1.9"/></svg></button>
@@ -125,6 +137,7 @@
         </div>
       </div>
 
+
       <div class="stats">
         <div><b id="total-main">&ndash;</b><span><a href="https://github.com/Amiga500/Onion/releases">RedOnion</a> downloads</span></div>
         <div><b id="total-testers">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-testers/releases">Test build</a> downloads</span></div>
@@ -146,17 +159,36 @@
         </figure>
         <figure class="card">
           <img src="assets/img/home-stripes-orange.png" width="640" height="480" loading="lazy" alt="The main menu in orange with other icons, over a background of diagonal stripes">
-          <figcaption><b>Home screen icons</b>Ten icon sets to choose from, or a different icon for each tab.</figcaption>
+          <figcaption><b>Home screen icons</b>20 icon sets to choose from, or a different icon for each tab.</figcaption>
         </figure>
         <figure class="card">
           <img src="assets/img/home-background-blue.png" width="640" height="480" loading="lazy" alt="The main menu in blue, over a background of small app icons">
-          <figcaption><b>Your own background</b>Choose one of 15 backgrounds, or use a PNG or JPG picture of yours.</figcaption>
+          <figcaption><b>Your own background</b>Choose one of 30 backgrounds, or use a PNG or JPG picture of yours.</figcaption>
         </figure>
       </div>
       <div class="next-foot">
         <p>Also new: faster boot, renaming and hiding games, a battery saver and a BIOS check.</p>
         <a class="btn" href="https://www.reddit.com/r/RedOnionOfficial/comments/1ys9pce/redonion_462_in_development_faster_boot_and_a_new/">Read the post on Reddit</a>
       </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="sub">15 accent colours and 7 theme styles, all changed from Tweaks.</p>
+      <div class="shots">
+        <figure><span class="sl"><img src="assets/img/main-menu-dark.png" alt="Main menu in the Dark style" width="640" height="480" loading="lazy"></span><figcaption>Main menu, Dark style</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/games-grid-purple-ms-dos.png" alt="Console grid with the purple accent" width="640" height="480" loading="lazy"></span><figcaption>Console grid</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/games-list-fuchsia.png" alt="Console list with console pictures and the fuchsia accent" width="640" height="480" loading="lazy"></span><figcaption>Console list with pictures</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/search-red.png" alt="Search keyboard with the red accent" width="640" height="480" loading="lazy"></span><figcaption>Search</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/main-menu-gradient.png" alt="Main menu in the Gradient style" width="640" height="480" loading="lazy"></span><figcaption>Main menu, Gradient style</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/apps-blue.png" alt="Apps list with the blue accent" width="640" height="480" loading="lazy"></span><figcaption>Apps</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/tweaks-search-orange.png" alt="Search settings in Tweaks with three results for the blue light filter" width="640" height="480" loading="lazy"></span><figcaption>Search settings in Tweaks</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/redamp-ambient-radio.png" alt="RedAmp playing Deep Drone from its Ambient Radio" width="640" height="480" loading="lazy"></span><figcaption>RedAmp, Ambient Radio</figcaption></figure>
+        <figure><span class="sl"><img src="assets/img/displaycal.png" alt="DisplayCal with the red, green, blue and warmth controls and colour bars" width="640" height="480" loading="lazy"></span><figcaption>DisplayCal</figcaption></figure>
+      </div>
+      <div class="shots-bar"><a class="btn" href="gallery.html">All screenshots and videos</a></div>
     </div>
   </section>
 
@@ -174,7 +206,7 @@
                 <li>Flat ROM lists: all the games of a console in one list, including those in subfolders.</li>
                 <li>Apps as a grid or a list; each app can be hidden or moved.</li>
                 <li>Classic or rounded covers, with adjustable width and alignment.</li>
-                <li>Tweaks on six tiles, with a search that finds any setting by a few letters of its name.</li>
+                <li>Tweaks in six sections, with a search that finds any setting by a few letters of its name.</li>
                 <li>Swap A/B in menus, for those who prefer B to confirm.</li>
               </ul>
             </div>
@@ -228,8 +260,8 @@
                 <li>RetroArch with V-Sync on: no more pops and crackles after a few minutes of play.</li>
                 <li>Lower CPU use while a long name scrolls.</li>
                 <li>SSH, FTP and the other services start when Wi-Fi is turned on from the menu.</li>
-                <li>More than 2,600 automated tests before every release, plus tests on real hardware.</li>
-                <li>More than 450 bug fixes since Onion 4.4.0 beta.</li>
+                <li>Game lists kept from Onion receive the index used by Open MainUI.</li>
+                <li>A Wi-Fi power save option in Tweaks (experimental, on by default).</li>
               </ul>
             </div>
             <div class="pg">
@@ -303,7 +335,7 @@
                 <li>Kids Mode by Veuks, with a PIN, a session timer and saves of its own.</li>
                 <li>An optional All games list, with every console in one place.</li>
                 <li>GameTank, with experimental support.</li>
-                <li>Screen recorder with four profiles, from 10 to 30 frames per second.</li>
+                <li>Screen recorder with four profiles, and a frame rate from 10 to 30.</li>
                 <li>Updates over Wi-Fi through a new graphical OTA application.</li>
               </ul>
             </div>
@@ -332,24 +364,82 @@
     </div>
   </section>
 
-  <section id="screenshots">
+  <section id="comments">
     <div class="wrap">
-      <h2>Screenshots</h2>
-      <p class="sub">15 accent colours and 7 theme styles, all changed from Tweaks.</p>
-      <div class="shots">
-        <figure><img src="assets/img/main-menu-blue.png" alt="Main menu with the blue accent" width="640" height="480" loading="lazy"><figcaption>Main menu, blue accent</figcaption></figure>
-        <figure><img src="assets/img/main-menu-dark.png" alt="Main menu in the Dark style" width="640" height="480" loading="lazy"><figcaption>Main menu, Dark style</figcaption></figure>
-        <figure><img src="assets/img/games-carousel-gold.png" alt="Console carousel with the gold accent" width="640" height="480" loading="lazy"><figcaption>Console carousel</figcaption></figure>
-        <figure><img src="assets/img/games-grid-purple-ms-dos.png" alt="Console grid with the purple accent" width="640" height="480" loading="lazy"><figcaption>Console grid</figcaption></figure>
-        <figure><img src="assets/img/games-list-fuchsia.png" alt="Console list with console pictures and the fuchsia accent" width="640" height="480" loading="lazy"><figcaption>Console list with pictures</figcaption></figure>
-        <figure><img src="assets/img/search-red.png" alt="Search keyboard with the red accent" width="640" height="480" loading="lazy"><figcaption>Search</figcaption></figure>
-        <figure><img src="assets/img/main-menu-gradient.png" alt="Main menu in the Gradient style" width="640" height="480" loading="lazy"><figcaption>Main menu, Gradient style</figcaption></figure>
-        <figure><img src="assets/img/apps-blue.png" alt="Apps list with the blue accent" width="640" height="480" loading="lazy"><figcaption>Apps</figcaption></figure>
-        <figure><img src="assets/img/tweaks-tiles-orange.png" alt="Tweaks home page with six tiles: Look, Home, Play, Screen, System and All settings" width="640" height="480" loading="lazy"><figcaption>Tweaks</figcaption></figure>
-        <figure><img src="assets/img/tweaks-search-orange.png" alt="Search settings in Tweaks with three results for the blue light filter" width="640" height="480" loading="lazy"><figcaption>Search settings in Tweaks</figcaption></figure>
-        <figure><img src="assets/img/gameswitcher-apotris.png" alt="GameSwitcher showing Apotris, a free block stacking game" width="640" height="480" loading="lazy"><figcaption>GameSwitcher (Apotris by akouzoukos, AGPL-3.0)</figcaption></figure>
-        <figure><img src="assets/img/battery-monitor-pmic.png" alt="Battery Monitor with live power readings and battery settings" width="640" height="480" loading="lazy"><figcaption>Battery Monitor (Mini Plus, Mini Flip)</figcaption></figure>
+      <h2>What people say</h2>
+      <p class="sub">A selection of Reddit comments, in the words of who wrote them. Names are left out.</p>
+      <div class="says" id="says">
+        <blockquote class="long"><p>It’s truly amazing and exciting to see all the changes and improvements you’ve made for the Miyoo Mini community! Your dedication, hard work, and passion for making our favorite handheld console even better are truly admirable. What you’re doing means a lot, not only to developers but also to everyday Miyoo Mini users who continue to enjoy their devices thanks to the new features, improvements, and possibilities you’re bringing to the community. It’s wonderful to know that people like you are helping the Miyoo Mini community continue to grow and evolve. Thank you so much for your hard work and for never giving up on improving this amazing device. Keep up the fantastic work! Many more Miyoo Mini users will surely appreciate and benefit from your future projects!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>Thank you once more for all the effort, a device is just a device, what really makes it come alive is the community around it. I dont take this for granted and I want to point out that I really really appreciate people like you keeping stuff alive and evolving! I know how much effort stuff like it takes and most people dont realize what goes into all of this! amazing work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>This is absolutely amazing, and the speed is incredible. I installed the system on my backup Miyoo, which I use for tinkering, and surprisingly, I haven’t run into a single major issue. Basically, the only thing I had to sort out was Yabadabadoo not working, which I use to emulate some Saturn games like Sakura Wars. But after copying the files over again, everything works perfectly. Thanks again, and I’m looking forward to future updates. Amazing work, and I’m really happy to see how much care the community puts into the Miyoo and Onion upgrades.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>RedOnion work great and currently they just focused on fixing existing bugs and minor improvements. I like it a lot and feels more optimized and responsive. Most changes are to the UI and they haven’t changed retroarch or messed with cores yet, gaming wise it works the same and has the same cores and performance.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>Thank you for developing this! Seeing RedOnion with so many frequent news was what motivated me to finally buy a Mini Flip. [...] Everything worked perfectly with RedOnion.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>I appreciate all your hard work. Please let me know if you need help with testing. I can contribute what I can</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>I’m a mini flip tester and have to say that its been great [...] Looking forward to see the user base grow as others see how well it works. Thanks to the devs for their time and efforts!!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote class="long"><p>I now use RedOnion, and I think it runs significantly better than the original firmware, mostly because of the numerous bug fixes and overall performance improvements. It just feels faster and more polished.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>I was skeptical before, but I decided to give your version a shot and I really like it. I do notice the OS overall just being snappier and more responsive than mainline Onion, while at the same time not adding much fluff. [...] so far I’ve yet to notice any downsides, so I’m very satisfied!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>[...] the game switcher was always pretty janky to me and with Red Onion it now works literally perfectly. No more lag when switching the games and saving them like before. The UI is upgraded and you can now enable video previews with the cover art. Including walkthroughs, manuals etc. The whole UI is now more snappy and games start up faster.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>All of this is super impressive and motivating. The Miyoo devices deserve all that love from you guys ! With an optimized OS + all the ports that are coming, this console really continues to shine even with only its little SOC and 128Mb of ram.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>[...] it’s faster, has longer battery life and most importantly (at least to me) stresses the SD card way less often. Plus (again) it’s actively maintained, AI or not. Updates are coming out every few days.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>Happy to report that the update went seamlessly! I simply copied the files from the ZIP right over my existing files, and everything worked perfectly. Even better, a screen glitching bug on the Mini Flip appears to be fixed in RedOnion!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>I made a backup of my SD card, and then updated the installation with your latetest version. Boot time is much quicker. All my settings and saves are still there. [...] I am very happy that a lot of people working on improving the Mini and Onion!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>[...] First of all, thank you so much for all your hard work on RedOnion. It’s really amazing and I love the new Saved Games feature with preview screenshots! [...] Thanks again for everything you do!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] I also want to mention that I love the Red Onion splash graphics. They look so nice!! whoever is making them is doing an excellent job!!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Thank you so much for this update! My issues with the Gameswitcher are now solved! [...] All to help this amazing project.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Ran all tests and didn’t have any issues. [...] This seems ideal to me.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>[...] I just installed RedOnion 4.5.0 fresh from scratch and so far it’s been great! Thanks a ton for all your efforts, looks like a fantastic project. [...] Keep up the great work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Insane work, thank you. [...] It’s near Perfect thanks to RedOnion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] As always thank you for making my device even better for me personally and the community as a whole.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>My life changed when I installed RedOnion, it’s just so much faster and responsive</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>thank you all for the incredible OS you made i absolutely love it and i am using the purple color on my black miyoo mini plus</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>List View!! Thank you!! I’ve been wanting this on Onion for so long!!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Switched to Red Onion and it’s leagues ahead but Onion OS is still awesome.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] I just got a Miyoo Plus second hand, and converted it to Redonion. It feels so much nicer to use!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>Hella snappy! Great work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>I just dust off my mini plus because of red onion...</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] really enjoying the internet radio in RedAmp!!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>scraper is amazing, bravo team</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] Already a beast... Now your just putting frosting on the cake</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>I’ve been testing it and damn, it’s fast! Not only scrolling but everything.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Ok ok I’ll install it geez, why you got to make it so fast</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>This is crazy. Is my fastest handheld with the least amount of memory.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>Wow, that feels like a phone</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Good stuff guys keep it up!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>wow, it is so fast, great work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] Love the os, by the way! Thanks for all the hard work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] the community is the reason the Miyoo is the best SBC console to actually use everyday.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>OMG this is hugeee.... Thank u so much for ur hardwork.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote class="long"><p>thank you! i switched to minui because the game switcher was super sluggish on the onion os. tried redonion after reading a couple of posts [...] and it works like a charm now.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>That’s absolutely awesome. Thanks! OTA update sorted, time to get tinkering. Thanks for the first bit of good news today, and keep up the fantastic work. This is what a community should be all about!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Great to see the progress with this and seeing the reaction on YouTube to the video about it. Great work guys</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>RedOnion is the very best for Minis. Don’t be scurred!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Game info looks amazing</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>I use it and I really like it. Thank you so much for you effort!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>I am actually so stoked about this, thanks</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Thank you, this works! Now it is really fast :D</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>It’s a very fast and increasingly stable build.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Nice showcase! I’ve been enjoying this.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>updated flawlessly</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Wow, how did they do it? Onion was supposed to be at its best already</p><cite>Comment on r/MiyooMini, translated from Italian</cite></blockquote>
+        <blockquote><p>This is awesome, thank you!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>You’re amazing, thanks for sharing that!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Thank you, great work, as usual :-)</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>Appreciate all the good work.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>Lets go! Nice work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>Keep up the awesome work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] my 1st and only handheld and the things you guys do is amazing.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>I’m loving all the work the Red Onion team are doing.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] It brought my Miyoo’s back to life. It improved everything Onion had already and added some new features.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] It now looks beautiful. Thanks for all the hard work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote class="long"><p>Biggest news for me is that there’s finally an open source repo of MainUI. That’s damn nice [...] please don’t abandon this after two month but keep maintaining it for a while and try to make the best CFW for handhelds (which clearly is Onion) even better!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>I installed yesterday and tried it out. It worked great.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] Wish you all the best for this and will keep using red onion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] Thank you for all your hard works brother!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] thank you to everyone behind reedonion for your continued work and for making such great contributions to the community!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote><p>[...] it works great and it’s super responsive, it’s unreal</p><cite>Comment on r/MiyooMini</cite></blockquote>
+        <blockquote><p>[...] Once again, thank you for the commitment to keeping the community alive!</p><cite>Comment on r/MiyooMini, translated from Portuguese</cite></blockquote>
       </div>
+      <div class="says-bar"></div>
     </div>
   </section>
 
@@ -447,6 +537,7 @@
             <li><a href="https://github.com/Amiga500/Onion/compare">Open a pull request</a></li>
             <li><a href="install.html#testers">Become a tester</a></li>
             <li><a href="https://www.reddit.com/r/RedOnionOfficial/">Ask on Reddit</a></li>
+            <li><a href="faq.html">Frequently asked questions</a></li>
           </ul>
         </div>
       </div>
@@ -515,6 +606,9 @@
     </div>
     <div class="foot-col">
       <h4>Project</h4>
+      <a href="features.html">Features</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="faq.html">FAQ</a>
       <a href="https://github.com/Amiga500/Onion">Source code</a>
       <a href="https://github.com/Amiga500/Onion/releases">Releases</a>
       <a href="https://github.com/Amiga500/RedOnion-testers/releases">Test builds</a>
@@ -524,6 +618,7 @@
     <div class="foot-col">
       <h4>Community</h4>
       <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>
+      <a href="https://discord.gg/tMHGJr4bqA">Discord</a>
       <a href="https://github.com/Amiga500/Onion/issues">Issues</a>
       <a href="https://ko-fi.com/redonion">Ko-fi</a>
       <a href="https://www.paypal.com/donate/?hosted_button_id=8AYM4PQA2R7MY">PayPal</a>
@@ -537,10 +632,13 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261223k"></script>
+<script src="assets/site.js?v=20261225y"></script>
 <script src="assets/compare.js?v=20261223y"></script>
+<script src="assets/says.js?v=20261225y"></script>
+<script src="assets/shots.js?v=20261225y"></script>
+<script src="assets/zoom.js?v=20261225y"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="assets/pages.js?v=20261223b"></script>
-<script src="assets/theme.js?v=20261223p"></script>
+<script src="assets/theme.js?v=20261224a"></script>
 </body>
 </html>

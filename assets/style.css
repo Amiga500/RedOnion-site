@@ -259,3 +259,4 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 @media (max-width: 860px) { html { scroll-padding-top: 12px; } }
 .theme:hover { text-decoration: none; border-color: var(--accent-hi); }
 [hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

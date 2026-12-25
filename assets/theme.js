@@ -67,7 +67,8 @@
   });
   window.addEventListener("load", function () {
     setTimeout(function () {
-      if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+      // but in Features, where it is the folder open (folders.js)
+      if (location.hash && !document.getElementById("folders")) history.replaceState(history.state, "", location.pathname + location.search);
     }, 600);
   });
 })();
