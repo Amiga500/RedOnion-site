@@ -604,3 +604,13 @@ dialog.zoom button:hover { border-color: #ece9ee; }
 @media (hover: none) { html:has(dialog.zoom[open]) { overflow: hidden; } }
 @media (max-width: 350px) { .big-dl b { font-size: 17px; white-space: normal; } .big-dl svg { width: 24px; } }
 @media (prefers-reduced-motion: reduce) { .shots img.away, #features .dots button::before { transition: none; } }
+
+/* Header: the newest pages, in the accent colour, with a small label over the
+   end of the word: beside it, three of them made the header wider than the page */
+nav a.nav-new, nav a.nav-new[aria-current="page"] { position: relative; color: var(--accent-hi); font-weight: 600; }
+nav a.nav-new:hover { color: var(--text); }
+.new-tag { position: absolute; top: -10px; right: -9px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 9px; font-weight: 700; line-height: 13px; letter-spacing: .04em; text-transform: uppercase; }
+@media (max-width: 1079px) { .site-header nav { margin-top: 13px; } .site-header nav ul { row-gap: 12px; } }
+/* The labels blink softly when the page opens, then stay still */
+@keyframes new-blink { 50% { opacity: .15; } }
+@media (prefers-reduced-motion: no-preference) { .new-tag { animation: new-blink 1s ease-in-out .6s 5; } }
