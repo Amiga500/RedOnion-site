@@ -29,8 +29,14 @@
     var all = pictures();
     if (!all.length) return;
     at = (i + all.length) % all.length;
-    big.src = all[at].src;
-    big.alt = all[at].alt;
+    // a new <img> each time: the old one goes on showing the picture before
+    // until the new one is loaded and decoded
+    var fresh = document.createElement("img");
+    fresh.decoding = "sync";
+    fresh.alt = all[at].alt;
+    fresh.src = all[at].src;
+    big.replaceWith(fresh);
+    big = fresh;
     text.textContent = all[at].alt + " (" + (at + 1) + " of " + all.length + ")";
   }
   Array.prototype.forEach.call(document.querySelectorAll(IMAGES), function (img) {
