@@ -70,6 +70,9 @@
     return shown = shown.concat(ALL.splice(0, n - shown.length));
   }
 
+  // On tablets and phones the ninth is not shown (alt.css)
+  function visible() { return figs.filter(function (f) { return f.offsetWidth; }); }
+
   // The next picture is put behind, the one in front fades away, then takes
   // the next one's place.
   function change(k, next) {
@@ -129,14 +132,14 @@
           document.querySelector("dialog[open]")) return;
       // on a phone they scroll sideways: the one in front changes
       if (box.scrollWidth > box.clientWidth + 4) {
-        var front = Math.min(figs.length - 1, Math.round(box.scrollLeft / (figs[0].offsetWidth + 12)));
+        var front = Math.min(visible().length - 1, Math.round(box.scrollLeft / (figs[0].offsetWidth + 12)));
         change(front, pick(front) || ALL.shift());
         return;
       }
       // when nothing in the queue fits a place, another one changes
       for (var tries = 0; tries < figs.length; tries++) {
-        if (!turn.length) turn = mixed(figs.map(function (_, i) { return i; }));
-        var k = turn.pop(), next = pick(k);
+        if (!turn.length) turn = mixed(visible().map(function (f) { return figs.indexOf(f); }));
+        var k = turn.pop(), next = figs[k].offsetWidth ? pick(k) : null;
         if (next) { change(k, next); return; }
       }
     }, STEP);

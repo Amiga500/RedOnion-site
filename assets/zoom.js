@@ -12,7 +12,7 @@
     var had = {};
     // each picture once, and in Features those of the open folder, in the Gallery those shown
     return Array.prototype.slice.call(document.querySelectorAll(IMAGES)).filter(function (img) {
-      return had[img.src] || img.closest("[hidden]") ? false : (had[img.src] = true);
+      return had[img.src] || img.closest("[hidden]") || !img.getClientRects().length ? false : (had[img.src] = true);
     });
   }
 
