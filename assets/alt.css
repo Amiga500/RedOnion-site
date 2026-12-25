@@ -622,3 +622,7 @@ nav a.nav-new:hover { color: var(--text); }
 /* The labels blink softly when the page opens, then stay still */
 @keyframes new-blink { 50% { opacity: .15; } }
 @media (prefers-reduced-motion: no-preference) { .new-tag { animation: new-blink 1s ease-in-out .6s 5; } }
+.nextrel video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 8px; border: 1px solid var(--line); background: #000; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+@media (min-width: 701px) { .cards.nextrel.duo { grid-template-columns: 1fr 1fr; } .nextrel.duo .wide { grid-column: 1 / -1; } }
+@media (max-width: 700px) { .nextrel .trio { grid-template-columns: 1fr 1fr; gap: 8px; } .nextrel .trio img:first-child { grid-column: 1 / -1; } }

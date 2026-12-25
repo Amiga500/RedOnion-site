@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261226c">
-<link rel="stylesheet" href="assets/alt.css?v=20261226c">
+<link rel="stylesheet" href="assets/alt.css?v=20261226n">
 </head>
 <body>
 
@@ -152,22 +152,26 @@
     <div class="wrap">
       <h2>Coming in 4.6.2</h2>
       <p class="sub">In development: details can still change before the release.</p>
-      <div class="cards nextrel">
-        <figure class="card">
-          <img src="assets/img/look-editor-blue.png" width="640" height="480" loading="lazy" alt="The Look editor: the parts of the look on the left, a live preview and the accent colours on the right">
-          <figcaption><b>Look editor</b>Design your own look with a live preview: colours, styles, backgrounds and bars.</figcaption>
+      <div class="cards nextrel duo">
+        <figure class="card wide">
+          <div class="trio">
+            <img src="assets/img/look-editor-blue.png" width="640" height="480" loading="lazy" alt="The Look editor: the parts of the look on the left, a live preview and the accent colours on the right">
+            <img src="assets/img/home-stripes-orange.png" width="640" height="480" loading="lazy" alt="The main menu in orange with other icons, over a background of diagonal stripes">
+            <img src="assets/img/home-background-blue.png" width="640" height="480" loading="lazy" alt="The main menu in blue, over a background of small app icons">
+          </div>
+          <figcaption><b>Look editor</b>Design your own look with a live preview: colours, styles, 20 icon sets and backgrounds, your own pictures included.</figcaption>
         </figure>
         <figure class="card">
-          <img src="assets/img/home-stripes-orange.png" width="640" height="480" loading="lazy" alt="The main menu in orange with other icons, over a background of diagonal stripes">
-          <figcaption><b>Home screen icons</b>20 icon sets to choose from, or a different icon for each tab.</figcaption>
+          <video src="assets/video/look-editor.mp4" poster="assets/video/look-editor.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="Video: the Look editor in one minute"></video>
+          <figcaption><b>Video: the Look editor in one minute</b>Ready looks, a custom colour and all the backgrounds.</figcaption>
         </figure>
         <figure class="card">
-          <img src="assets/img/home-background-blue.png" width="640" height="480" loading="lazy" alt="The main menu in blue, over a background of small app icons">
-          <figcaption><b>Your own background</b>Choose a ready background, or use a PNG or JPG picture of yours.</figcaption>
+          <video src="assets/video/update-choice.mp4" poster="assets/video/update-choice.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="Video: small or full update"></video>
+          <figcaption><b>Video: small or full update</b>Only the changed files, or all of them. Example sizes.</figcaption>
         </figure>
       </div>
       <div class="next-foot">
-        <p>Also new: faster boot, renaming and hiding games, a battery saver and a BIOS check.</p>
+        <p>Also new: faster boot, a choice of what to back up, a page for every game in Activity Tracker, renaming and hiding games, a battery saver and a BIOS check.</p>
         <a class="btn" href="https://www.reddit.com/r/RedOnionOfficial/comments/1ys9pce/redonion_462_in_development_faster_boot_and_a_new/">Read the post on Reddit</a>
       </div>
     </div>
