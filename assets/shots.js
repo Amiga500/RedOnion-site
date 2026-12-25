@@ -92,9 +92,12 @@
           img.classList.remove("away");
           busy = false;
         }
-        img.addEventListener("load", back, { once: true });
         setTimeout(back, 1500);
         put(f, next);
+        // decoded, not only loaded: the picture before showed again for a
+        // moment, over the new caption
+        if (img.decode) img.decode().then(back, back);
+        else img.addEventListener("load", back, { once: true });
       }, 700);
     };
     pre.src = url(next);
