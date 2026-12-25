@@ -18,8 +18,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0)n=A[Math.floor(Date.now()/864e5)%A.length];if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
-<link rel="stylesheet" href="assets/style.css?v=20261226b">
-<link rel="stylesheet" href="assets/alt.css?v=20261226b">
+<link rel="stylesheet" href="assets/style.css?v=20261226c">
+<link rel="stylesheet" href="assets/alt.css?v=20261226c">
 </head>
 <body>
 
@@ -70,7 +70,7 @@
   </div>
 
   <section class="fold" id="menus" aria-labelledby="menus-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#card">&#8249; SD card, backup and updates</a><a href="#folders">All folders</a><a href="#saves">GameSwitcher and saves &#8250;</a></p>
     <h2 id="menus-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu and game lists</h2>
     <p class="fold-intro">When the console starts you are in the main menu. Left and right move between the tabs, A opens and B goes back. Copy your games to the <code>Roms</code> folder of the card and they appear under their console.</p>
     <ul class="items">
@@ -92,7 +92,7 @@
   </section>
 
   <section class="fold" id="saves" aria-labelledby="saves-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#menus">&#8249; Menu and game lists</a><a href="#folders">All folders</a><a href="#systems">Systems and emulators &#8250;</a></p>
     <h2 id="saves-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12v10H3zM18 9v6M21 10.5v3"/></svg>GameSwitcher and saves</h2>
     <p class="fold-intro">You can stop playing at any moment: the game is saved when you leave it and goes on from the same point next time. MENU opens the GameSwitcher, the recent games shown with a picture of where you left them.</p>
     <ul class="items">
@@ -110,7 +110,7 @@
   </section>
 
   <section class="fold" id="systems" aria-labelledby="systems-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#saves">&#8249; GameSwitcher and saves</a><a href="#folders">All folders</a><a href="#covers">Covers and game info &#8250;</a></p>
     <h2 id="systems-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 5 5 4 4 0 0 1-7 2.6H9A4 4 0 0 1 2 13a5 5 0 0 1 5-5zM7 11v3M5.5 12.5h3M16 12h.01M18 13.5h.01"/></svg>Systems and emulators</h2>
     <p class="fold-intro">Emulators are installed from Package Manager, which can also pick those that match the games on your card. More than 50 systems are ready to use, and the Expert tab holds about 70 more emulators for rarer systems or as alternatives. No games or BIOS files are included.</p>
     <ul class="items">
@@ -132,7 +132,7 @@
   </section>
 
   <section class="fold" id="covers" aria-labelledby="covers-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#systems">&#8249; Systems and emulators</a><a href="#folders">All folders</a><a href="#buttons">Buttons and shortcuts &#8250;</a></p>
     <h2 id="covers-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9h.01"/></svg>Covers and game info</h2>
     <p class="fold-intro">A cover beside the name makes a long list easier to browse. On the Mini+ and Mini Flip the console can download them; on the other models they are copied to the card from a computer.</p>
     <ul class="items">
@@ -148,7 +148,7 @@
   </section>
 
   <section class="fold" id="buttons" aria-labelledby="buttons-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#covers">&#8249; Covers and game info</a><a href="#folders">All folders</a><a href="#look">Look and themes &#8250;</a></p>
     <h2 id="buttons-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z"/></svg>Buttons and shortcuts</h2>
     <p class="fold-intro">These are the starting shortcuts. MENU, X and Y can be changed in Tweaks.</p>
     <div class="keys"><h3>In a game</h3><dl>
@@ -184,7 +184,7 @@
   </section>
 
   <section class="fold" id="look" aria-labelledby="look-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#buttons">&#8249; Buttons and shortcuts</a><a href="#folders">All folders</a><a href="#tweaks">Settings (Tweaks) &#8250;</a></p>
     <h2 id="look-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.6-2.2-.5-1.5.4-2.8 2-2.8H18a3 3 0 0 0 3-3A9.5 9.5 0 0 0 12 3zM7.5 11h.01M10 7.5h.01M14.5 7.5h.01"/></svg>Look and themes</h2>
     <p class="fold-intro">A theme changes the pictures, the icons, the fonts and the music of the whole system. RedOnion starts with its own theme, Silky RedOnion, whose colour and style can be changed.</p>
     <ul class="items">
@@ -200,7 +200,7 @@
   </section>
 
   <section class="fold" id="tweaks" aria-labelledby="tweaks-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#look">&#8249; Look and themes</a><a href="#folders">All folders</a><a href="#apps">Apps &#8250;</a></p>
     <h2 id="tweaks-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4"/></svg>Settings (Tweaks)</h2>
     <p class="fold-intro">Tweaks is the app with the options of the system. It has six sections and a search, and every option has a description.</p>
     <ul class="items">
@@ -220,7 +220,7 @@
   </section>
 
   <section class="fold" id="apps" aria-labelledby="apps-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#tweaks">&#8249; Settings (Tweaks)</a><a href="#folders">All folders</a><a href="#network">Multiplayer and Wi-Fi &#8250;</a></p>
     <h2 id="apps-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Apps</h2>
     <p class="fold-intro">Apps are added and removed from Package Manager. The Apps tab shows them as a grid or a list, in the order you choose.</p>
     <ul class="items">
@@ -244,7 +244,7 @@
   </section>
 
   <section class="fold" id="network" aria-labelledby="network-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#apps">&#8249; Apps</a><a href="#folders">All folders</a><a href="#family">Kids, guests and play time &#8250;</a></p>
     <h2 id="network-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.500a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.3 16.300a4 4 0 0 1 5.4 0M12 19.500h.01"/></svg>Multiplayer and Wi-Fi</h2>
     <p class="fold-intro">Wi-Fi is on the Mini+ and Mini Flip. Everything here is optional, and the console works without a connection.</p>
     <ul class="items">
@@ -262,7 +262,7 @@
   </section>
 
   <section class="fold" id="family" aria-labelledby="family-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#network">&#8249; Multiplayer and Wi-Fi</a><a href="#folders">All folders</a><a href="#screen">Battery, screen and sound &#8250;</a></p>
     <h2 id="family-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg>Kids, guests and play time</h2>
     <p class="fold-intro">The console can be lent without risk to your saves.</p>
     <ul class="items">
@@ -279,7 +279,7 @@
   </section>
 
   <section class="fold" id="screen" aria-labelledby="screen-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#family">&#8249; Kids, guests and play time</a><a href="#folders">All folders</a><a href="#card">SD card, backup and updates &#8250;</a></p>
     <h2 id="screen-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15v8H3zM21 11v2M6 11v2M9.5 11v2M13 11v2"/></svg>Battery, screen and sound</h2>
     <p class="fold-intro">Tools to see how the battery is doing and to adjust picture and sound.</p>
     <ul class="items">
@@ -297,7 +297,7 @@
   </section>
 
   <section class="fold" id="card" aria-labelledby="card-h">
-    <p class="fold-back"><a href="#folders">&#8249; All folders</a></p>
+    <p class="fold-nav fold-top"><a href="#screen">&#8249; Battery, screen and sound</a><a href="#folders">All folders</a><a href="#menus">Menu and game lists &#8250;</a></p>
     <h2 id="card-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H5V5a2 2 0 0 1 2-2zM9 3v4M12 3v4M15 4v3"/></svg>SD card, backup and updates</h2>
     <p class="fold-intro">The system runs from the SD card. The firmware of the console is not replaced.</p>
     <ul class="items">
@@ -354,8 +354,8 @@
   </div>
 </footer>
 
-<script src="assets/folders.js?v=20261226b"></script>
-<script src="assets/zoom.js?v=20261226b"></script>
+<script src="assets/folders.js?v=20261226c"></script>
+<script src="assets/zoom.js?v=20261226c"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="assets/theme.js?v=20261224a"></script>
 </body>
