@@ -83,13 +83,16 @@
     if (el) el.href = href;
   }
 
+  // The full package. A release can also have small updates, for one
+  // installed version only (RedOnion-update-<old>-to-<new>.zip): GitHub
+  // lists them first, and the button must never give one of them.
   function zipAsset(release) {
-    return release.assets.filter(function (a) { return /^RedOnion-.*\.zip$/.test(a.name); })[0];
+    return release.assets.filter(function (a) { return /^RedOnion-v.*\.zip$/.test(a.name); })[0];
   }
 
   function fill(prefix, release) {
     var zip = zipAsset(release);
-    var count = zip ? zip.download_count : downloads(release);
+    var count = downloads(release); // the full package and the small updates
     if (zip) link(prefix + "-zip", zip.browser_download_url);
     set(prefix + "-meta", "ZIP" + (zip ? " \u00b7 " + (zip.size / 1048576).toFixed(0) + " MB" : "") +
       " \u00b7 " + number(count) + (count === 1 ? " download" : " downloads"));
