@@ -99,7 +99,8 @@
     set(prefix + "-version", version(release));
     set(prefix + "-date", "Published " + day(release.published_at));
     set(prefix + "-count", number(count) + (count === 1 ? " download" : " downloads"));
-    link(prefix + "-link", release.html_url);
+    link(prefix + "-link", zip ? zip.browser_download_url : release.html_url);
+    link(prefix + "-notes", release.html_url);
   }
 
   function unavailable(prefix) {

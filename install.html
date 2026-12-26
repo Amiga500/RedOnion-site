@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261226c">
-<link rel="stylesheet" href="assets/alt.css?v=20261226w">
+<link rel="stylesheet" href="assets/alt.css?v=20261226x">
 </head>
 <body>
 
@@ -73,7 +73,7 @@
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>Switching from Onion or updating by hand</h2>
         <ol class="steps">
           <li><b>Back up your SD card</b><span>Recommended before any change: at least the <code>Roms</code>, <code>Saves</code> and <code>BIOS</code> folders.</span></li>
-          <li><b>Download the latest release</b><span>From the <a href="https://github.com/Amiga500/Onion/releases/latest">Releases page</a>, or with the button on the <a href="index.html">home page</a>.</span></li>
+          <li><b>Download the latest release</b><span>From the <a href="https://github.com/Amiga500/Onion/releases/latest">Releases page</a>, or with the button on the <a href="index.html">home page</a>. Take the file whose name starts with <code>RedOnion-v</code>: a small <code>RedOnion-update</code> file only works on the exact version named in it.</span></li>
           <li><b>Copy it to the SD card</b><span>Copy the seven folders onto the card and replace the existing files. Windows: answer Yes to replace. Mac: choose Merge for folders and Replace for files. Linux: <code>cp -r extracted-folder/. /path/to/card</code> (the <code>/.</code> also copies <code>.tmp_update</code>). Games, saves, BIOS files, themes and settings stay.</span></li>
           <li><b>Boot</b><span>Insert the card and power on the device. The installer updates the system and keeps your settings. Hold MENU while it starts to choose between Update, Reinstall (reset settings) and Update OS/RetroArch only.</span></li>
         </ol>
@@ -100,7 +100,7 @@
       <div class="panel" id="testers">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6l-5 10a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V2"/></svg>Testers channel</h2>
         <p class="dim">Test builds come before a beta or stable release. They can contain bugs, so use them only if you want to help with testing and report what you find.</p>
-        <p class="dim"><b>Any model:</b> download the ZIP from <a href="https://github.com/Amiga500/RedOnion-testers/releases">RedOnion-testers</a> and copy it onto the card as described in <a href="#switch">Switching from Onion</a>.</p>
+        <p class="dim"><b>Any model:</b> download the ZIP from <a href="https://github.com/Amiga500/RedOnion-testers/releases">RedOnion-testers</a> (the file whose name starts with <code>RedOnion-v</code>) and copy it onto the card as described in <a href="#switch">Switching from Onion</a>.</p>
         <p class="dim"><b>Mini+ and Mini Flip, over Wi-Fi:</b> the OTA application only offers stable and beta. An empty file named <code>.otaTesters</code> adds the testers channel to its list:</p>
         <ol class="steps">
           <li><b>Open the SD card on a computer</b><span>Turn the device off and put the SD card in a computer.</span></li>
