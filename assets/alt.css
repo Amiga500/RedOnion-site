@@ -442,6 +442,8 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 .nextrel img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
 .nextrel figcaption { margin-top: 14px; text-align: center; color: var(--dim); font-size: 15px; line-height: 1.45; }
 .nextrel figcaption b { display: block; margin-bottom: 4px; color: var(--text); font-size: 18px; }
+.nextmore { margin-top: 16px; }
+.nextmore .card p { margin-bottom: 0; }
 .next-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 20px; }
 .next-foot p { margin: 0; color: var(--dim); }
 .next-foot .btn { flex: none; white-space: nowrap; }
