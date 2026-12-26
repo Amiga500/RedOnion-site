@@ -636,3 +636,18 @@ nav a.nav-new:hover { color: var(--text); }
 .live-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
 @keyframes live-beat { 50% { opacity: .15; } }
 @media (prefers-reduced-motion: no-preference) { .live-dot { animation: live-beat 1.6s ease-in-out infinite; } }
+
+/* The two updates in numbers: the small one in the accent */
+.upd { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.upd th, .upd td { padding: 13px 20px; text-align: right; font-size: 18px; font-weight: 400; border-bottom: 1px solid var(--line); }
+.upd tr > :first-child { text-align: left; color: var(--dim); }
+.upd thead th { color: var(--dim); font-size: 15px; font-weight: 600; }
+.upd tr > :last-child { background: var(--accent); color: #fff; font-weight: 700; border-bottom-color: rgba(255, 255, 255, 0.18); }
+.upd tbody tr:last-child > * { border-bottom: 0; font-size: 21px; font-weight: 700; }
+.upd tbody tr:last-child > :first-child { color: var(--text); }
+@media (max-width: 700px) {
+  .upd th, .upd td { padding: 11px 6px; font-size: 13px; }
+  .upd td { white-space: nowrap; }
+  .upd thead th { font-size: 12.5px; }
+  .upd tbody tr:last-child > * { font-size: 13.5px; }
+}
