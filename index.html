@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261226c">
-<link rel="stylesheet" href="assets/alt.css?v=20261226s">
+<link rel="stylesheet" href="assets/alt.css?v=20261226u">
 </head>
 <body>
 
@@ -73,7 +73,7 @@
           <li><img class="dev-img" src="assets/img/dev-v4.png" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
           <li><img class="dev-img" src="assets/img/dev-mini.png" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
         </ul>
-        <p class="panel-foot">Games, saves, BIOS files and themes from Onion work without changes.</p>
+        <p class="panel-foot">Games, saves, BIOS files and themes from Onion work as they are.</p>
       </div>
     </div>
 
@@ -223,11 +223,21 @@
   <section id="features">
     <div class="wrap">
       <h2>Features</h2>
-      <p class="sub">Everything Onion does, with the following additions. The latest stable release comes first.</p>
+      <p class="sub">Everything Onion does, with the following additions. The version in development comes first, then the stable releases.</p>
       <div class="cards">
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>User interface</span></h3>
           <div class="pages">
+            <div class="pg">
+              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
+              <ul>
+                <li>Look editor: your own look with a live preview, from 23 accent colours, 20 styles and 29 backgrounds.</li>
+                <li>Games can be renamed or hidden from their SELECT menu.</li>
+                <li>Video previews that start with X or Y.</li>
+                <li>The current letter on the screen while L and R move through a long list.</li>
+                <li>New layouts for the Game Info page.</li>
+              </ul>
+            </div>
             <div class="pg">
               <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
               <ul>
@@ -283,6 +293,16 @@
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Performance and reliability</span></h3>
           <div class="pages">
             <div class="pg">
+              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
+              <ul>
+                <li>1 to 2 seconds less to reach the menu, and an optional fast boot.</li>
+                <li>Games with large save states close much sooner.</li>
+                <li>Small updates, with only the changed files.</li>
+                <li>Downloaded updates are checked before they are installed.</li>
+                <li>Every backup is read back before it is kept.</li>
+              </ul>
+            </div>
+            <div class="pg">
               <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
               <ul>
                 <li>RetroArch with V-Sync on: no more pops and crackles after a few minutes of play.</li>
@@ -337,6 +357,16 @@
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.5 1.7L15 14H9l-1.5 1.7A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 13h.01"/></svg>Games, apps and updates</span></h3>
           <div class="pages">
+            <div class="pg">
+              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
+              <ul>
+                <li>Collections: the games of every console in folders by genre, by Guilhermecmt.</li>
+                <li>Activity Tracker: a page for every game, with its plays as bars.</li>
+                <li>Battery saver, on by itself at the level you choose, by Guilhermecmt.</li>
+                <li>BIOS check: the files missing for your consoles, by Guilhermecmt.</li>
+                <li>Backup and restore of only what you choose.</li>
+              </ul>
+            </div>
             <div class="pg">
               <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
               <ul>
