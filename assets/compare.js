@@ -27,7 +27,8 @@
 // 0.53, 0.46 s. Update download: size of the published zips in MiB (Onion
 // 4.4.0 beta, RedOnion 4.6.1) and of the small update used in the trials.
 // Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
-// 510 shell script tests), all passing. Each row has its own scale.
+// 510 shell script tests); 4.6.2 tester 3, 3,026 (2,385 and 641), all passing.
+// Each row has its own scale.
 (function () {
   "use strict";
 
@@ -48,7 +49,8 @@
     { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
-    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher" },
+    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher", max: 5400,
+      dev: [{ value: 3026, show: "3,026", name: "4.6.2 test build" }] },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
 
@@ -95,7 +97,9 @@
   }
 
   ROWS.forEach(function (r) {
-    var max = Math.max(r.onion, r.red);
+    // max: a scale of its own, when the version in development is the longest
+    // bar, to leave room for its name
+    var max = r.max || Math.max(r.onion, r.red);
     var item = el("div", "cmp-row");
     var head = el("div", "cmp-head");
     head.appendChild(el("span", "cmp-label", r.label));
