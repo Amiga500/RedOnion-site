@@ -655,3 +655,5 @@ nav a.nav-new:hover { color: var(--text); }
   .upd thead th { font-size: 12.5px; }
   .upd tbody tr:last-child > * { font-size: 13.5px; }
 }
+/* On a computer, each sentence of the testers card on a line of its own */
+@media (min-width: 861px) { .pc-line { display: block; } }
