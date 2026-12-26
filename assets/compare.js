@@ -20,23 +20,33 @@
 // logo): 4.6.2-dev11, same method and console, 4 cold boots: 1.10, 0.93, 0.90
 // and 0.90 s from the Miyoo logo, 8.36 s from the LED in the two where it is
 // seen coming on.
+// MENU, save and close: the RetroArch of Onion 4.4.0 beta, RedOnion 4.6.1 and
+// 4.6.2 tester 2 on one Mini+ (26/12/2026), same Neo Geo game (28 MB) and same
+// save state, 3 runs each in turn; sum of the first GET_STATUS, the save of the
+// automatic state and the close: 3.28, 3.38, 3.32 s; 3.34, 3.34, 3.35 s; 0.47,
+// 0.53, 0.46 s. Update download: size of the published zips in MiB (Onion
+// 4.4.0 beta, RedOnion 4.6.1) and of the small update used in the trials.
 // Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
 // 510 shell script tests), all passing. Each row has its own scale.
 (function () {
   "use strict";
 
   var ROWS = [
+    { label: "Update download", onion: 412, red: 477, show: ["412 MB", "477 MB"], better: "lower",
+      dev: [{ value: 17, show: "17 MB", name: "4.6.2, small update" }] },
     { label: "Mini+: boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
       dev: [{ value: 9.25, show: "~9.3 s", name: "4.6.2 test build" }, { value: 8.36, show: "~8.4 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
-    { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
+    { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, red: 3.34, show: ["~3.3 s", "~3.3 s"], better: "lower",
+      dev: [{ value: 0.49, show: "~0.5 s", name: "4.6.2 test build" }] },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
     { label: "Global search on all consoles, ~4,000 results", onion: 58, red: 2, show: ["58 s", "2 s"], better: "lower" },
-    { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
+    { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
     { label: "Files written to the SD card per volume step", onion: 14, red: 1, show: ["14", "1"], better: "lower" },
-    { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
     { label: "Memory leaked per cache lookup, 5,000 games (PC)", onion: 700, red: 0, show: ["~0.7 MB", "0"], better: "lower" },
+    { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
+    { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
     { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher" },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
