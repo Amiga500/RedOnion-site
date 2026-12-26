@@ -659,3 +659,4 @@ nav a.nav-new:hover { color: var(--text); }
 @media (min-width: 861px) { .pc-line { display: block; } }
 /* Beta and testers: the button gives the full package, the link its page */
 .relnotes { display: block; width: fit-content; margin: 12px auto 0; font-size: 14px; }
+@media (max-width: 440px) { .rel-sep { display: none; } #stable-notes { display: block; } }
