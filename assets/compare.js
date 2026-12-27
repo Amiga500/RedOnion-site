@@ -60,7 +60,7 @@
     { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
-    { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher", max: 5400,
+    { label: "Automated tests (C code and shell scripts)", onion: 1, show: ["1"], better: "higher", max: 5400,
       dev: [{ value: 3058, show: "3,058", name: "4.6.2 test build" }] },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
@@ -110,7 +110,7 @@
   ROWS.forEach(function (r) {
     // max: a scale of its own, when the version in development is the longest
     // bar, to leave room for its name
-    // red left out: only the version in development is shown next to Onion (boot, Neo Geo)
+    // red left out: only the version in development is shown next to Onion (boot, Neo Geo, tests)
     var max = r.max || Math.max(r.onion, r.red || 0);
     var item = el("div", "cmp-row");
     var head = el("div", "cmp-head");
