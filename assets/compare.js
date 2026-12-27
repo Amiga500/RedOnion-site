@@ -26,8 +26,12 @@
 // automatic state and the close: 3.28, 3.38, 3.32 s; 3.34, 3.34, 3.35 s; 0.47,
 // 0.53, 0.46 s. Update download: size of the published zips in MiB (Onion
 // 4.4.0 beta, RedOnion 4.6.1) and of the small update used in the trials.
+// Big Neo Geo games: four encrypted games of 64 MB of graphics on one Mini+
+// (26/12/2026), from the start of RetroArch to the game: 46.6 (two runs), 52.3,
+// 45.2 and 51.7 s, against 10.4, 14.5, 13.4 and 11.5 s. The first core is the
+// file that both Onion and RedOnion 4.6.1 ship, run in RedOnion.
 // Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
-// 510 shell script tests); 4.6.2 tester 3, 3,026 (2,385 and 641), all passing.
+// 510 shell script tests); 4.6.2 tester 5, 3,057 (2,408 and 649), all passing.
 // Each row has its own scale.
 (function () {
   "use strict";
@@ -39,6 +43,8 @@
       dev: [{ value: 9.25, show: "~9.3 s", name: "4.6.2 test build" }, { value: 8.36, show: "~8.4 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
+    { label: "Mini+: loading a big Neo Geo game", onion: 49, red: 49, show: ["~49 s", "~49 s"], better: "lower",
+      dev: [{ value: 12.4, show: "~12 s", name: "4.6.2 test build" }] },
     { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, red: 3.34, show: ["~3.3 s", "~3.3 s"], better: "lower",
       dev: [{ value: 0.49, show: "~0.5 s", name: "4.6.2 test build" }] },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
@@ -50,7 +56,7 @@
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
     { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher", max: 5400,
-      dev: [{ value: 3026, show: "3,026", name: "4.6.2 test build" }] },
+      dev: [{ value: 3057, show: "3,057", name: "4.6.2 test build" }] },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
 
