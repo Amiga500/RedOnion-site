@@ -726,3 +726,25 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 .ko-team { margin: 12px 0 0; text-align: center; font-size: 15px; line-height: 1.45; }
 @media (max-width: 420px) { .kx li { grid-template-columns: 84px 1fr; } .kx strong { font-size: 27px; } }
 @media (min-width: 1001px) { .ko-win { flex: 1 1 0; height: auto; min-height: 0; } }
+/* its pages, turned sideways, with dots under them (know.js) */
+.panel:has(> .ko-win) { min-width: 0; }
+.ko-win.on { display: flex; height: auto; padding: 0; overflow: auto hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-mask-image: none; mask-image: none; }
+.ko-win.on::-webkit-scrollbar { display: none; }
+.ko-win.on .kp { flex: 0 0 100%; min-width: 0; padding: 0 2px; scroll-snap-align: start; scroll-snap-stop: always; display: flex; flex-direction: column; justify-content: center; }
+.ko-win.on li:last-child { border: 0; }
+.ko-win.on .kx li { padding: 13px 0; }
+.ko-win.on .kx b { font-size: 17.5px; }
+.ko-win.on .kx strong { font-size: 36px; }
+.ko-win.on .ko-only { margin: 0 0 4px; text-align: center; }
+.ko-win.on .ko-list li { padding: 9px 0; }
+.ko-dots { display: flex; justify-content: center; align-items: center; margin-top: 6px; }
+.ko-dots button { width: 26px; height: 26px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.ko-dots button:not(.ko-stop)::before { content: ""; width: 9px; height: 9px; border-radius: 5px; background: var(--dim); opacity: .45; transition: width .2s, opacity .2s, background .2s; }
+.ko-dots button:hover::before { opacity: .8; }
+.ko-dots button[aria-current]::before { width: 20px !important; background: var(--accent-hi) !important; opacity: 1 !important; }
+.ko-stop { margin-left: 8px; }
+.ko-stop svg { width: 17px; height: 17px; fill: var(--dim); }
+.ko-stop:hover svg { fill: var(--accent-hi); }
+@media (max-width: 420px) { .ko-win.on .kx strong { font-size: 27px; } }
+@media (min-width: 1001px) { .ko-win.on { min-height: 262px; } }
+@media (prefers-reduced-motion: reduce) { .ko-dots button::before { transition: none; } }
