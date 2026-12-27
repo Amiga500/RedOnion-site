@@ -677,3 +677,52 @@ nav a.nav-new:hover { color: var(--text); }
 .top5 .soon { display: inline-block; margin-left: 8px; padding: 1px 9px; border: 1px solid var(--accent-hi); border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .top5 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 700px) { .top5 .cmp-head { flex-wrap: wrap; gap: 2px 12px; } .top5 .cmp-label { font-size: 15px; } .top5 .cmp-val { width: 88px; font-size: 14px; } }
+
+/* Search: the button in the header (the menu gives it the room) and its window */
+@media (min-width: 1080px) { .site-header nav ul { gap: 14px; } .theme-toggle { margin-right: 6px; } .accent-toggle { margin-right: 10px; } }
+@media (max-width: 1079px) { .search-open + .theme-toggle { margin-left: 0; } }
+dialog.search { width: min(680px, calc(100vw - 24px)); max-width: none; max-height: none; margin: 9vh auto auto; padding: 0; border: 0; background: transparent; color: var(--text); overflow: visible; }
+dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
+.s-box { display: flex; flex-direction: column; max-height: 80vh; max-height: 80dvh; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 70px rgba(0, 0, 0, .5); overflow: hidden; }
+.s-top { display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; border-bottom: 1px solid var(--line); }
+.s-top svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--accent-hi); stroke-width: 2; stroke-linecap: round; }
+.s-top input { flex: 1; min-width: 0; padding: 8px 0; border: 0; outline: 0; background: none; color: var(--text); font-family: inherit; font-size: 19px; line-height: 1.4; }
+.s-top input::placeholder { color: var(--dim); opacity: 1; }
+.s-top input::-webkit-search-cancel-button { display: none; }
+.s-close { flex: none; width: 40px; height: 40px; border: 0; border-radius: 8px; background: none; color: var(--dim); font: 26px/1 system-ui, sans-serif; cursor: pointer; }
+.s-close:hover { color: var(--text); }
+.s-note { margin: 0; padding: 10px 18px; color: var(--dim); font-size: 14px; }
+.s-list { overflow-y: auto; overscroll-behavior: contain; padding: 0 8px; }
+.s-list:not(:empty) { padding-bottom: 10px; }
+.s-list h3 { margin: 10px 10px 4px; color: var(--accent-hi); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
+.s-list a { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 8px; color: var(--text); }
+.s-list a:hover, .s-list a:focus-visible { background: var(--glow); text-decoration: none; outline: 1px solid var(--accent-hi); outline-offset: -1px; }
+.s-list a img { flex: none; width: 64px; height: 48px; border-radius: 5px; object-fit: cover; }
+.s-list a span { min-width: 0; }
+.s-list a b { display: block; font-weight: 600; line-height: 1.35; }
+.s-list a small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--dim); font-size: 14px; line-height: 1.4; }
+.s-more { margin: 4px 10px 8px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px; background: none; color: var(--accent-hi); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.s-more:hover { border-color: var(--accent-hi); }
+.s-found { outline: 2px solid var(--accent-hi) !important; outline-offset: 6px; border-radius: 6px; }
+
+/* Home: RedOnion beside Onion, for who comes from there. A window that scrolls */
+.why-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
+.ko-win { height: 440px; margin-top: 2px; padding: 0 12px 26px 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--accent-hi) transparent;
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 42px), transparent); mask-image: linear-gradient(#000 calc(100% - 42px), transparent); }
+.ko-win:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 4px; border-radius: 6px; }
+.ko-win .kx, .ko-win .ko-list { margin: 0; padding: 0; list-style: none; }
+.kx li { display: grid; grid-template-columns: 100px 1fr; align-items: center; gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.kx strong { color: var(--accent-hi); font-size: 33px; line-height: 1; letter-spacing: -.02em; text-align: right; white-space: nowrap; }
+.kx b { display: block; line-height: 1.3; }
+.kx span { color: var(--dim); font-size: 14.5px; }
+.kx i { font-style: normal; }
+.kx em { color: var(--text); font-style: normal; font-weight: 600; }
+.ko-dev { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid var(--line); border-radius: 9px; color: var(--dim); font-size: 11px; font-weight: 600; line-height: 1.6; vertical-align: 1px; }
+.ko-only { margin: 20px 0 2px; color: var(--accent-hi); font-size: 17px; }
+.ko-list li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.ko-list li:last-child { border: 0; }
+.ko-list b { display: block; line-height: 1.3; }
+.ko-list span { color: var(--dim); font-size: 15px; line-height: 1.4; }
+.ko-team { margin: 12px 0 0; text-align: center; font-size: 15px; line-height: 1.45; }
+@media (max-width: 420px) { .kx li { grid-template-columns: 84px 1fr; } .kx strong { font-size: 27px; } }
+@media (min-width: 1001px) { .ko-win { flex: 1 1 0; height: auto; min-height: 0; } }
