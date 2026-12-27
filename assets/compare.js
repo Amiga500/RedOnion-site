@@ -20,6 +20,11 @@
 // logo): 4.6.2-dev11, same method and console, 4 cold boots: 1.10, 0.93, 0.90
 // and 0.90 s from the Miyoo logo, 8.36 s from the LED in the two where it is
 // seen coming on.
+// The LED row since 27/12/2026: 4.6.2-tester5p1, one cold boot each on the same
+// Mini+, from the first frame with the LED to the first with the menu: 8.72 s,
+// fast boot 7.82 s. The Miyoo logo ended 6.72 s after the LED, against 7.2 s in
+// most of the boots of 23/12: the difference is the firmware's, RedOnion's part
+// is the same (2.03 s, fast boot 1.10 s).
 // MENU, save and close: the RetroArch of Onion 4.4.0 beta, RedOnion 4.6.1 and
 // 4.6.2 tester 2 on one Mini+ (26/12/2026), same Neo Geo game (28 MB) and same
 // save state, 3 runs each in turn; sum of the first GET_STATUS, the save of the
@@ -40,7 +45,7 @@
     { label: "Update download", onion: 412, red: 477, show: ["412 MB", "477 MB"], better: "lower",
       dev: [{ value: 17, show: "17 MB", name: "4.6.2, small update" }] },
     { label: "Mini+: boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
-      dev: [{ value: 9.25, show: "~9.3 s", name: "4.6.2 test build" }, { value: 8.36, show: "~8.4 s", name: "4.6.2, fast boot on" }] },
+      dev: [{ value: 8.72, show: "~8.7 s", name: "4.6.2 test build" }, { value: 7.82, show: "~7.8 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: loading a big Neo Geo game", onion: 49, red: 49, show: ["~49 s", "~49 s"], better: "lower",
