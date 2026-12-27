@@ -192,7 +192,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .devices-list .dev-img { width: 92px; height: 96px; flex: none; object-fit: contain; filter: drop-shadow(0 4px 8px rgba(0,0,0,.45)); }
 
 /* RedOnion and Onion comparison */
-.cmp { --c-onion: #4f4b55; --c-red: #e0507a; }
+.cmp, .top5 { --c-onion: #4f4b55; --c-red: #e0507a; }
 .cmp-legend { display: flex; gap: 20px; font-size: 14px; color: var(--text); margin-bottom: 8px; }
 .cmp-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
 .sw.onion { background: var(--c-onion); }
@@ -257,7 +257,7 @@ html[data-theme="light"] {
   --amber: #8a5a00;
   color-scheme: light;
 }
-html[data-theme="light"] .cmp { --c-onion: #bdb8c2; --c-red: #c43c5b; }
+html[data-theme="light"] .cmp, html[data-theme="light"] .top5 { --c-onion: #bdb8c2; --c-red: #c43c5b; }
 html[data-theme="light"] .tag.stable { background: #e3f3e8; color: #1f6b3a; }
 html[data-theme="light"] .tag.cores { background: #e1ecf7; color: #1f4f7a; }
 html[data-theme="light"] .hero-shots img { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); }
@@ -661,3 +661,18 @@ nav a.nav-new:hover { color: var(--text); }
 /* Beta and testers: the button gives the full package, the link its page */
 .relnotes { display: block; width: fit-content; margin: 12px auto 0; font-size: 14px; }
 @media (max-width: 440px) { .rel-sep { display: none; } #stable-notes { display: block; } }
+/* The top 5 optimizations of the coming version, each row on its own scale */
+.top5 { margin: 14px 0; padding: 14px; }
+.top5 .updt { margin: 2px 0 14px; text-align: center; font-size: 18px; color: var(--text); }
+.top5 figcaption { margin-top: 14px; text-align: center; color: var(--dim); font-size: 15px; line-height: 1.45; }
+.top5 ol { list-style: none; margin: 0; padding: 0; counter-reset: t5; }
+.top5 .cmp-legend { justify-content: center; }
+.top5 .cmp-row:last-child { border-bottom: 0; }
+.top5 .cmp-label { font-size: 17px; }
+.top5 .cmp-label::before { counter-increment: t5; content: counter(t5); color: var(--accent-hi); margin-right: 9px; }
+.top5 .cmp-track, .top5 .cmp-bar { height: 18px; }
+.top5 .cmp-val { font-size: 16px; }
+.top5 .cmp-val.now { font-weight: 700; }
+.top5 .soon { display: inline-block; margin-left: 8px; padding: 1px 9px; border: 1px solid var(--accent-hi); border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.top5 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 700px) { .top5 .cmp-head { flex-wrap: wrap; gap: 2px 12px; } .top5 .cmp-label { font-size: 15px; } .top5 .cmp-val { font-size: 14px; } }
