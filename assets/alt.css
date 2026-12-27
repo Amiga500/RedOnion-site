@@ -443,6 +443,7 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 /* The next version: three pictures with their text, the rest and the button below */
 .nextrel figure { margin: 0; padding: 14px; }
 .nextrel img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.nextrel .updt { margin: 2px 0 14px; text-align: center; font-size: 18px; color: var(--text); }
 .nextrel figcaption { margin-top: 14px; text-align: center; color: var(--dim); font-size: 15px; line-height: 1.45; }
 .nextrel figcaption b { display: block; margin-bottom: 4px; color: var(--text); font-size: 18px; }
 .nextmore { margin-top: 16px; }
