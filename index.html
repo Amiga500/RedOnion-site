@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261226c">
-<link rel="stylesheet" href="assets/alt.css?v=20261227u">
+<link rel="stylesheet" href="assets/alt.css?v=20261227v">
 </head>
 <body>
 
@@ -172,27 +172,19 @@
           <video src="assets/video/update-choice.mp4" poster="assets/video/update-choice.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="Video: small or full update"></video>
           <figcaption><b>Video: small or full update</b>Only the changed files, or all of them. Example sizes.</figcaption>
         </figure>
-        <figure class="card wide">
-          <h3 class="updt">Small or full update, in numbers</h3>
-          <table class="upd">
-            <thead><tr><td></td><th scope="col">Full package</th><th scope="col">Small update</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Size</th><td>484 MB</td><td>17 MB</td></tr>
-              <tr><th scope="row">Reboot to menu</th><td>5 min 10 s</td><td>~ 1 min 10 s</td></tr>
-              <tr><th scope="row">Total time</th><td>8 min 35 s</td><td>~ 1 min 30 s</td></tr>
-            </tbody>
-          </table>
-          <figcaption class="note">Measured on a Miyoo Mini+, with the packages downloaded from a computer on the same network. The size of the small update changes with each version.</figcaption>
-        </figure>
       </div>
       <figure class="card top5">
         <h3 class="updt">The top 5 optimizations</h3>
         <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Before</span><span><i class="sw red"></i>4.6.2 test builds</span></div>
         <ol>
           <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">Update download</span><span class="cmp-better">From Tester 3 to Tester 4</span></div>
+            <div class="cmp-head"><span class="cmp-label">Small updates</span><span class="cmp-better">Only the changed files</span></div>
+            <div class="cmp-sub">Download, from Tester 3 to Tester 4</div>
             <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">508 MB</span></div>
             <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.9%"></div></div><span class="cmp-val now">~ 10 MB</span></div>
+            <div class="cmp-sub">Total time, from the download to the menu</div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">8 min 35 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:17.5%"></div></div><span class="cmp-val now">~ 1 min 30 s</span></div>
           </li>
           <li class="cmp-row">
             <div class="cmp-head"><span class="cmp-label">Loading the heaviest Neo Geo game <span class="soon">Coming in Tester 5</span></span></div>
@@ -215,7 +207,7 @@
             <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:61.9%"></div></div><span class="cmp-val now">0.73 s</span></div>
           </li>
         </ol>
-        <figcaption class="note">Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the update it is the full package. Times change with the game, the SD card and the model. Much of this work is by robcodedev.</figcaption>
+        <figcaption class="note">Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the updates it is the full package. The size of a small update changes with each version; the time was measured with packages of 484 and 17 MB, downloaded from a computer on the same network. Times change with the game, the SD card and the model. Much of this work is by robcodedev.</figcaption>
       </figure>
       <div class="cards two nextmore">
         <div class="card"><h3>Faster boot</h3><p>1 to 2 seconds less than 4.6.1 to reach the menu. An optional fast boot saves up to another second, without the RedOnion logo.</p></div>

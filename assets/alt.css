@@ -671,8 +671,9 @@ nav a.nav-new:hover { color: var(--text); }
 .top5 .cmp-label { font-size: 17px; }
 .top5 .cmp-label::before { counter-increment: t5; content: counter(t5); color: var(--accent-hi); margin-right: 9px; }
 .top5 .cmp-track, .top5 .cmp-bar { height: 18px; }
-.top5 .cmp-val { font-size: 16px; }
+.top5 .cmp-val { width: 104px; font-size: 16px; white-space: nowrap; }
+.top5 .cmp-sub { margin: 10px 0 2px; color: var(--dim); font-size: 14px; }
 .top5 .cmp-val.now { font-weight: 700; }
 .top5 .soon { display: inline-block; margin-left: 8px; padding: 1px 9px; border: 1px solid var(--accent-hi); border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .top5 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-@media (max-width: 700px) { .top5 .cmp-head { flex-wrap: wrap; gap: 2px 12px; } .top5 .cmp-label { font-size: 15px; } .top5 .cmp-val { font-size: 14px; } }
+@media (max-width: 700px) { .top5 .cmp-head { flex-wrap: wrap; gap: 2px 12px; } .top5 .cmp-label { font-size: 15px; } .top5 .cmp-val { width: 88px; font-size: 14px; } }
