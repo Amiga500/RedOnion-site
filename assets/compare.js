@@ -50,7 +50,7 @@
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: loading a big Neo Geo game", onion: 49, show: ["~49 s"], better: "lower",
       dev: [{ value: 12.4, show: "~12 s", name: "4.6.2 test build" }] },
-    { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, red: 3.34, show: ["~3.3 s", "~3.3 s"], better: "lower",
+    { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, show: ["~3.3 s"], better: "lower",
       dev: [{ value: 0.49, show: "~0.5 s", name: "4.6.2 test build" }] },
     { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
     { label: "Global search on all consoles, ~4,000 results", onion: 58, red: 2, show: ["58 s", "2 s"], better: "lower" },
