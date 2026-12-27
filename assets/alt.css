@@ -319,7 +319,7 @@ html[data-theme="light"][data-accent="fuchsia"] { --accent-hi: #BF2699; --glow: 
    version, its own shade on the light one. Onion stays a neutral grey, darker
    (dark version) or lighter (light version) than every accent, so the two bars
    differ in lightness too: checked for all 15 with colour blindness simulated. */
-html[data-accent] .cmp { --c-red: var(--accent-hi); }
+html[data-accent] .cmp, html[data-accent] .top5 { --c-red: var(--accent-hi); }
 /* The logos (the big one on home, Install, Themes, and the small one in the
    header and footer) and the "Red" of the names take the accent of the day
    (the logos in its main shade, as on the device). */
