@@ -44,9 +44,9 @@
   var ROWS = [
     { label: "Update download", onion: 412, red: 477, show: ["412 MB", "477 MB"], better: "lower",
       dev: [{ value: 17, show: "17 MB", name: "4.6.2, small update" }] },
-    { label: "Mini+: boot to the main menu, from the green LED", onion: 17, red: 10, show: ["~17 s", "~10 s"], better: "lower",
+    { label: "Mini+: boot to the main menu, from the green LED", onion: 17, show: ["~17 s"], better: "lower",
       dev: [{ value: 8.72, show: "~8.7 s", name: "4.6.2 test build" }, { value: 7.82, show: "~7.8 s", name: "4.6.2, fast boot on" }] },
-    { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, red: 3, show: ["~10 s", "~3 s"], better: "lower",
+    { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, show: ["~10 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: loading a big Neo Geo game", onion: 49, red: 49, show: ["~49 s", "~49 s"], better: "lower",
       dev: [{ value: 12.4, show: "~12 s", name: "4.6.2 test build" }] },
@@ -110,14 +110,15 @@
   ROWS.forEach(function (r) {
     // max: a scale of its own, when the version in development is the longest
     // bar, to leave room for its name
-    var max = r.max || Math.max(r.onion, r.red);
+    // red left out: only the version in development is shown next to Onion (boot)
+    var max = r.max || Math.max(r.onion, r.red || 0);
     var item = el("div", "cmp-row");
     var head = el("div", "cmp-head");
     head.appendChild(el("span", "cmp-label", r.label));
     head.appendChild(el("span", "cmp-better", r.better + " is better"));
     item.appendChild(head);
     item.appendChild(bar("onion", r.onion, max, r.show[0], r));
-    item.appendChild(bar("red", r.red, max, r.show[1], r));
+    if (r.red !== undefined) item.appendChild(bar("red", r.red, max, r.show[1], r));
     (r.dev || []).forEach(function (d) { item.appendChild(bar("red dev", d.value, max, d.show, r, d.name)); });
     rows.appendChild(item);
 
@@ -125,7 +126,7 @@
       var tr = el("tr");
       tr.appendChild(el("td", "", r.label + " (" + r.better + " is better)"));
       tr.appendChild(el("td", "", r.show[0]));
-      tr.appendChild(el("td", "", r.show[1] + (r.dev || []).map(function (d) { return " (" + d.name + ": " + d.show + ")"; }).join("")));
+      tr.appendChild(el("td", "", r.red === undefined ? r.dev.map(function (d) { return d.show + " (" + d.name + ")"; }).join(", ") : r.show[1] + (r.dev || []).map(function (d) { return " (" + d.name + ": " + d.show + ")"; }).join("")));
       tbody.appendChild(tr);
     }
   });
