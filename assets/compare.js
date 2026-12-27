@@ -48,7 +48,7 @@
       dev: [{ value: 8.72, show: "~8.7 s", name: "4.6.2 test build" }, { value: 7.82, show: "~7.8 s", name: "4.6.2, fast boot on" }] },
     { label: "Mini+: end of the Miyoo logo to the main menu", onion: 10, show: ["~10 s"], better: "lower",
       dev: [{ value: 2.03, show: "~2.0 s", name: "4.6.2 test build" }, { value: 0.96, show: "~1.0 s", name: "4.6.2, fast boot on" }] },
-    { label: "Mini+: loading a big Neo Geo game", onion: 49, red: 49, show: ["~49 s", "~49 s"], better: "lower",
+    { label: "Mini+: loading a big Neo Geo game", onion: 49, show: ["~49 s"], better: "lower",
       dev: [{ value: 12.4, show: "~12 s", name: "4.6.2 test build" }] },
     { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, red: 3.34, show: ["~3.3 s", "~3.3 s"], better: "lower",
       dev: [{ value: 0.49, show: "~0.5 s", name: "4.6.2 test build" }] },
@@ -110,7 +110,7 @@
   ROWS.forEach(function (r) {
     // max: a scale of its own, when the version in development is the longest
     // bar, to leave room for its name
-    // red left out: only the version in development is shown next to Onion (boot)
+    // red left out: only the version in development is shown next to Onion (boot, Neo Geo)
     var max = r.max || Math.max(r.onion, r.red || 0);
     var item = el("div", "cmp-row");
     var head = el("div", "cmp-head");
