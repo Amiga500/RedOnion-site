@@ -42,7 +42,7 @@
   "use strict";
 
   var ROWS = [
-    { label: "Update download", onion: 412, red: 477, show: ["412 MB", "477 MB"], better: "lower",
+    { label: "Update download", onion: 412, show: ["412 MB"], better: "lower",
       dev: [{ value: 17, show: "17 MB", name: "4.6.2, small update" }] },
     { label: "Mini+: boot to the main menu, from the green LED", onion: 17, show: ["~17 s"], better: "lower",
       dev: [{ value: 8.72, show: "~8.7 s", name: "4.6.2 test build" }, { value: 7.82, show: "~7.8 s", name: "4.6.2, fast boot on" }] },
@@ -110,7 +110,7 @@
   ROWS.forEach(function (r) {
     // max: a scale of its own, when the version in development is the longest
     // bar, to leave room for its name
-    // red left out: only the version in development is shown next to Onion (boot, Neo Geo, tests)
+    // red left out: only the version in development is shown next to Onion (update, boot, Neo Geo, tests)
     var max = r.max || Math.max(r.onion, r.red || 0);
     var item = el("div", "cmp-row");
     var head = el("div", "cmp-head");
