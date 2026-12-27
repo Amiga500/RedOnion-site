@@ -31,7 +31,7 @@
 // 45.2 and 51.7 s, against 10.4, 14.5, 13.4 and 11.5 s. The first core is the
 // file that both Onion and RedOnion 4.6.1 ship, run in RedOnion.
 // Automated tests: 4.6.1, 2,638 in total (2,128 C unit tests and
-// 510 shell script tests); 4.6.2 tester 5, 3,057 (2,408 and 649), all passing.
+// 510 shell script tests); 4.6.2 tester 5, 3,058 (2,408 and 650), all passing.
 // Each row has its own scale.
 (function () {
   "use strict";
@@ -56,7 +56,7 @@
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
     { label: "Opening Play Activity with 60,000 sessions (PC)", onion: 66, red: 34, show: ["66 ms", "34 ms"], better: "lower" },
     { label: "Automated tests (C code and shell scripts)", onion: 1, red: 2638, show: ["1", "2,638"], better: "higher", max: 5400,
-      dev: [{ value: 3057, show: "3,057", name: "4.6.2 test build" }] },
+      dev: [{ value: 3058, show: "3,058", name: "4.6.2 test build" }] },
     { label: "Pixel routines in hand-written NEON assembly", onion: 0, red: 7, show: ["0", "7"], better: "higher" }
   ];
 
