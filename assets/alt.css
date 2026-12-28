@@ -748,3 +748,28 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 @media (max-width: 420px) { .ko-win.on .kx strong { font-size: 27px; } }
 @media (min-width: 1001px) { .ko-win.on { min-height: 262px; } }
 @media (prefers-reduced-motion: reduce) { .ko-dots button::before { transition: none; } }
+
+/* Phones: the logo, the three buttons and Donate on one row (Donate went to a
+   second one up to 400 px), and the download right after the name, before the
+   introduction, so that its button is on the first screen */
+@media (max-width: 700px) {
+  .alt-top { padding-top: 14px; }
+  .alt-intro { display: contents; }
+  .alt-intro > .alt-brand { padding-top: 0; }
+  .alt-intro > .rule { display: none; }
+  .alt-intro > .lead, .alt-intro > .accent-note, .alt-intro > .proof { order: 2; }
+}
+@media (max-width: 420px) {
+  .site-header .wrap { padding-left: 16px; padding-right: 16px; }
+  .site-header .brand { margin-right: auto; gap: 7px; font-size: 18px; }
+  .site-header .brand .mark { width: 26px; height: 26px; }
+  .site-header .theme-toggle, .site-header .accent-toggle { margin-left: 0; margin-right: 5px; }
+  .btn.donate { padding: 6px 10px; font-size: 14px; }
+  .site-header nav ul { column-gap: 10px; }
+  .site-header nav a { font-size: 14px; }
+}
+@media (max-width: 340px) {
+  .site-header .wrap { padding-left: 10px; padding-right: 10px; }
+  .site-header .theme-toggle { width: 32px; height: 32px; margin-right: 4px; }
+  .btn.donate { padding: 5px 8px; }
+}
