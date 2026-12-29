@@ -171,6 +171,8 @@
     var el = document.querySelectorAll(items)[n];
     if (!el) return;
     if (el.closest("#gal")) el.hidden = false; // beyond the first pictures
+    var box = el.closest("[data-fold]");
+    if (box) box.dispatchEvent(new Event("unfold")); // fold.js: beyond the first ones
     var pg = el.closest(".pg");
     if (pg) {
       // a card that turns its pages: this one, and it stays there

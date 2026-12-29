@@ -30,6 +30,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/build-data.mjs > assets/data.json
+      - name: Stable release in the home page
+        run: node scripts/fill-page.mjs || echo "::warning::index.html left as it is, site.js fills it"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

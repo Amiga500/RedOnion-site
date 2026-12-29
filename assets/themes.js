@@ -38,8 +38,6 @@
       return;
     }
     gallery.textContent = "";
-    var soon = document.getElementById("themes-soon");
-    if (soon) soon.hidden = true;
     themes.forEach(function (t) {
       var card = document.createElement("a");
       card.className = "theme";

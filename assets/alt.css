@@ -773,3 +773,12 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
   .site-header .theme-toggle { width: 32px; height: 32px; margin-right: 4px; }
   .btn.donate { padding: 5px 8px; }
 }
+
+/* fold.js: long lists on phones, the first items and a button */
+.fold-btn { display: none; }
+@media (max-width: 700px) {
+  [data-fold]:not(.unfolded) > .fold-off { display: none !important; } /* #features and #projects set their own */
+  .fold-btn { display: block; width: 100%; margin-top: 16px; text-align: center; cursor: pointer; font-family: inherit; }
+}
+/* The bar on top: one row on phones */
+@media (max-width: 420px) { .next-bar .nb-name { display: none; } }

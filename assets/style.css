@@ -30,7 +30,7 @@ body {
 a { color: var(--accent-hi); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; display: block; color: var(--dim); font-size: 13px; line-height: 1.4; }
 
 .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 20px; }
 
