@@ -52,10 +52,14 @@
       dev: [{ value: 12.4, show: "~12 s", name: "4.6.2 test build" }] },
     { label: "Mini+: MENU, save and close in a Neo Geo game", onion: 3.33, show: ["~3.3 s"], better: "lower",
       dev: [{ value: 0.49, show: "~0.5 s", name: "4.6.2 test build" }] },
-    { label: "Rebuilding the game cache, 5,000 arcade games", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
+    { label: "Game cache: 5,000 arcade games, 15,000 pictures", onion: 330, red: 1, show: ["330 s", "~1 s"], better: "lower" },
     { label: "Global search on all consoles, ~4,000 results", onion: 58, red: 2, show: ["58 s", "2 s"], better: "lower" },
     { label: "CPU while idle in the menus", onion: 10, red: 1, show: ["~10%", "~1%"], better: "lower" },
-    { label: "Files written to the SD card per volume step", onion: 14, red: 1, show: ["14", "1"], better: "lower" },
+    { label: "Files written to the SD card per volume step", onion: 14, red: 1, show: ["14", "1"], better: "lower" }
+  ];
+
+  // Counted in the code or measured on a PC: not seen in use, so in their own fold
+  var TECH = [
     { label: "Memory leaked per cache lookup, 5,000 games (PC)", onion: 700, red: 0, show: ["~0.7 MB", "0"], better: "lower" },
     { label: "Blue-light schedule on: processes every 15 s", onion: 50, red: 0, show: ["~50", "0"], better: "lower" },
     { label: "Processes to read the game launch command", onion: 35, red: 11, show: ["35", "11"], better: "lower" },
@@ -66,6 +70,7 @@
   ];
 
   var rows = document.getElementById("cmp-rows");
+  var tech = document.getElementById("cmp-tech");
   var tbody = document.querySelector("#cmp-table tbody");
   var tip = document.getElementById("cmp-tip");
   if (!rows) return;
@@ -107,7 +112,7 @@
     return line;
   }
 
-  ROWS.forEach(function (r) {
+  function add(into, r) {
     // max: a scale of its own, when the version in development is the longest
     // bar, to leave room for its name
     // red left out: only the version in development is shown next to Onion (update, boot, Neo Geo, tests)
@@ -120,7 +125,7 @@
     item.appendChild(bar("onion", r.onion, max, r.show[0], r));
     if (r.red !== undefined) item.appendChild(bar("red", r.red, max, r.show[1], r));
     (r.dev || []).forEach(function (d) { item.appendChild(bar("red dev", d.value, max, d.show, r, d.name)); });
-    rows.appendChild(item);
+    into.appendChild(item);
 
     if (tbody) {
       var tr = el("tr");
@@ -129,5 +134,7 @@
       tr.appendChild(el("td", "", r.red === undefined ? r.dev.map(function (d) { return d.show + " (" + d.name + ")"; }).join(", ") : r.show[1] + (r.dev || []).map(function (d) { return " (" + d.name + ": " + d.show + ")"; }).join("")));
       tbody.appendChild(tr);
     }
-  });
+  }
+  ROWS.forEach(function (r) { add(rows, r); });
+  if (tech) TECH.forEach(function (r) { add(tech, r); });
 })();

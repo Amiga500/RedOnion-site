@@ -197,7 +197,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
 .sw.onion { background: var(--c-onion); }
 .sw.red { background: var(--c-red); }
-#cmp-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 36px; }
+#cmp-rows, #cmp-tech { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 36px; }
 .cmp-row { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .cmp-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .cmp-label { font-weight: 600; font-size: 15px; }
@@ -221,7 +221,7 @@ h3.label .t { display: flex; align-items: center; gap: 10px; }
 .cmp-tip { position: absolute; z-index: 20; background: var(--tip-bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 13px; pointer-events: none; }
 /* On a tablet, three narrow figures side by side: the link on a line of its own */
 @media (min-width: 801px) and (max-width: 1080px) { .stats .own-line { display: block; } }
-@media (max-width: 860px) { #cmp-rows { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { #cmp-rows, #cmp-tech { grid-template-columns: 1fr; } }
 @media (max-width: 430px) { .cmp-val { width: 60px; } .cmp-track:has(.dev) { gap: 6px; } .cmp-dev { font-size: 12px; } }
 
 /* beta or test build older than the stable release */

@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261229a">
+<link rel="stylesheet" href="assets/alt.css?v=20261229b">
 </head>
 <body>
 
@@ -61,7 +61,7 @@
         <p class="accent-note"><span class="sw"></span>Today's accent colour: <span class="accent-name">Red</span>. RedOnion has 15, chosen in Tweaks.</p>
         <div class="proof">
           <a href="#fixes"><b>461</b>bug fixes since Onion 4.4.0 beta</a>
-          <a href="#compare"><b>3,077</b>automated tests before every release</a>
+          <a href="features.html#card"><b>3,077</b>automated tests before every release</a>
         </div>
       </div>
 
@@ -99,7 +99,7 @@
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>If you know Onion</h2>
         <div class="ko-win" tabindex="0" role="region" aria-label="RedOnion beside Onion">
           <div class="kp"><ul class="kx">
-            <li><strong>~330&times;</strong><div><b>faster to list 5,000 arcade games</b><span>Onion 330 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~1 s</em></span></div></li>
+            <li><strong>~330&times;</strong><div><b>faster to list 5,000 arcade games with 15,000 pictures</b><span>Onion 330 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~1 s</em></span></div></li>
             <li><strong>~29&times;</strong><div><b>faster to search every console</b><span>Onion 58 s <i aria-hidden="true">&rarr;</i> <em>RedOnion 2 s</em></span></div></li>
             <li><strong>~24&times;</strong><div><b>smaller updates, with the small ZIP</b><span>Onion 412 MB <i aria-hidden="true">&rarr;</i> <em>RedOnion 17 MB</em> <i class="ko-dev">4.6.2</i></span></div></li>
           </ul></div>
@@ -586,12 +586,16 @@
       <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The 4.6.2 figures are from test builds.</p>
       <div class="stats hl">
         <div><b>~8.7 s</b><span>Boot to the main menu, 4.6.2 test build<br>(fast boot: ~7.8&nbsp;s, Onion: ~17&nbsp;s)</span></div>
-        <div><b>~1 s</b><span>Game cache, 5,000 arcade games<br>(Onion: 330&nbsp;s)</span></div>
+        <div><b>~1 s</b><span>Cache: 5,000 games, 15,000 pictures<br>(Onion: 330&nbsp;s)</span></div>
         <div><b>2 s</b><span>Global search, ~4,000 results<br>(Onion: 58&nbsp;s)</span></div>
       </div>
       <div class="panel cmp">
         <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Onion</span><span><i class="sw red"></i>RedOnion</span></div>
         <div id="cmp-rows" data-fold="4"></div>
+        <details class="cmp-table">
+          <summary>Under the hood: counted in the code or measured on a PC</summary>
+          <div id="cmp-tech"></div>
+        </details>
         <details class="cmp-table">
           <summary>Show as a table</summary>
           <table id="cmp-table"><thead><tr><th>Measure</th><th>Onion</th><th>RedOnion</th></tr></thead><tbody></tbody></table>
@@ -770,7 +774,7 @@
 </footer>
 
 <script src="assets/site.js?v=20261226x"></script>
-<script src="assets/compare.js?v=20261227g"></script>
+<script src="assets/compare.js?v=20261229a"></script>
 <script src="assets/fold.js?v=20261229a"></script>
 <script src="assets/says.js?v=20261226c"></script>
 <script src="assets/shots.js?v=20261226d"></script>
