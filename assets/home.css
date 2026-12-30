@@ -20,3 +20,5 @@
 .top5 .cmp-val { text-align: right; }
 .mu .scr { left: 7.85%; right: auto; width: 83.1%; top: 0; margin-top: 7.25%; }
 @media (min-width: 560px) { .mu .dev { height: auto; aspect-ratio: 207/176; } } /* the same part of the console at every width */
+/* Supported devices on an upright tablet: larger consoles, the text beside them */
+@media (min-width: 720px) and (max-width: 1000px) { .devices-list li { flex-direction: row; justify-content: center; gap: 8px; padding: 16px 10px; text-align: left; } .devices-list .dev-img { width: 172px; height: 180px; margin: 0 -8px 0 -16px; } .devices-list li div { flex: 0 1 150px; } .devices-list b { font-size: 18px; } .devices-list span { font-size: 15px; margin-top: 4px; } .devices-list li::before { top: -10px; height: 240px; } }
