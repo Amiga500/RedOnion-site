@@ -18,3 +18,4 @@
 .only { margin-bottom: 22px; } .only h3 { margin: 0 0 6px; color: var(--accent-hi); font-size: 19px; } .only ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 30px; } .only li { padding: 11px 0; border-top: 1px solid var(--line); } .only b { display: block; } .only span { color: var(--dim); font-size: 15px; }
 @media (max-width: 800px) { .only ul { grid-template-columns: 1fr; } }
 .top5 .cmp-val { text-align: right; }
+.mu .scr { left: 7.85%; right: auto; width: 83.1%; top: 0; margin-top: 7.25%; }
