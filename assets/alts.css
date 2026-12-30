@@ -92,4 +92,4 @@
 @media (max-width: 760px) { .usz { grid-template-columns: 1fr; gap: 0; } .usz li { flex-direction: row; justify-content: space-between; align-items: baseline; border-width: 0 0 1px; border-radius: 0; padding: 8px 0; } }
 .upd { background: var(--panel); border-color: var(--line); }
 /* the Mini+ of the measures */
-.dev { aspect-ratio: 835/1130; } .scr { left: 7.85%; top: 5.36%; width: 83.1%; height: 46.06%; border-radius: .6%; } .key-a { left: 83.8%; top: 73.9%; width: 10.7%; margin: -5.35% 0 0 -5.35%; } .light { display: none; }
+.dev { aspect-ratio: 835/1130; } .scr { left: 7.85%; top: 5.36%; width: 83.1%; height: 46.06%; border-radius: .6%; } .key-a { left: 83.7%; top: 68.8%; width: 10.4%; margin: -5.2% 0 0 -5.2%; } .light { display: none; }
