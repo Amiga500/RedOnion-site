@@ -20,6 +20,7 @@
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
 <link rel="stylesheet" href="assets/alt.css?v=20261229b">
+<link rel="stylesheet" href="assets/home.css?v=20261230c">
 </head>
 <body>
 
@@ -33,6 +34,7 @@
         <li><a href="index.html#downloads">Channels</a></li>
         <li><a class="nav-new" href="features.html">Features<span class="new-tag">New</span></a></li>
         <li><a class="nav-new" href="gallery.html">Gallery<span class="new-tag">New</span></a></li>
+        <li><a href="compare.html">Compare</a></li>
         <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html">Install</a></li>
         <li><a class="nav-new" href="themes.html">Themes<span class="new-tag">Updated</span></a></li>
@@ -67,11 +69,11 @@
 
       <div class="panel">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Supported devices</h2>
-        <ul class="devices-list">
-          <li><img class="dev-img" src="assets/img/dev-plus.png" alt="Miyoo Mini+" width="220" height="230"><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
-          <li><img class="dev-img" src="assets/img/dev-flip.png" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Clamshell model.</span></div></li>
-          <li><img class="dev-img" src="assets/img/dev-v4.png" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
-          <li><img class="dev-img" src="assets/img/dev-mini.png" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
+        <ul class="devices-list fill">
+          <li><img class="dev-img" src="assets/img/new-plus.webp" alt="Miyoo Mini+" width="220" height="230"><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-flip.webp" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Clamshell model.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-v4.webp" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-mini.webp" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
         </ul>
         <p class="panel-foot">Games, saves, BIOS files and themes from Onion work as they are.</p>
       </div>
@@ -97,45 +99,11 @@
 
       <div class="panel">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>If you know Onion</h2>
-        <div class="ko-win" tabindex="0" role="region" aria-label="RedOnion beside Onion">
-          <div class="kp"><ul class="kx">
-            <li><strong>~330&times;</strong><div><b>faster to list 5,000 arcade games with 15,000 pictures</b><span>Onion 330 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~1 s</em></span></div></li>
-            <li><strong>~29&times;</strong><div><b>faster to search every console</b><span>Onion 58 s <i aria-hidden="true">&rarr;</i> <em>RedOnion 2 s</em></span></div></li>
-            <li><strong>~24&times;</strong><div><b>smaller updates, with the small ZIP</b><span>Onion 412 MB <i aria-hidden="true">&rarr;</i> <em>RedOnion 17 MB</em> <i class="ko-dev">4.6.2</i></span></div></li>
-          </ul></div>
-          <div class="kp"><ul class="kx">
-            <li><strong>14&times;</strong><div><b>fewer files written when the volume changes</b><span>Onion 14 <i aria-hidden="true">&rarr;</i> <em>RedOnion 1</em></span></div></li>
-            <li><strong>~10&times;</strong><div><b>less work for the processor while idle</b><span>Onion ~10% <i aria-hidden="true">&rarr;</i> <em>RedOnion ~1%</em></span></div></li>
-            <li><strong>~7&times;</strong><div><b>faster to leave a Neo Geo game</b><span>Onion ~3.3 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~0.5 s</em> <i class="ko-dev">4.6.2</i></span></div></li>
-          </ul></div>
-          <div class="kp"><ul class="kx">
-            <li><strong>~6&times;</strong><div><b>faster to update, with the small ZIP</b><span>Full ZIP 8 min 35 s <i aria-hidden="true">&rarr;</i> <em>small ZIP ~1 min 30 s</em> <i class="ko-dev">4.6.2</i></span></div></li>
-            <li><strong>~4&times;</strong><div><b>faster to load a big Neo Geo game</b><span>Onion ~49 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~12 s</em> <i class="ko-dev">4.6.2</i></span></div></li>
-            <li><strong>~2&times;</strong><div><b>faster from power-on to the menu</b><span>Onion ~17 s <i aria-hidden="true">&rarr;</i> <em>RedOnion ~8.7 s</em> <i class="ko-dev">4.6.2</i></span></div></li>
-          </ul></div>
-          <div class="kp"><h3 class="ko-only">Only in RedOnion</h3><ul class="ko-list">
-            <li><b>Kids Mode</b><span>Its own menu, its own saves and a session timer.</span></li>
-            <li><b>Your colours</b><span>15 accent colours and seven styles, besides the themes.</span></li>
-            <li><b>Video previews</b><span>A short video of the selected game.</span></li>
-          </ul></div>
-          <div class="kp"><h3 class="ko-only">Only in RedOnion</h3><ul class="ko-list">
-            <li><b>Game Info</b><span>A page for every game: description, pictures, maps and manuals.</span></li>
-            <li><b>Saved Games</b><span>A picture of every save state, to start from any of them.</span></li>
-            <li><b>Rounded windows</b><span>The same dialogs in the menus and in the system apps.</span></li>
-          </ul></div>
-          <div class="kp"><h3 class="ko-only">Only in RedOnion</h3><ul class="ko-list">
-            <li><b>MiniCinema</b><span>Videos with resume, chapters and subtitles.</span></li>
-            <li><b>RedAmp</b><span>Music, internet radio and playlists, with an equalizer.</span></li>
-            <li><b>DisplayCal</b><span>Colours, warmth and brightness of the screen.</span></li>
-          </ul></div>
-          <div class="kp"><h3 class="ko-only">Only in RedOnion</h3><ul class="ko-list">
-            <li><b>SD Card Doctor</b><span>Diagnostics, speed tests and a file system check.</span></li>
-            <li><b>Backup</b><span>Saves and settings, from the console.</span></li>
-            <li><b>Search settings</b><span>Any setting, by a few letters of its name.</span></li>
-          </ul></div>
-        </div>
+        <div class="mini" role="img" aria-label="Main menu after the Miyoo logo: RedOnion 1.55 seconds, Onion 9.73 seconds"><div class="mu r"><div class="dev"><img src="assets/img/console.webp" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-red-menu.webp"></div></div><p><span>RedOnion</span><b>0.0 s</b></p></div><div class="mu o"><div class="dev"><img src="assets/img/console.webp" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-onion-menu.webp"></div></div><p><span>Onion</span><b>0.0 s</b></p></div></div>
+        <p class="fb">After the Miyoo logo, in real time. <span>RedOnion 4.6.2 Tester 7 with Fast boot, an option. Onion 4.3.1-1.</span></p>
+        <div class="trio"><div><b>61&times;</b>faster first list<small>61.8&nbsp;s, now&nbsp;1.01&nbsp;s</small></div><div><b>19&times;</b>smaller update<small>412&nbsp;MB, last&nbsp;22&nbsp;MB</small></div><div><b>8&times;</b>faster search<small>3.4&nbsp;s, now&nbsp;0.4&nbsp;s</small></div></div>
+        <a class="go" href="compare.html">See the other 24, side by side</a>
         <p class="ko-team"><b>Made by people who love Onion and the Miyoo Mini.</b> Faster, more reliable and with more features, in the style of Onion.</p>
-        <p class="panel-foot why-foot"><a href="#compare">How it was measured</a><a href="install.html">How to install</a></p>
       </div>
     </div>
   </div>
@@ -213,8 +181,8 @@
           <li class="cmp-row">
             <div class="cmp-head"><span class="cmp-label">Small updates</span><span class="cmp-better">Only the changed files</span></div>
             <div class="cmp-sub">Download, from Tester 3 to Tester 4</div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">508 MB</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.9%"></div></div><span class="cmp-val now">~ 10 MB</span></div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">484 MB</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.9%"></div></div><span class="cmp-val now">9 MB</span></div>
             <div class="cmp-sub">Total time, from the download to the menu</div>
             <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">8 min 35 s</span></div>
             <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:17.5%"></div></div><span class="cmp-val now">~ 1 min 30 s</span></div>
@@ -235,12 +203,12 @@
             <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.0%"></div></div><span class="cmp-val now">0.03 s</span></div>
           </li>
           <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">Start to menu, with Fast boot</span><span class="cmp-better">Optional, after the Miyoo logo</span></div>
+            <div class="cmp-head"><span class="cmp-label">System start, with Fast boot</span><span class="cmp-better">Optional, until the menu begins to load</span></div>
             <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">1.18 s</span></div>
             <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:61.9%"></div></div><span class="cmp-val now">0.73 s</span></div>
           </li>
         </ol>
-        <figcaption class="note">Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the updates it is the full package. The size of a small update changes with each version; the time was measured with packages of 484 and 17 MB, downloaded from a computer on the same network. Times change with the game, the SD card and the model. Much of this work is by robcodedev.</figcaption>
+        <figcaption class="note">Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the updates it is the full package. The size of a small update changes with each version; the time was measured with packages of 484 and 17 MB, downloaded from a computer on the same network. Times change with the game, the SD card and the model. This table compares RedOnion with its own earlier versions; the times next to Onion, with other games, are on the <a href="compare.html">Compare</a> page. Much of this work is by robcodedev.</figcaption>
       </figure>
       <div class="cards nextrel">
         <figure class="card">
@@ -257,7 +225,7 @@
         </figure>
       </div>
       <div class="cards two nextmore" data-fold="2">
-        <div class="card"><h3>Faster boot</h3><p>1 to 2 seconds less than 4.6.1 to reach the menu. An optional fast boot saves up to another second, without the RedOnion logo.</p></div>
+        <div class="card"><h3>Faster boot</h3><p>1 to 2 seconds less than 4.6.1 to reach the menu. An optional fast boot saves about another half second, without the RedOnion logo.</p></div>
         <div class="card"><h3>Faster to leave a game</h3><p>Games close much sooner, above all those with large save states. The GameSwitcher also opens much sooner the first time.</p></div>
         <div class="card"><h3>Activity Tracker</h3><p>Every game has its own page: total time, plays, average, longest and last play, and the latest plays as bars.</p></div>
         <div class="card"><h3>Backup: choose what</h3><p>Game saves, save states, settings, favorites and play time, Guest and Kids Mode: back up or restore only what you want.</p></div>
@@ -295,6 +263,7 @@
     <div class="wrap">
       <h2>Features</h2>
       <p class="sub">Everything Onion does, with the following additions. The version in development comes first, then the stable releases.</p>
+      <div class="panel only"><h3>Only in RedOnion</h3><ul><li><b>Kids Mode</b><span>Its own menu, its own saves and a session timer.</span></li><li><b>Your colours</b><span>15 accent colours and seven styles, besides the themes.</span></li><li><b>Video previews</b><span>A short video of the selected game.</span></li><li><b>Game Info</b><span>A page for every game: description, pictures, maps and manuals.</span></li><li><b>Saved Games</b><span>A picture of every save state, to start from any of them.</span></li><li><b>Rounded windows</b><span>The same dialogs in the menus and in the system apps.</span></li><li><b>MiniCinema</b><span>Videos with resume, chapters and subtitles.</span></li><li><b>RedAmp</b><span>Music, internet radio and playlists, with an equalizer.</span></li><li><b>DisplayCal</b><span>Colours, warmth and brightness of the screen.</span></li><li><b>SD Card Doctor</b><span>Diagnostics, speed tests and a file system check.</span></li><li><b>Backup</b><span>Saves and settings, from the console.</span></li><li><b>Search settings</b><span>Any setting, by a few letters of its name.</span></li></ul></div>
       <div class="cards" data-fold="1">
         <div class="card">
           <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>User interface</span></h3>
@@ -583,29 +552,8 @@
   <section id="compare">
     <div class="wrap">
       <h2>RedOnion and Onion</h2>
-      <p class="sub">Measured on a Miyoo Mini+ or on a PC, or counted in the code of both projects. The 4.6.2 figures are from test builds.</p>
-      <div class="stats hl">
-        <div><b>~8.7 s</b><span>Boot to the main menu, 4.6.2 test build<br>(fast boot: ~7.8&nbsp;s, Onion: ~17&nbsp;s)</span></div>
-        <div><b>~1 s</b><span>Cache: 5,000 games, 15,000 pictures<br>(Onion: 330&nbsp;s)</span></div>
-        <div><b>2 s</b><span>Global search, ~4,000 results<br>(Onion: 58&nbsp;s)</span></div>
-      </div>
-      <div class="panel cmp">
-        <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Onion</span><span><i class="sw red"></i>RedOnion</span></div>
-        <div id="cmp-rows" data-fold="4"></div>
-        <details class="cmp-table">
-          <summary>Under the hood: counted in the code or measured on a PC</summary>
-          <div id="cmp-tech"></div>
-        </details>
-        <details class="cmp-table">
-          <summary>Show as a table</summary>
-          <table id="cmp-table"><thead><tr><th>Measure</th><th>Onion</th><th>RedOnion</th></tr></thead><tbody></tbody></table>
-        </details>
-        <details class="cmp-table">
-          <summary>How it was measured</summary>
-          <p>The boot, game cache and global search figures, and the idle CPU of Onion, are from robcodedev: boot with Onion 4.4.0 beta; the 4.6.2 figures are from test builds on another Miyoo Mini+, counted on the video frames of 4 cold boots; the time from the green LED is from two newer videos, one cold boot each (the console's own start, before RedOnion, changes by about half a second: earlier boots took up to 9.3&nbsp;s, or 8.4&nbsp;s with fast boot); fast boot is an option of 4.6.2, off by default, without the RedOnion logo, counted the same way; game cache, global search and idle CPU with the stock MainUI on Onion and Open MainUI on RedOnion; game cache with 5,000 arcade games and 15,000 images; global search with about 4,000 results (an extreme search: Onion slows down with more results). Update download is the size of the published packages (Onion 4.4.0 beta; the full package of RedOnion 4.6.1 is 477&nbsp;MB); a small update holds only the changed files, so its size depends on the versions. MENU, save and close was measured on one Mini+ with the RetroArch of Onion 4.4.0 beta, RedOnion 4.6.1 and 4.6.2 Tester 2, same Neo Geo game and save state, average of 3 runs each: it adds up RetroArch’s reply to the GameSwitcher, the save and the close. Loading a big Neo Geo game was measured in RedOnion on one Mini+, average of four of the largest games: first with the Neo Geo core that Onion and RedOnion 4.6.1 both use (the same file), then with the new one. The NEON assembly routines are 1.4 to 2.9 times faster than the same code in C on a Mini+. Details and methods in the <a href="https://github.com/Amiga500/Onion/blob/beta/4.6.0/docs/TECHNICAL.md#at-a-glance">technical reference</a>.</p>
-        </details>
-      </div>
-      <div class="cmp-tip" id="cmp-tip" role="status" hidden></div>
+      <p class="sub">RedOnion 4.6.2 Tester 7 and Onion 4.3.1-1, timed on the same Miyoo Mini+ with the same SD card, games and Wi&#8209;Fi. The grey line is Onion's wait.</p>
+      <div class="panel pg-t"><div class="tabs" role="tablist"></div><div class="rows"></div><div class="pgf"><button class="pz" type="button">Pause</button><a class="go" href="compare.html">Both consoles side by side, and how we timed it</a></div></div>
     </div>
   </section>
 
@@ -774,15 +722,14 @@
 </footer>
 
 <script src="assets/site.js?v=20261226x"></script>
-<script src="assets/compare.js?v=20261229a"></script>
 <script src="assets/fold.js?v=20261229a"></script>
 <script src="assets/says.js?v=20261226c"></script>
 <script src="assets/shots.js?v=20261226d"></script>
 <script src="assets/zoom.js?v=20261226c"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="assets/know.js?v=20261227a"></script>
 <script src="assets/pages.js?v=20261223b"></script>
-<script src="assets/search.js?v=20261229a"></script>
+<script src="assets/search.js?v=20261230c"></script>
 <script src="assets/theme.js?v=20261224a"></script>
+<script src="assets/home.js?v=20261230c"></script>
 </body>
 </html>

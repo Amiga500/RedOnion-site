@@ -1,0 +1,88 @@
+/* The comparison page and its race (also on the home page) */
+/* RedOnion's bars follow the accent of the day; not graphite, too close to Onion's grey */
+.vs { --c-onion: #6a6572; --c-red: var(--accent-hi); }
+html[data-accent="graphite"] .vs { --c-red: #e0507a; }
+html[data-theme="light"] .vs { --c-onion: #a7a1ad; }
+.vs .temp { border: 1px dashed var(--amber); color: var(--amber); border-radius: var(--radius); padding: 10px 14px; font-size: 15px; margin: 0 0 22px; }
+main.vs h2 { font-size: 28px; line-height: 1.2; margin: 54px 0 6px; letter-spacing: -.01em; text-wrap: balance; }
+main.vs h2 + p { color: var(--dim); margin: 0 0 18px; max-width: 68ch; font-size: 16px; }
+.vs .panel h3 { margin: 0 0 4px; font-size: 18px; }
+.vs .hint { color: var(--dim); font-size: 14px; margin: 0 0 12px; max-width: 68ch; }
+.vs .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; align-items: start; }
+/* race */
+.race { padding: 24px 26px 22px; }
+.race-pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.race-pick button { font: inherit; font-size: 15px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; cursor: pointer; }
+.race-pick button:hover { border-color: var(--dim); }
+.race-pick button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.race-pick button:focus-visible, .race-go:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 2px; }
+.lane { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 6px 20px; margin: 0 0 18px; }
+.lane .who { font-weight: 600; font-size: 17px; }
+.lane .who small { color: var(--dim); font-weight: 400; font-size: 14px; margin-left: 8px; }
+.lane .clock { font-size: 46px; line-height: 1; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; min-width: 4.4ch; text-align: right; }
+.lane .clock i { font-style: normal; font-size: 20px; font-weight: 600; margin-left: 4px; color: var(--dim); letter-spacing: 0; }
+.lane .road { grid-column: 1 / -1; height: 26px; background: color-mix(in srgb, var(--text) 6%, transparent); border-radius: 0 6px 6px 0; overflow: hidden; }
+.lane .run { height: 100%; width: 100%; transform-origin: 0 50%; border-radius: 0 5px 5px 0; }
+.lane.o .run { background: var(--c-onion); }
+.lane.r .run { background: var(--c-red); }
+.lane.r .clock { color: var(--c-red); }
+.race-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.race-go { font: inherit; font-weight: 600; cursor: pointer; background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 10px 20px; }
+.race-go:hover { background: var(--accent-hi); }
+.race-say { color: var(--dim); font-size: 15px; margin: 0; }
+/* session */
+.sum { display: flex; flex-wrap: wrap; gap: 6px 44px; margin: 4px 0 20px; }
+.sum b { display: block; font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.sum span { color: var(--dim); font-size: 15px; }
+.sum .r b { color: var(--c-red); }
+.strip { display: flex; gap: 2px; height: 34px; margin: 0 0 8px; }
+.strip i { display: block; min-width: 2px; border-radius: 3px; }
+.strip.o i { background: var(--c-onion); } .strip.r i { background: var(--c-red); }
+.strip i.on { outline: 2px solid var(--text); outline-offset: 1px; }
+.steps { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 15px; }
+.steps th { color: var(--dim); font-weight: 600; font-size: 14px; }
+.steps th, .steps td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.steps th:not(:first-child), .steps td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps tbody tr:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
+.steps tfoot td { font-weight: 700; border-bottom: 0; }
+/* rows of bars */
+.vs .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; margin: 0 0 14px; }
+.vs .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+.rowb { padding: 11px 0; border-top: 1px solid var(--line); }
+.rowb:first-child { border-top: 0; }
+.rowb .n { font-weight: 600; font-size: 15px; margin: 0 0 6px; }
+.rowb .n small { font-weight: 400; color: var(--dim); font-size: 13.5px; }
+.rowb .l { display: grid; grid-template-columns: minmax(0, 1fr) 78px; gap: 10px; align-items: center; margin: 4px 0; font-size: 14px; }
+.rowb .l span { font-variant-numeric: tabular-nums; }
+.rowb .l.r span { font-weight: 700; }
+.rowb .b { height: 13px; min-width: 3px; border-radius: 0 4px 4px 0; }
+.rowb .o .b { background: var(--c-onion); } .rowb .r .b { background: var(--c-red); } .rowb .f .b { background: color-mix(in srgb, var(--c-red) 45%, transparent); }
+/* nine games */
+.nine { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 14px; height: 250px; align-items: end; border-bottom: 1px solid var(--dim); }
+.nine div { display: flex; align-items: flex-end; justify-content: center; gap: 2px; height: 100%; }
+.nine i { position: relative; display: block; width: min(24px, 44%); border-radius: 4px 4px 0 0; }
+.nine .o { background: var(--c-onion); } .nine .r { background: var(--c-red); }
+.nine em { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-style: normal; font-size: 13px; padding-bottom: 3px; font-variant-numeric: tabular-nums; }
+.nine .o em { color: var(--dim); } .nine .r em { font-weight: 700; }
+.nine-x { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 14px; text-align: center; color: var(--dim); font-size: 13.5px; margin: 6px 0 0; }
+.nine-x b { font-weight: 400; }
+/* new applications */
+.appt { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0 26px; margin: 0; }
+.appt div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding: 7px 0; font-size: 15px; }
+.appt dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; } .appt dt { color: var(--text); }
+.even { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.even li { border-left: 3px solid var(--c-onion); padding: 2px 0 2px 14px; }
+.even b { display: block; } .even span { color: var(--dim); font-size: 15px; }
+.vs ul.how { margin: 0; padding-left: 20px; } .vs ul.how li { margin: 6px 0; font-size: 15.5px; }
+@media (max-width: 860px) { .vs .pair { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .race { padding: 18px 16px; } .lane .clock { font-size: 34px; } .lane .who small { display: block; margin: 0; }
+  .nine { gap: 5px; height: 200px; } .nine-x { gap: 5px; font-size: 0; } .nine-x b { font-size: 13px; } .nine .o em { font-size: 11px; } .nine .r em { font-size: 11px; } .nine i { width: 46%; }
+  .steps { font-size: 14px; } .steps th, .steps td { padding: 6px 4px; }
+}
+/* home page */
+.vs .stats.vs3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 18px; }
+.vs .stats.vs3 b { color: var(--c-red); }
+@media (max-width: 700px) { .vs .stats.vs3 { grid-template-columns: minmax(0, 1fr); } }
+/* the technical rows, as RedOnion's bars here */
+main.vs .cmp { --c-onion: inherit; --c-red: inherit; }
