@@ -782,3 +782,11 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 }
 /* The bar on top: one row on phones */
 @media (max-width: 420px) { .next-bar .nb-name { display: none; } }
+/* Tablets. On its side the menu and the buttons did not fit in one row: Donate
+   reached past the edge of the page. Upright, the last word was alone on a row */
+@media (min-width: 1080px) and (max-width: 1239px) { .site-header nav ul { gap: 10px; } .site-header nav a { font-size: 14px; } .site-header nav { margin-right: 8px; } .site-header .brand { margin-right: 12px; } }
+@media (min-width: 740px) and (max-width: 819px) { .site-header nav ul { gap: 13px; } .site-header nav a { font-size: 14px; } }
+/* The two links under the release: equal buttons, half a row each on a tablet */
+.relbar nav { gap: 10px 12px; }
+.relbar nav .btn { box-sizing: border-box; min-width: 211px; text-align: center; }
+@media (min-width: 521px) and (max-width: 900px) { .relbar nav { width: 100%; display: grid; grid-template-columns: 1fr 1fr; } }

@@ -19,3 +19,4 @@
 @media (max-width: 800px) { .only ul { grid-template-columns: 1fr; } }
 .top5 .cmp-val { text-align: right; }
 .mu .scr { left: 7.85%; right: auto; width: 83.1%; top: 0; margin-top: 7.25%; }
+@media (min-width: 560px) { .mu .dev { height: auto; aspect-ratio: 207/176; } } /* the same part of the console at every width */
