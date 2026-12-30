@@ -93,3 +93,4 @@
 .upd { background: var(--panel); border-color: var(--line); }
 /* the Mini+ of the measures */
 .dev { aspect-ratio: 835/1130; } .scr { left: 7.85%; top: 5.36%; width: 83.1%; height: 46.06%; border-radius: .6%; } .key-a { left: 83.7%; top: 68.8%; width: 10.4%; margin: -5.2% 0 0 -5.2%; } .light { display: none; }
+@media (min-width: 900px) { .upd-l { display: block; } }
