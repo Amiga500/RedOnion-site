@@ -19,8 +19,8 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"green"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261230r">
-<link rel="stylesheet" href="assets/home.css?v=20261230s">
+<link rel="stylesheet" href="assets/alt.css?v=20261231a">
+<link rel="stylesheet" href="assets/home.css?v=20261231a">
 </head>
 <body>
 
@@ -32,12 +32,12 @@
       <ul>
         <li><a href="index.html#download">Download</a></li>
         <li><a href="index.html#downloads">Channels</a></li>
-        <li><a class="nav-new" href="features.html">Features<span class="new-tag">New</span></a></li>
-        <li><a class="nav-new" href="gallery.html">Gallery<span class="new-tag">New</span></a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
         <li><a class="nav-new" href="compare.html">Compare<span class="new-tag">New</span></a></li>
         <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html">Install</a></li>
-        <li><a class="nav-new" href="themes.html">Themes<span class="new-tag">Updated</span></a></li>
+        <li><a href="themes.html">Themes</a></li>
         <li><a href="faq.html">FAQ</a></li>
         <li><a href="index.html#development">Development</a></li>
       </ul>
@@ -102,6 +102,7 @@
         <div class="mini" role="img" aria-label="Main menu after the Miyoo logo: RedOnion 1.55 seconds, Onion 9.73 seconds"><div class="mu r"><div class="dev"><img src="assets/img/console-plus.webp?v=20261231a" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-red-menu.webp"></div></div><p><span>RedOnion</span><b>0.0 s</b></p></div><div class="mu o"><div class="dev"><img src="assets/img/console-plus.webp?v=20261231a" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-onion-menu.webp"></div></div><p><span>Onion</span><b>0.0 s</b></p></div></div>
         <p class="fb">After the Miyoo logo, in real time. <span>RedOnion 4.6.2 Tester 7 with Fast boot, an option. Onion 4.3.1-1.</span></p>
         <div class="trio"><div><b>61&times;</b>faster first list<small>61.8&nbsp;s, now&nbsp;1.01&nbsp;s</small></div><div><b>19&times;</b>smaller update<small>412&nbsp;MB, last&nbsp;22&nbsp;MB</small></div><div><b>8&times;</b>faster search<small>3.4&nbsp;s, now&nbsp;0.4&nbsp;s</small></div></div>
+        <p class="fb on">Measured with 4.6.2 Tester 7, <b>now in testing</b>, and not with the stable release above.</p>
         <a class="go" href="compare.html">See the other 24, side by side</a>
         <p class="ko-team"><b>Made by people who love Onion and the Miyoo Mini.</b> Faster, more reliable and with more features, in the style of Onion.</p>
       </div>
@@ -142,11 +143,10 @@
       </div>
 
 
-      <div class="stats">
+      <div class="stats three">
         <div><b id="total-main">&ndash;</b><span><a href="https://github.com/Amiga500/Onion/releases">RedOnion</a> downloads</span></div>
         <div><b id="total-testers">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-testers/releases">Test build</a> downloads</span></div>
         <div><b id="total-cores">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-cores/releases">Core package</a> downloads</span></div>
-        <div><b id="total-themes">&ndash;</b><span><a href="themes.html">Themes</a> in the repository</span></div>
       </div>
       <p class="fine">Counts from GitHub, including updates installed through the OTA application.</p>
     </div>
@@ -174,42 +174,6 @@
           <figcaption><b>Video: small or full update</b>Only the changed files, or all of them. Example sizes.</figcaption>
         </figure>
       </div>
-      <figure class="card top5">
-        <h3 class="updt">The top 5 optimizations</h3>
-        <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Before</span><span><i class="sw red"></i>4.6.2 test builds</span></div>
-        <ol data-fold="2">
-          <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">Small updates</span><span class="cmp-better">Only the changed files</span></div>
-            <div class="cmp-sub">Download, from Tester 3 to Tester 4</div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">484 MB</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.9%"></div></div><span class="cmp-val now">9 MB</span></div>
-            <div class="cmp-sub">Total time, from the download to the menu</div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">8 min 35 s</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:17.5%"></div></div><span class="cmp-val now">~ 1 min 30 s</span></div>
-          </li>
-          <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">Loading a big Neo Geo game</span><span class="cmp-better">Average of four games</span></div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">49 s</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:25.4%"></div></div><span class="cmp-val now">~ 12 s</span></div>
-          </li>
-          <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">Leaving a heavy game</span></div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">3.3 s</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:14.7%"></div></div><span class="cmp-val now">0.5 s</span></div>
-          </li>
-          <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">First GameSwitcher opening</span><span class="cmp-better">Wait with a large disc game</span></div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">3.9 s</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.0%"></div></div><span class="cmp-val now">0.03 s</span></div>
-          </li>
-          <li class="cmp-row">
-            <div class="cmp-head"><span class="cmp-label">System start, with Fast boot</span><span class="cmp-better">Optional, until the menu begins to load</span></div>
-            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">1.18 s</span></div>
-            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:61.9%"></div></div><span class="cmp-val now">0.73 s</span></div>
-          </li>
-        </ol>
-        <figcaption class="note">Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the updates it is the full package. The size of a small update changes with each version; the time was measured with packages of 484 and 17 MB, downloaded from a computer on the same network. Times change with the game, the SD card and the model. This table compares RedOnion with its own earlier versions; the times next to Onion, with other games, are on the <a href="compare.html">Compare</a> page. Much of this work is by robcodedev.</figcaption>
-      </figure>
       <div class="cards nextrel">
         <figure class="card">
           <img src="assets/img/collections-folders.webp" width="640" height="480" loading="lazy" alt="Collections: folders by genre, among them Action, Adventure and Fighting">
@@ -262,203 +226,9 @@
   <section id="features">
     <div class="wrap">
       <h2>Features</h2>
-      <p class="sub">Everything Onion does, with the following additions. The version in development comes first, then the stable releases.</p>
-      <div class="panel only"><h3>Only in RedOnion</h3><ul><li><b>Kids Mode</b><span>Its own menu, its own saves and a session timer.</span></li><li><b>Your colours</b><span>15 accent colours and seven styles, besides the themes.</span></li><li><b>Video previews</b><span>A short video of the selected game.</span></li><li><b>Game Info</b><span>A page for every game: description, pictures, maps and manuals.</span></li><li><b>Saved Games</b><span>A picture of every save state, to start from any of them.</span></li><li><b>Rounded windows</b><span>The same dialogs in the menus and in the system apps.</span></li><li><b>MiniCinema</b><span>Videos with resume, chapters and subtitles.</span></li><li><b>RedAmp</b><span>Music, internet radio and playlists, with an equalizer.</span></li><li><b>DisplayCal</b><span>Colours, warmth and brightness of the screen.</span></li><li><b>SD Card Doctor</b><span>Diagnostics, speed tests and a file system check.</span></li><li><b>Backup</b><span>Saves and settings, from the console.</span></li><li><b>Search settings</b><span>Any setting, by a few letters of its name.</span></li></ul></div>
-      <div class="cards" data-fold="1">
-        <div class="card">
-          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>User interface</span></h3>
-          <div class="pages">
-            <div class="pg">
-              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
-              <ul>
-                <li>Look editor: your own look with a live preview, from 23 accent colours, 20 styles and 60 backgrounds.</li>
-                <li>Games can be renamed or hidden from their SELECT menu.</li>
-                <li>Video previews that start with X or Y.</li>
-                <li>The current letter on the screen while L and R move through a long list.</li>
-                <li>New layouts for the Game Info page.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
-              <ul>
-                <li>Flat ROM lists: all the games of a console in one list, including those in subfolders.</li>
-                <li>Apps as a grid or a list; each app can be hidden or moved.</li>
-                <li>Classic or rounded covers, with adjustable width and alignment.</li>
-                <li>Tweaks in six sections, with a search that finds any setting by a few letters of its name.</li>
-                <li>Swap A/B in menus, for those who prefer B to confirm.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Look</span></h4>
-              <ul>
-                <li>15 accent colours, also on the charging animation and the RetroArch menu title.</li>
-                <li>Seven theme styles for Silky RedOnion.</li>
-                <li>Works with all 248 themes of the Onion theme repository.</li>
-                <li>Console pictures in the grid, the list and the carousel.</li>
-                <li>Volume and brightness indicator on the edge, at the top or at the bottom.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Menus</span></h4>
-              <ul>
-                <li>Consoles can be hidden, shown and reordered from Tweaks.</li>
-                <li>A description for every option in Tweaks.</li>
-                <li>Folders in the game lists show the number of games they contain.</li>
-                <li>The latest screenshot as the cover of a game that has none, if you want it.</li>
-                <li>A better keyboard, with cursor, Select All, Shift and Caps Lock.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.5.0</h4>
-              <ul>
-                <li>Console page as a carousel, grid or list.</li>
-                <li>Video previews in the game lists.</li>
-                <li>Game Info menu with box art, screenshots, maps, walkthroughs and PDF manuals.</li>
-                <li>Saved Games, with a preview of every save state.</li>
-                <li>New console pictures by KyleBing.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.4.0</h4>
-              <ul>
-                <li>Open MainUI, an open-source launcher by robcodedev, in place of Miyoo's closed-source MainUI.</li>
-                <li>Button hints in the same order as the buttons, across the whole system.</li>
-                <li>X and Y in the menu can open the game options, mark a favourite or start an app.</li>
-                <li>Covers for the folders in the game lists.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="card">
-          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Performance and reliability</span></h3>
-          <div class="pages">
-            <div class="pg">
-              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
-              <ul>
-                <li>1 to 2 seconds less to reach the menu, and an optional fast boot.</li>
-                <li>Games with large save states close much sooner.</li>
-                <li>Small updates, with only the changed files.</li>
-                <li>Downloaded updates are checked before they are installed.</li>
-                <li>Every backup is read back before it is kept.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
-              <ul>
-                <li>RetroArch with V-Sync on: no more pops and crackles after a few minutes of play.</li>
-                <li>Lower CPU use while a long name scrolls.</li>
-                <li>SSH, FTP and the other services start when Wi-Fi is turned on from the menu.</li>
-                <li>Game lists kept from Onion receive the index used by Open MainUI.</li>
-                <li>A Wi-Fi power save option in Tweaks (experimental, on by default).</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Stability</span></h4>
-              <ul>
-                <li>Automatic recovery when the button service or the battery monitor crashes.</li>
-                <li>GameSwitcher takes back control from a game that stops responding.</li>
-                <li>The original MainUI starts if Open MainUI fails several times in a row.</li>
-                <li>The sleep timer no longer interrupts Wi-Fi transfers.</li>
-                <li>More reliable battery level on the Miyoo Mini.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Your data</span></h4>
-              <ul>
-                <li>Critical system files written safely, so that a power loss does not damage them.</li>
-                <li>Better recovery from interrupted installations and updates.</li>
-                <li>The SD card is unmounted cleanly before restarting.</li>
-                <li>A damaged settings file no longer replaces the good copy.</li>
-                <li>Renamed consoles, visibility and order kept over package updates.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.5.0</h4>
-              <ul>
-                <li>A clean restart after an installation.</li>
-                <li>A notice at boot when the SD card was not shut down cleanly.</li>
-                <li>Brightness and volume set with the buttons are no longer reset when leaving Tweaks.</li>
-                <li>The battery level is shown while charging on the Mini+ and Mini Flip.</li>
-                <li>Each ROM folder is searched once, without duplicates.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.4.0</h4>
-              <ul>
-                <li>Faster game launches, menus, sleep, volume control and GameSwitcher.</li>
-                <li>Lower CPU use: idle menus and apps no longer keep a core busy.</li>
-                <li>Settings, key mapping, recent games and play history recovered after a power loss.</li>
-                <li>One file written to the SD card per volume step, in place of 14.</li>
-                <li>Wi-Fi starts in the background, without holding the boot.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="card">
-          <h3 class="label"><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.5 1.7L15 14H9l-1.5 1.7A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 13h.01"/></svg>Games, apps and updates</span></h3>
-          <div class="pages">
-            <div class="pg">
-              <h4>RedOnion 4.6.2 <span class="new dev">in development</span></h4>
-              <ul>
-                <li>Collections: the games of every console in folders by genre, by Guilhermecmt.</li>
-                <li>Activity Tracker: a page for every game, with its plays as bars.</li>
-                <li>Battery saver, on by itself at the level you choose, by Guilhermecmt.</li>
-                <li>BIOS check: the files missing for your consoles, by Guilhermecmt.</li>
-                <li>Backup and restore of only what you choose.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.1 <span class="new">latest stable</span></h4>
-              <ul>
-                <li>Ambient Radio in RedAmp: ten presets of music generated on the device.</li>
-                <li>dsfast for DraStic, an optional package by cacuracaptors.</li>
-                <li>Easy Netplay: joining a session works again.</li>
-                <li>Zipped games are extracted into a cache folder, emptied at every boot.</li>
-                <li>Hidden and reordered apps keep their setting over an update.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Apps</span></h4>
-              <ul>
-                <li>MiniCinema, a video player with resume, chapters, subtitles and audio tracks.</li>
-                <li>RedAmp, a music player with internet radio, playlists, equalizer and skins.</li>
-                <li>SD Card Doctor: diagnostics, speed tests and a file system check.</li>
-                <li>DisplayCal, AudioTune and Button Lab, for the screen, the sound and the buttons.</li>
-                <li>Favorites Editor, to change your favourites from a computer.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.6.0 <span>Games</span></h4>
-              <ul>
-                <li>Kids Mode by Veuks, with a PIN, a session timer and saves of its own.</li>
-                <li>An optional All games list, with every console in one place.</li>
-                <li>GameTank, with experimental support.</li>
-                <li>Screen recorder with four profiles, and a frame rate from 10 to 30.</li>
-                <li>Updates over Wi-Fi through a new graphical OTA application.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.5.0</h4>
-              <ul>
-                <li>A core for one game or for the whole system, kept after updates.</li>
-                <li>Finished games can be hidden from the lists, and brought back.</li>
-                <li>Sega Saturn, with experimental support.</li>
-                <li>Fixes for multi-disc games and their covers.</li>
-              </ul>
-            </div>
-            <div class="pg">
-              <h4>RedOnion 4.4.0</h4>
-              <ul>
-                <li>GameSwitcher previews, Save and Load for Neo Geo, arcade, PS1 and large GBA games.</li>
-                <li>GameSwitcher crashes resolved in Game &amp; Watch and eleven other cores.</li>
-                <li>Mini Flip support, ported from Onion's development branch.</li>
-                <li>Games with a $ in their file name start.</li>
-                <li>The SSH key of the device survives updates.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+      <p class="sub">Everything Onion does, with the following additions.</p>
+      <div class="panel only"><h3>Only in RedOnion</h3><ul data-fold="6"><li><b>Kids Mode</b><span>Its own menu, its own saves and a session timer.</span></li><li><b>Your colours</b><span>15 accent colours and seven styles, besides the themes.</span></li><li><b>Video previews</b><span>A short video of the selected game.</span></li><li><b>Game Info</b><span>A page for every game: description, pictures, maps and manuals.</span></li><li><b>Saved Games</b><span>A picture of every save state, to start from any of them.</span></li><li><b>Rounded windows</b><span>The same dialogs in the menus and in the system apps.</span></li><li><b>MiniCinema</b><span>Videos with resume, chapters and subtitles.</span></li><li><b>RedAmp</b><span>Music, internet radio and playlists, with an equalizer.</span></li><li><b>DisplayCal</b><span>Colours, warmth and brightness of the screen.</span></li><li><b>SD Card Doctor</b><span>Diagnostics, speed tests and a file system check.</span></li><li><b>Backup</b><span>Saves and settings, from the console.</span></li><li><b>Search settings</b><span>Any setting, by a few letters of its name.</span></li></ul></div>
+      <div class="shots-bar"><a class="btn" href="features.html">All features, and what each version added</a></div>
     </div>
   </section>
 
@@ -466,96 +236,18 @@
     <div class="wrap">
       <h2>What people say</h2>
       <p class="sub">A selection of Reddit comments, in the words of who wrote them. Names are left out.</p>
-      <div class="says" id="says">
-        <blockquote class="long"><p>It’s truly amazing and exciting to see all the changes and improvements you’ve made for the Miyoo Mini community! Your dedication, hard work, and passion for making our favorite handheld console even better are truly admirable. What you’re doing means a lot, not only to developers but also to everyday Miyoo Mini users who continue to enjoy their devices thanks to the new features, improvements, and possibilities you’re bringing to the community. It’s wonderful to know that people like you are helping the Miyoo Mini community continue to grow and evolve. Thank you so much for your hard work and for never giving up on improving this amazing device. Keep up the fantastic work! Many more Miyoo Mini users will surely appreciate and benefit from your future projects!</p><cite>Comment on r/MiyooMini</cite></blockquote>
+      <div class="says" data-fold="3">
         <blockquote class="long"><p>Love it! My Miyoo Mini+ is back in my EDC almost wholly because of RedOnion’s boot speed, amazing work on all the new features as a bonus. Didn’t realize how much I missed having the game switcher after being on other CFW on my other devices. Thank you!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
         <blockquote><p>Unbelievable work, thank you. RedOnion has elevated the already great OnionOs to new heights. Truly impressive.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Can’t argue with those numbers!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Damn... Time to dust off the old Miyoo Mini V2.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote class="long"><p>Thank you once more for all the effort, a device is just a device, what really makes it come alive is the community around it. I dont take this for granted and I want to point out that I really really appreciate people like you keeping stuff alive and evolving! I know how much effort stuff like it takes and most people dont realize what goes into all of this! amazing work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>This is absolutely amazing, and the speed is incredible. I installed the system on my backup Miyoo, which I use for tinkering, and surprisingly, I haven’t run into a single major issue. Basically, the only thing I had to sort out was Yabadabadoo not working, which I use to emulate some Saturn games like Sakura Wars. But after copying the files over again, everything works perfectly. Thanks again, and I’m looking forward to future updates. Amazing work, and I’m really happy to see how much care the community puts into the Miyoo and Onion upgrades.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>RedOnion work great and currently they just focused on fixing existing bugs and minor improvements. I like it a lot and feels more optimized and responsive. Most changes are to the UI and they haven’t changed retroarch or messed with cores yet, gaming wise it works the same and has the same cores and performance.</p><cite>Comment on r/MiyooMini</cite></blockquote>
         <blockquote class="long"><p>Thank you for developing this! Seeing RedOnion with so many frequent news was what motivated me to finally buy a Mini Flip. [...] Everything worked perfectly with RedOnion.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>I appreciate all your hard work. Please let me know if you need help with testing. I can contribute what I can</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>I’m a mini flip tester and have to say that its been great [...] Looking forward to see the user base grow as others see how well it works. Thanks to the devs for their time and efforts!!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote class="long"><p>I now use RedOnion, and I think it runs significantly better than the original firmware, mostly because of the numerous bug fixes and overall performance improvements. It just feels faster and more polished.</p><cite>Comment on r/MiyooMini</cite></blockquote>
         <blockquote class="long"><p>I was skeptical before, but I decided to give your version a shot and I really like it. I do notice the OS overall just being snappier and more responsive than mainline Onion, while at the same time not adding much fluff. [...] so far I’ve yet to notice any downsides, so I’m very satisfied!</p><cite>Comment on r/MiyooMini</cite></blockquote>
         <blockquote class="long"><p>[...] the game switcher was always pretty janky to me and with Red Onion it now works literally perfectly. No more lag when switching the games and saving them like before. The UI is upgraded and you can now enable video previews with the cover art. Including walkthroughs, manuals etc. The whole UI is now more snappy and games start up faster.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>All of this is super impressive and motivating. The Miyoo devices deserve all that love from you guys ! With an optimized OS + all the ports that are coming, this console really continues to shine even with only its little SOC and 128Mb of ram.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>[...] it’s faster, has longer battery life and most importantly (at least to me) stresses the SD card way less often. Plus (again) it’s actively maintained, AI or not. Updates are coming out every few days.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>Happy to report that the update went seamlessly! I simply copied the files from the ZIP right over my existing files, and everything worked perfectly. Even better, a screen glitching bug on the Mini Flip appears to be fixed in RedOnion!</p><cite>Comment on r/MiyooMini</cite></blockquote>
         <blockquote class="long"><p>I made a backup of my SD card, and then updated the installation with your latetest version. Boot time is much quicker. All my settings and saves are still there. [...] I am very happy that a lot of people working on improving the Mini and Onion!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>[...] First of all, thank you so much for all your hard work on RedOnion. It’s really amazing and I love the new Saved Games feature with preview screenshots! [...] Thanks again for everything you do!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] I also want to mention that I love the Red Onion splash graphics. They look so nice!! whoever is making them is doing an excellent job!!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Thank you so much for this update! My issues with the Gameswitcher are now solved! [...] All to help this amazing project.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Ran all tests and didn’t have any issues. [...] This seems ideal to me.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>[...] I just installed RedOnion 4.5.0 fresh from scratch and so far it’s been great! Thanks a ton for all your efforts, looks like a fantastic project. [...] Keep up the great work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Insane work, thank you. [...] It’s near Perfect thanks to RedOnion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] As always thank you for making my device even better for me personally and the community as a whole.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>My life changed when I installed RedOnion, it’s just so much faster and responsive</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>thank you all for the incredible OS you made i absolutely love it and i am using the purple color on my black miyoo mini plus</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>List View!! Thank you!! I’ve been wanting this on Onion for so long!!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Switched to Red Onion and it’s leagues ahead but Onion OS is still awesome.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>Way faster at getting into systems especially ones with thousands of roms and much quicker game loading than I had on standard onion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Installed yesterday. Appreciate the speed boost and qol improvements.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] I just got a Miyoo Plus second hand, and converted it to Redonion. It feels so much nicer to use!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Hella snappy! Great work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>i switched from onionos to red onion last month, kept my saves intact, and the ui feels snappier [...] worth it.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>+1 for switching to Red Onion. Smooth transition and it’s being maintained.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>I just dust off my mini plus because of red onion...</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] really enjoying the internet radio in RedAmp!!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>scraper is amazing, bravo team</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] if you ask me, they’re doing quite a good job adding and optimizing features.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Better, stronger, faster, harder, POWER!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] Already a beast... Now your just putting frosting on the cake</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>I’ve been testing it and damn, it’s fast! Not only scrolling but everything.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Ok ok I’ll install it geez, why you got to make it so fast</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>This is crazy. Is my fastest handheld with the least amount of memory.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Wow, that feels like a phone</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Good stuff guys keep it up!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>wow, it is so fast, great work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] Love the os, by the way! Thanks for all the hard work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] the community is the reason the Miyoo is the best SBC console to actually use everyday.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>OMG this is hugeee.... Thank u so much for ur hardwork.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
         <blockquote class="long"><p>thank you! i switched to minui because the game switcher was super sluggish on the onion os. tried redonion after reading a couple of posts [...] and it works like a charm now.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>That’s absolutely awesome. Thanks! OTA update sorted, time to get tinkering. Thanks for the first bit of good news today, and keep up the fantastic work. This is what a community should be all about!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Great to see the progress with this and seeing the reaction on YouTube to the video about it. Great work guys</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>RedOnion is the very best for Minis. Don’t be scurred!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Game info looks amazing</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>I use it and I really like it. Thank you so much for you effort!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>I am actually so stoked about this, thanks</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Thank you, this works! Now it is really fast :D</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>It’s a very fast and increasingly stable build.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Nice showcase! I’ve been enjoying this.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>updated flawlessly</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Wow, how did they do it? Onion was supposed to be at its best already</p><cite>Comment on r/MiyooMini, translated from Italian</cite></blockquote>
-        <blockquote><p>This is awesome, thank you!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>You’re amazing, thanks for sharing that!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Thank you, great work, as usual :-)</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Appreciate all the good work.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>Lets go! Nice work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>Keep up the awesome work!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] my 1st and only handheld and the things you guys do is amazing.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>I’m loving all the work the Red Onion team are doing.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] It brought my Miyoo’s back to life. It improved everything Onion had already and added some new features.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] It now looks beautiful. Thanks for all the hard work.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote class="long"><p>Biggest news for me is that there’s finally an open source repo of MainUI. That’s damn nice [...] please don’t abandon this after two month but keep maintaining it for a while and try to make the best CFW for handhelds (which clearly is Onion) even better!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>I installed yesterday and tried it out. It worked great.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] Wish you all the best for this and will keep using red onion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] Thank you for all your hard works brother!</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] thank you to everyone behind reedonion for your continued work and for making such great contributions to the community!</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
-        <blockquote><p>[...] it works great and it’s super responsive, it’s unreal</p><cite>Comment on r/MiyooMini</cite></blockquote>
-        <blockquote><p>[...] Once again, thank you for the commitment to keeping the community alive!</p><cite>Comment on r/MiyooMini, translated from Portuguese</cite></blockquote>
+        <blockquote><p>This is crazy. Is my fastest handheld with the least amount of memory.</p><cite>Comment on r/RedOnionOfficial</cite></blockquote>
+        <blockquote class="long"><p>Way faster at getting into systems especially ones with thousands of roms and much quicker game loading than I had on standard onion.</p><cite>Comment on r/MiyooMini</cite></blockquote>
       </div>
-      <div class="says-bar"></div>
-    </div>
-  </section>
-
-  <section id="compare">
-    <div class="wrap">
-      <h2>RedOnion and Onion</h2>
-      <p class="sub">RedOnion 4.6.2 Tester 7 and Onion 4.3.1-1, timed on the same Miyoo Mini+ with the same SD card, games and Wi&#8209;Fi. The grey line is Onion's wait.</p>
-      <div class="panel pg-t"><div class="tabs" role="tablist"></div><div class="rows"></div><div class="pgf"><button class="pz" type="button">Pause</button><a class="go" href="compare.html">Both consoles side by side, and how we timed it</a></div></div>
+      <div class="shots-bar"><a class="btn" href="comments.html">Read all 79 comments</a></div>
     </div>
   </section>
 
@@ -725,13 +417,11 @@
 
 <script src="assets/site.js?v=20261231a"></script>
 <script src="assets/fold.js?v=20261229a"></script>
-<script src="assets/says.js?v=20261226c"></script>
 <script src="assets/shots.js?v=20261226d"></script>
 <script src="assets/zoom.js?v=20261226c"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="assets/pages.js?v=20261223b"></script>
-<script src="assets/search.js?v=20261230c"></script>
+<script src="assets/search.js?v=20261231a"></script>
 <script src="assets/theme.js?v=20261224a"></script>
-<script src="assets/home.js?v=20261230c"></script>
+<script src="assets/home.js?v=20261231a"></script>
 </body>
 </html>

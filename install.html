@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"green"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261230r">
+<link rel="stylesheet" href="assets/alt.css?v=20261231a">
 </head>
 <body>
 
@@ -31,12 +31,12 @@
       <ul>
         <li><a href="index.html#download">Download</a></li>
         <li><a href="index.html#downloads">Channels</a></li>
-        <li><a class="nav-new" href="features.html">Features<span class="new-tag">New</span></a></li>
-        <li><a class="nav-new" href="gallery.html">Gallery<span class="new-tag">New</span></a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
         <li><a class="nav-new" href="compare.html">Compare<span class="new-tag">New</span></a></li>
         <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html" aria-current="page">Install</a></li>
-        <li><a class="nav-new" href="themes.html">Themes<span class="new-tag">Updated</span></a></li>
+        <li><a href="themes.html">Themes</a></li>
         <li><a href="faq.html">FAQ</a></li>
         <li><a href="index.html#development">Development</a></li>
       </ul>
@@ -129,6 +129,18 @@
     </div>
   </div>
 
+  <div class="panel wide" id="trouble">
+    <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 16.500v.5"/></svg>If something goes wrong</h2>
+    <ul class="dim plain">
+      <li><b>The original Miyoo menu appears:</b> the console did not find RedOnion on the card. Check that the seven folders, <code>.tmp_update</code> included, are in the root of the card and not inside another folder, and that the card is FAT32, not exFAT.</li>
+      <li><b>A firmware notice appears:</b> update the firmware of the console as in <a href="https://onionui.github.io/docs/installation">Onion's guide</a>, then copy the seven folders again.</li>
+      <li><b>The installation stops or fails:</b> copy the seven folders again over those on the card, then turn the console on. If it fails again, back up the card and format it, or try another one.</li>
+      <li><b>A game leaves a black screen at every start:</b> hold POWER for about 10 seconds until the console turns off. At the next start the menu opens instead of the game.</li>
+      <li><b>Something is wrong after an update:</b> back up the card, copy the release again, hold MENU while it starts and choose Reinstall. It resets the settings and removes the apps and emulators you added.</li>
+      <li><b>None of these helped:</b> <a href="https://github.com/Amiga500/Onion/issues/new">open an issue</a> or ask on <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>, with the console model, the RedOnion version, the brand of the card and what you see on the screen.</li>
+    </ul>
+  </div>
+
 </main>
 
 <footer>
@@ -169,7 +181,7 @@
 </footer>
 
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="assets/search.js?v=20261230c"></script>
+<script src="assets/search.js?v=20261231a"></script>
 <script src="assets/theme.js?v=20261224a"></script>
 </body>
 </html>

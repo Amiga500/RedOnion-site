@@ -22,6 +22,9 @@
     });
     box.parentNode.appendChild(nav);
     box.classList.add("on");
+    box.tabIndex = 0; // moved with the arrows too
+    box.setAttribute("role", "group");
+    box.setAttribute("aria-label", title);
     // the reader moved this card: it stays where it was left
     ["touchstart", "wheel", "keydown", "mousedown"].forEach(function (e) {
       box.addEventListener(e, function (ev) {

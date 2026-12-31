@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"green"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261230r">
+<link rel="stylesheet" href="assets/alt.css?v=20261231a">
 <link rel="stylesheet" href="assets/versus.css?v=20261230c">
 <link rel="stylesheet" href="assets/alts.css?v=20261230p">
 </head>
@@ -33,12 +33,12 @@
       <ul>
         <li><a href="index.html#download">Download</a></li>
         <li><a href="index.html#downloads">Channels</a></li>
-        <li><a class="nav-new" href="features.html">Features<span class="new-tag">New</span></a></li>
-        <li><a class="nav-new" href="gallery.html">Gallery<span class="new-tag">New</span></a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
         <li><a class="nav-new" href="compare.html" aria-current="page">Compare<span class="new-tag">New</span></a></li>
         <li><a href="index.html#fixes">Bug fixes</a></li>
         <li><a href="install.html">Install</a></li>
-        <li><a class="nav-new" href="themes.html">Themes<span class="new-tag">Updated</span></a></li>
+        <li><a href="themes.html">Themes</a></li>
         <li><a href="faq.html">FAQ</a></li>
         <li><a href="index.html#development">Development</a></li>
       </ul>
@@ -67,7 +67,44 @@
 <div class="strip r" aria-hidden="true"></div><div class="strip o" aria-hidden="true"></div>
 <table class="steps"><thead><tr><th>Step</th><th>RedOnion</th><th>Onion</th></tr></thead><tbody></tbody><tfoot><tr><td>All together</td><td class="r"></td><td class="o"></td></tr></tfoot></table></div>
 <h2>Everything we timed</h2><p>The grey line is Onion's wait, the coloured part is what is left of it with RedOnion.</p>
-<div class="sheet"></div><p class="level">Battery: the two use the same, 1.6 W in the menu with Wi-Fi on and 1.6 W in a small game.</p><p class="level">Holding Down in the list: 8.4 rows a second with RedOnion, 5.6 with Onion. Both stop when you let go.</p><h2>How it was measured</h2><dl class="how">
+<div class="sheet"></div><p class="level">Battery: the two use the same, 1.6 W in the menu with Wi-Fi on and 1.6 W in a small game.</p><p class="level">Holding Down in the list: 8.4 rows a second with RedOnion, 5.6 with Onion. Both stop when you let go.</p><h2>The top 5 optimizations of 4.6.2</h2>
+      <figure class="card top5">
+        <h3 class="updt">RedOnion 4.6.2 next to its earlier versions</h3>
+        <div class="cmp-legend" aria-hidden="true"><span><i class="sw onion"></i>Before</span><span><i class="sw red"></i>4.6.2 test builds</span></div>
+        <ol>
+          <li class="cmp-row">
+            <div class="cmp-head"><span class="cmp-label">Small updates</span><span class="cmp-better">Only the changed files</span></div>
+            <div class="cmp-sub">Download, from Tester 3 to Tester 4</div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">484 MB</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.9%"></div></div><span class="cmp-val now">9 MB</span></div>
+            <div class="cmp-sub">Total time, from the download to the menu</div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">8 min 35 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:17.5%"></div></div><span class="cmp-val now">~ 1 min 30 s</span></div>
+          </li>
+          <li class="cmp-row">
+            <div class="cmp-head"><span class="cmp-label">Loading a big Neo Geo game</span><span class="cmp-better">Average of four games</span></div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">49 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:25.4%"></div></div><span class="cmp-val now">~ 12 s</span></div>
+          </li>
+          <li class="cmp-row">
+            <div class="cmp-head"><span class="cmp-label">Leaving a heavy game</span></div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">3.3 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:14.7%"></div></div><span class="cmp-val now">0.5 s</span></div>
+          </li>
+          <li class="cmp-row">
+            <div class="cmp-head"><span class="cmp-label">First GameSwitcher opening</span><span class="cmp-better">Wait with a large disc game</span></div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">3.9 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:1.0%"></div></div><span class="cmp-val now">0.03 s</span></div>
+          </li>
+          <li class="cmp-row">
+            <div class="cmp-head"><span class="cmp-label">System start, with Fast boot</span><span class="cmp-better">Optional, until the menu begins to load</span></div>
+            <div class="cmp-line"><span class="vh">Before: </span><div class="cmp-track"><div class="cmp-bar onion" style="width:100%"></div></div><span class="cmp-val">1.18 s</span></div>
+            <div class="cmp-line"><span class="vh">Now: </span><div class="cmp-track"><div class="cmp-bar red" style="width:61.9%"></div></div><span class="cmp-val now">0.73 s</span></div>
+          </li>
+        </ol>
+        <figcaption>Measured on one Miyoo Mini+. "Before" is 4.6.1 or an earlier 4.6.2 test build; for the updates it is the full package. The size of a small update changes with each version; the time was measured with packages of 484 and 17 MB, downloaded from a computer on the same network. Times change with the game, the SD card and the model. The times above on this page are next to Onion, with other games. Much of this work is by robcodedev.</figcaption>
+      </figure>
+<h2>How it was measured</h2><dl class="how">
 <div><dt>Console</dt><dd>One Miyoo Mini+, with the same SD card, games, covers and Wi-Fi network for both systems.</dd></div>
 <div><dt>Versions</dt><dd>RedOnion 4.6.2 Tester 7 and Onion 4.3.1-1, each newly installed.</dd></div>
 <div><dt>Timing</dt><dd>A small program on the console presses the button and watches the screen until it is complete. Power on was filmed with a phone: the fastest of three starts for each system.</dd></div>
@@ -111,7 +148,7 @@
   </div>
 </footer>
 
-<script src="assets/search.js?v=20261230c"></script>
+<script src="assets/search.js?v=20261231a"></script>
 <script src="assets/theme.js?v=20261224a"></script>
 <script src="assets/alts.js?v=20261230c"></script>
 </body>

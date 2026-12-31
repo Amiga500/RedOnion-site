@@ -13,10 +13,10 @@
   var SOURCES = [
     { page: "features.html", group: "Features", items: ".fold .items > li", title: "h3" },
     { page: "index.html", group: "Coming in 4.6.2", items: "#next .card", title: "h3, figcaption b" },
-    { page: "compare.html", group: "Compared with Onion", items: "main .how > div, main .upd", title: "dt, h2" },
+    { page: "compare.html", group: "Compared with Onion", items: "main .how > div, main .upd, main .top5", title: "dt, h2, h3" },
     { page: "faq.html", group: "Questions", items: ".faq h3" },
     { page: "install.html", group: "Installation", items: "main .panel", title: "h2" },
-    { page: "index.html", group: "Release highlights", items: "#features .pg li" },
+    { page: "features.html", group: "Release highlights", items: "#features .pg li" },
     { page: "index.html", group: "Bug fixes", items: "#fixes .cards li" },
     { page: "gallery.html", group: "Screenshots", items: "#gal figure", title: "figcaption" }
   ];

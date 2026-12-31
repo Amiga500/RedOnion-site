@@ -468,7 +468,7 @@ section[tabindex="-1"]:focus, [id][tabindex="-1"]:focus { outline: none; }
 .shots figcaption { min-height: 3em; }
 .shots-bar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
 .shots-bar .pages-stop { position: static; margin: 0; }
-.soon { display: inline-block; padding: 0 7px; border: 1px solid var(--line); border-radius: 9px; font-size: 11px; font-weight: 600; line-height: 1.6; white-space: nowrap; }
+.soon { display: inline-block; padding: 0 7px; border: 1px solid var(--line); border-radius: 9px; font-size: 12px; font-weight: 600; line-height: 1.6; white-space: nowrap; }
 
 /* Tablets and phones: eight screenshots, two on each row, none alone on the last */
 @media (max-width: 1000px) {
@@ -525,7 +525,7 @@ dialog.zoom button:hover { border-color: #ece9ee; }
 .items figure { position: relative; margin: 14px 0 0; }
 .items p + figure { margin-top: auto; padding-top: 14px; }
 .items figure img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
-.ro { display: inline-block; margin-left: 4px; padding: 1px 7px; border: 1px solid var(--accent-hi); border-radius: 9px; color: var(--accent-hi); font-size: 11px; font-weight: 600; line-height: 1.4; vertical-align: 2px; }
+.ro { display: inline-block; margin-left: 4px; padding: 1px 7px; border: 1px solid var(--accent-hi); border-radius: 9px; color: var(--accent-hi); font-size: 12px; font-weight: 600; line-height: 1.4; vertical-align: 2px; }
 .keys { margin-bottom: 22px; }
 .keys h3 { margin: 20px 0 10px; font-size: 18px; }
 .keys dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; }
@@ -625,7 +625,7 @@ dialog.zoom button:hover { border-color: #ece9ee; }
    over the word: beside it, three of them made the header wider than the page */
 nav a.nav-new, nav a.nav-new[aria-current="page"] { position: relative; color: var(--accent-hi); font-weight: 600; }
 nav a.nav-new:hover { color: var(--text); }
-.new-tag { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); padding: 0 5px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 9px; font-weight: 700; line-height: 13px; letter-spacing: .04em; text-transform: uppercase; }
+.new-tag { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); padding: 0 5px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; line-height: 14px; letter-spacing: .04em; text-transform: uppercase; }
 @media (max-width: 1079px) { .site-header nav { margin-top: 13px; } .site-header nav ul { row-gap: 12px; } }
 /* The labels blink softly when the page opens, then stay still */
 @keyframes new-blink { 50% { opacity: .15; } }
@@ -717,7 +717,7 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 .kx span { color: var(--dim); font-size: 14.5px; }
 .kx i { font-style: normal; }
 .kx em { color: var(--text); font-style: normal; font-weight: 600; }
-.ko-dev { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid var(--line); border-radius: 9px; color: var(--dim); font-size: 11px; font-weight: 600; line-height: 1.6; vertical-align: 1px; }
+.ko-dev { display: inline-block; margin-left: 4px; padding: 0 7px; border: 1px solid var(--line); border-radius: 9px; color: var(--dim); font-size: 12px; font-weight: 600; line-height: 1.6; vertical-align: 1px; }
 .ko-only { margin: 20px 0 2px; color: var(--accent-hi); font-size: 17px; }
 .ko-list li { padding: 9px 0; border-bottom: 1px solid var(--line); }
 .ko-list li:last-child { border: 0; }
@@ -790,3 +790,14 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 .relbar nav { gap: 10px 12px; }
 .relbar nav .btn { box-sizing: border-box; min-width: 211px; text-align: center; }
 @media (min-width: 521px) and (max-width: 900px) { .relbar nav { width: 100%; display: grid; grid-template-columns: 1fr 1fr; } }
+/* Links inside a line of text: not told by the colour alone */
+.pc-line a { text-decoration: underline; text-underline-offset: 3px; }
+.stats.three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 480px) { .stats.three { gap: 10px; } .stats.three div { padding: 14px 8px; } }
+/* Features: what each version added, under the folders */
+.hist { margin-top: 44px; padding: 34px 0 0; } .hist .wrap { padding: 0; }
+.page-alt.one .hist { display: none; }
+.hist .pages-stop { top: 0; right: 0; }
+.panel.wide#trouble { margin-top: 16px; } #trouble li + li { margin-top: 10px; }
+.vs .top5 { margin: 14px 0 0; }
+.foot-col a { padding: 2px 0; }
