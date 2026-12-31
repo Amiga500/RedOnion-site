@@ -69,7 +69,7 @@
 
   function version(release) {
     // RedOnion-v4.6.0-20261212-3b3b0414 -> 4.6.0
-    var m = /v(\d+\.\d+\.\d+(?:-(?:b|tester)\d+)?)/.exec(release.tag_name);
+    var m = /v(\d+\.\d+\.\d+(?:-(?:beta|b|tester)\d+)?)/.exec(release.tag_name);
     return m ? m[1] : release.tag_name;
   }
 
