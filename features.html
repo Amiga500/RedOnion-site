@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"cyan"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261231a">
+<link rel="stylesheet" href="assets/alt.css?v=20261231b">
 </head>
 <body>
 
@@ -191,6 +191,9 @@
     <p class="fold-intro">A theme changes the pictures, the icons, the fonts and the music of the whole system. RedOnion starts with its own theme, Silky RedOnion, whose colour and style can be changed.</p>
     <ul class="items">
       <li><h3>Themes</h3><p>The Themes app shows a preview of each one before you apply it. All 248 themes of the Onion repository work.</p><figure><img src="assets/shots/app-themes.webp" alt="The Themes app with the preview of a theme" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>After-Hours <span class="ro">RedOnion</span> <span class="soon">Coming in 4.6.2</span></h3><p>A games arcade at night, with flickering neon lights. By robcodedev.</p><figure><video src="assets/video/theme-after-hours.mp4" poster="assets/video/theme-after-hours.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="After-Hours theme, with its moving background"></video></figure></li>
+      <li><h3>Magma <span class="ro">RedOnion</span> <span class="soon">Coming in 4.6.2</span></h3><p>Lava and flying sparks. By robcodedev.</p><figure><video src="assets/video/theme-magma.mp4" poster="assets/video/theme-magma.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="Magma theme, with its moving background"></video></figure></li>
+      <li><h3>Nightshift <span class="ro">RedOnion</span> <span class="soon">Coming in 4.6.2</span></h3><p>A city in the rain, in pixel art. By robcodedev.</p><figure><video src="assets/video/theme-nightshift.mp4" poster="assets/video/theme-nightshift.webp" width="640" height="480" muted playsinline controls preload="none" aria-label="Nightshift theme, with its moving background"></video></figure></li>
       <li><h3>15 accent colours <span class="ro">RedOnion</span></h3><p>Also on the charging animation and the title of the RetroArch menu.</p><figure><img src="assets/shots/461-01-pink-tinted-home.webp" alt="Main menu with the pink accent" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Seven theme styles <span class="ro">RedOnion</span></h3><p>Classic, Tinted, Focus, Minimal, Dark, Gradient and Soft, for Silky RedOnion.</p><figure><img src="assets/shots/461-07-navy-gradient-home.webp" alt="Main menu, Gradient style" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Look preview <span class="ro">RedOnion</span></h3><p>A small picture of the home screen while you choose.</p><figure><img src="assets/shots/l2-03-accent.webp" alt="The Look editor of 4.6.2, with its preview of the home screen" width="640" height="480" loading="lazy"></figure></li>
@@ -226,19 +229,17 @@
     <h2 id="apps-h" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Apps</h2>
     <p class="fold-intro">Apps are added and removed from Package Manager. The Apps tab shows them as a grid or a list, in the order you choose.</p>
     <ul class="items">
-      <li><h3>Package Manager</h3><p>Installs and removes emulators and apps. No connection needed.</p><figure><img src="assets/shots/461-06-coral-dark-app-package-manager-apps.webp" alt="Package Manager with the apps" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Package Manager</h3><p>Installs and removes emulators and apps. No connection needed.</p><figure><img src="assets/shots/app-package-manager.webp" alt="Package Manager with the apps" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>RedAmp <span class="ro">RedOnion</span></h3><p>Music, internet radio and playlists, with an equalizer, visualizers and skins. By robcodedev.</p><figure><img src="assets/shots/redamp-library.webp" alt="RedAmp, music library" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Ambient Radio <span class="ro">RedOnion</span></h3><p>Ten presets of music generated on the device, in RedAmp.</p><figure><img src="assets/shots/redamp-ambient.webp" alt="Ambient Radio in RedAmp" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>MiniCinema <span class="ro">RedOnion</span></h3><p>Videos with resume, chapters, subtitles and audio tracks. By robcodedev.</p><figure><img src="assets/shots/app-minicinema.webp" alt="MiniCinema playing Big Buck Bunny (Blender Foundation, CC BY)" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Music Player and Video Player</h3><p>Two simpler players.</p><figure><img src="assets/img/music-player.png" alt="Music Player in the list of the apps" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Ebook Reader and PDF Reader</h3><p>Books and documents from the card.</p><figure><img src="assets/shots/app-pdf.webp" alt="PDF Reader" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>File Explorer</h3><p>Copies, moves and deletes files on the card.</p><figure><img src="assets/shots/app-file-explorer.webp" alt="File Explorer with two panes side by side" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Gallery</h3><p>Your screenshots.</p><figure><img src="assets/shots/li-gallery.webp" alt="Gallery in the list of the apps" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Ebook Reader and PDF Reader</h3><p>Books and documents from the card.</p><figure><img src="assets/shots/app-pdf.webp" alt="PDF Reader with the cover of Alice in Wonderland" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>File Explorer</h3><p>Copies, moves and deletes files on the card.</p><figure><img src="assets/shots/app-file-explorer.webp" alt="File Explorer with two folders marked" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Gallery</h3><p>Your screenshots, one by one or as a slideshow.</p><figure><img src="assets/shots/app-gallery.webp" alt="Gallery with nine screenshots" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Clock</h3><p>Sets the date and time.</p><figure><img src="assets/shots/app-clock.webp" alt="Clock" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Mixtape <span class="ro">RedOnion</span></h3><p>Community ports and apps.</p><figure><img src="assets/img/mixtape.png" alt="Mixtape" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Button Lab <span class="ro">RedOnion</span></h3><p>A test for every button.</p><figure><img src="assets/img/button-lab.png" alt="Button Lab with seven of the fifteen buttons tested" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>240p Test Suite</h3><p>Patterns to check the screen.</p><figure><img src="assets/img/240p-test-suite.png" alt="240p Test Suite" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>AdvanceMENU</h3><p>Another menu, with animated previews of the games.</p><figure><img src="assets/shots/li-advmenu.webp" alt="AdvanceMENU in the list of the apps" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Button Lab <span class="ro">RedOnion</span></h3><p>A test for every button.</p><figure><img src="assets/shots/app-button-lab.webp" alt="Button Lab with seven of the fifteen buttons tested" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Screen Lab <span class="ro">RedOnion</span> <span class="soon">Coming in 4.6.2</span></h3><p>Test pictures for the screen: colours, sharpness, stuck pixels, scrolling and button delay.</p><figure><img src="assets/shots/app-screen-lab.webp" alt="Screen Lab with its eight tests" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Terminal</h3><p>A command line, for developers.</p><figure><img src="assets/shots/app-terminal.webp" alt="Terminal" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Favorites Editor <span class="ro">RedOnion</span></h3><p>Edits the favourites from a computer. In the PC Tools folder of the card.</p><figure><img src="assets/img/favorites-editor.png" alt="Favorites Editor in the browser of a computer" width="640" height="480" loading="lazy"></figure></li>
     </ul>
@@ -259,6 +260,7 @@
       <li><h3>Hotspot and WPS</h3><p>The console as an access point, or connected with the button of the router.</p><figure><img src="assets/shots/net-hotspot.webp" alt="Tweaks page with Wi-Fi hotspot and WPS" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Pause while playing</h3><p>File services stop during a game and start again after it.</p><figure><img src="assets/shots/net-pause.webp" alt="Tweaks page with Pause services in game" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Saved networks <span class="ro">RedOnion</span></h3><p>Known networks are remembered.</p><figure><img src="assets/img/wifi-networks.png" alt="Wi-Fi settings with the networks in reach, names covered" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Wi-Fi Tester <span class="ro">RedOnion</span> <span class="soon">Coming in 4.6.2</span></h3><p>Signal, response times and download speed of your connection.</p><figure><img src="assets/shots/app-wifi-tester.webp" alt="Wi-Fi Tester with the signal and the response times" width="640" height="480" loading="lazy"></figure></li>
     </ul>
     <p class="fold-nav"><a href="#apps">&#8249; Apps</a><a href="#family">Kids, guests and play time &#8250;</a></p>
   </section>
@@ -286,14 +288,14 @@
     <p class="fold-intro">Tools to see how the battery is doing and to adjust picture and sound.</p>
     <ul class="items">
       <li><h3>Battery Monitor</h3><p>A graph of the charge over the last hours.</p><figure><img src="assets/shots/app-battery.webp" alt="Battery Monitor with the charge of the last hours" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Live readings <span class="ro">RedOnion</span></h3><p>Voltage and power, on the Mini+ and Mini Flip.</p><figure><img src="assets/img/battery-monitor-pmic.png" alt="Battery Monitor with live power readings" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Live readings <span class="ro">RedOnion</span></h3><p>Voltage and power, on the Mini+ and Mini Flip.</p><figure><img src="assets/shots/app-battery-pmic.webp" alt="Battery Monitor with live power readings" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Low battery</h3><p>A warning, then the game is saved and the console turns off.</p><figure><img src="assets/shots/tw-5-2.webp" alt="Tweaks page with the low battery warning" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Sleep timer</h3><p>Sleeps by itself after a few minutes without a key press.</p><figure><img src="assets/shots/set-sleep.webp" alt="Settings with the sleep timer" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Lid <span class="ro">RedOnion</span></h3><p>On the Mini Flip, closing the lid can suspend, turn off or do nothing.</p><figure><img src="assets/img/lid-close.png" alt="Tweaks page on a Mini Flip: closing the lid suspends the console" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Blue light filter</h3><p>Warmer colours, by hand or at set hours.</p><figure><img src="assets/shots/tw-4-0.webp" alt="Tweaks page of the blue light filter" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>DisplayCal <span class="ro">RedOnion</span></h3><p>Colours, warmth and brightness of the screen.</p><figure><img src="assets/img/displaycal.png" alt="DisplayCal with its colour bars" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>AudioTune <span class="ro">RedOnion</span></h3><p>Sound tests and a five-band equalizer.</p><figure><img src="assets/shots/461-09-green-minimal-app-audiotune-eq.webp" alt="AudioTune with its five-band equalizer" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>Less work when idle <span class="ro">RedOnion</span></h3><p>Menus and apps no longer keep the processor busy while nothing moves.</p><figure><img src="assets/img/battery-monitor-graph.png" alt="Battery Monitor, graph of the charge" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>Less work when idle <span class="ro">RedOnion</span></h3><p>Menus and apps no longer keep the processor busy while nothing moves.</p><figure><img src="assets/shots/app-battery-fuchsia.webp" alt="Battery Monitor, graph of the charge" width="640" height="480" loading="lazy"></figure></li>
     </ul>
     <p class="fold-nav"><a href="#family">&#8249; Kids, guests and play time</a><a href="#card">SD card, backup and updates &#8250;</a></p>
   </section>
@@ -309,7 +311,7 @@
       <li><h3>SD Card Doctor <span class="ro">RedOnion</span></h3><p>Diagnostics, speed tests and a file system check.</p><figure><img src="assets/img/sd-card-doctor.png" alt="SD Card Doctor" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Safe settings <span class="ro">RedOnion</span></h3><p>Written so that a power loss leaves the old file or the new one, never an empty one.</p><figure><img src="assets/shots/tw-1.webp" alt="Tweaks page of the Home settings" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Automatic recovery <span class="ro">RedOnion</span></h3><p>The button service and the battery monitor start again after a crash, and the original menu takes over if the new one does not start.</p><figure><img src="assets/shots/set-diag.webp" alt="Tweaks page with logs and checks" width="640" height="480" loading="lazy"></figure></li>
-      <li><h3>One place for your data</h3><p>Saves, states, lists and the settings of each emulator are in the <code>Saves</code> folder.</p><figure><img src="assets/img/saves-folder.png" alt="File Explorer in the Saves folder of the card" width="640" height="480" loading="lazy"></figure></li>
+      <li><h3>One place for your data</h3><p>Saves, states, lists and the settings of each emulator are in the <code>Saves</code> folder.</p><figure><img src="assets/shots/app-saves-folder.webp" alt="File Explorer in the Saves folder of the card" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Bug fixes <span class="ro">RedOnion</span></h3><p>461 since RedOnion started from Onion 4.4.0 beta. <a href="index.html#fixes">See the fixes</a></p><figure><img src="assets/img/bug-fixes.png" alt="The list of the bug fixes on this site" width="640" height="480" loading="lazy"></figure></li>
       <li><h3>Tests <span class="ro">RedOnion</span></h3><p>3,077 automated tests before every release, and trials on real consoles.</p><figure><img src="assets/img/unit-tests.png" alt="Some of the automated tests, all passed" width="640" height="480" loading="lazy"></figure></li>
     </ul>

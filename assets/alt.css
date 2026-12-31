@@ -524,7 +524,7 @@ dialog.zoom button:hover { border-color: #ece9ee; }
 .items li { display: flex; flex-direction: column; }
 .items figure { position: relative; margin: 14px 0 0; }
 .items p + figure { margin-top: auto; padding-top: 14px; }
-.items figure img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.items figure img, .items figure video { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
 .ro { display: inline-block; margin-left: 4px; padding: 1px 7px; border: 1px solid var(--accent-hi); border-radius: 9px; color: var(--accent-hi); font-size: 12px; font-weight: 600; line-height: 1.4; vertical-align: 2px; }
 .keys { margin-bottom: 22px; }
 .keys h3 { margin: 20px 0 10px; font-size: 18px; }
