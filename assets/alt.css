@@ -92,7 +92,7 @@ body { background: var(--bg) radial-gradient(ellipse 900px 600px at 22% 60px, va
 }
 .ota svg { width: 28px; height: 28px; flex: none; fill: none; stroke: var(--accent-hi); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .ota b { display: block; }
-.ota span { color: var(--dim); font-size: 14px; }
+.ota span { display: block; color: var(--dim); font-size: 14px; line-height: 1.4; }
 .ota .btn.small { margin-left: auto; padding: 6px 12px; font-size: 14px; border-color: var(--accent); color: var(--accent-hi); background: transparent; white-space: nowrap; }
 
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; }
