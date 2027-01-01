@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"cyan"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20261231c">
+<link rel="stylesheet" href="assets/alt.css?v=20270101a">
 <link rel="stylesheet" href="assets/home.css?v=20261231a">
 </head>
 <body>
@@ -31,7 +31,6 @@
     <nav>
       <ul>
         <li><a href="index.html#download">Download</a></li>
-        <li><a href="index.html#downloads">Channels</a></li>
         <li><a href="features.html">Features</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a class="nav-new" href="compare.html">Compare<span class="new-tag">New</span></a></li>
@@ -55,15 +54,15 @@
           <span class="mark" aria-hidden="true"></span>
           <div>
             <h1><span>Red</span>Onion</h1>
-            <p class="tagline">Custom firmware for the Miyoo Mini family.</p>
+            <p class="tagline">Custom firmware for the Miyoo Mini family, based on Onion.</p>
           </div>
         </div>
         <hr class="rule">
-        <p class="lead">Custom firmware based on Onion. It keeps Onion's menus, themes, emulators and folder layout, and adds fixes, performance improvements and new features developed and tested on real hardware.</p>
+        <p class="lead">If you know Onion, you will feel at home: same menus, same folders, same emulators. RedOnion speeds things up, adds new features and lets you choose how everything looks. Every release is tested on real consoles first.</p>
         <p class="accent-note"><span class="sw"></span>Today's accent colour: <span class="accent-name">Red</span>. RedOnion has 15, chosen in Tweaks.</p>
         <div class="proof">
           <a href="#fixes"><b>461</b>bug fixes since Onion 4.4.0 beta</a>
-          <a href="features.html#card"><b>3,077</b>automated tests before every release</a>
+          <a href="features.html#card"><b>3,077</b>automated tests for every release</a>
         </div>
       </div>
 
@@ -71,7 +70,7 @@
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Supported devices</h2>
         <ul class="devices-list fill">
           <li><img class="dev-img" src="assets/img/new-plus.webp?v=20261231a" alt="Miyoo Mini+" width="220" height="230"><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
-          <li><img class="dev-img" src="assets/img/new-flip.webp?v=20270101a" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Clamshell model.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-flip.webp?v=20270101a" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Folding model, with Wi-Fi.</span></div></li>
           <li><img class="dev-img" src="assets/img/new-v4.webp?v=20270101a" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
           <li><img class="dev-img" src="assets/img/new-mini.webp?v=20270101a" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
         </ul>
@@ -92,19 +91,19 @@
         </a>
         <div class="ota">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>
-          <div><b>OTA updates</b><span>Already on RedOnion? Update over Wi&#8209;Fi from the OTA application.</span></div>
+          <div><b>OTA updates</b><span>Already on RedOnion? Update from the console, over Wi&#8209;Fi.</span></div>
           <a class="btn small" href="install.html">How it works</a>
         </div>
       </div>
 
       <div class="panel">
-        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>If you know Onion</h2>
+        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Next to Onion</h2>
         <div class="mini" role="img" aria-label="Main menu after the Miyoo logo: RedOnion 1.55 seconds, Onion 9.73 seconds"><div class="mu r"><div class="dev"><img src="assets/img/console-plus.webp?v=20261231a" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-red-menu.webp"></div></div><p><span>RedOnion</span><b>0.0 s</b></p></div><div class="mu o"><div class="dev"><img src="assets/img/console-plus.webp?v=20261231a" alt=""><div class="scr"><img src="assets/shots/vs-boot-miyoo.webp" alt="" data-end="assets/shots/vs-onion-menu.webp"></div></div><p><span>Onion</span><b>0.0 s</b></p></div></div>
-        <p class="fb">After the Miyoo logo, in real time. <span>RedOnion 4.6.2 Tester 7 with Fast boot, an option. Onion 4.3.1-1.</span></p>
-        <div class="trio"><div><b>61&times;</b>faster first list<small>61.8&nbsp;s, now&nbsp;1.01&nbsp;s</small></div><div><b>19&times;</b>smaller update<small>412&nbsp;MB, last&nbsp;22&nbsp;MB</small></div><div><b>8&times;</b>faster search<small>3.4&nbsp;s, now&nbsp;0.4&nbsp;s</small></div></div>
-        <p class="fb on">Measured with 4.6.2 Tester 7, <b>now in testing</b>, and not with the stable release above.</p>
-        <a class="go" href="compare.html">See the other 24, side by side</a>
-        <p class="ko-team"><b>Made by people who love Onion and the Miyoo Mini.</b> Faster, more reliable and with more features, in the style of Onion.</p>
+        <p class="fb">From the Miyoo logo to the menu, in real time.</p>
+        <div class="trio"><div><b>61&times;</b>faster first list<small>61.8&nbsp;s, now&nbsp;1.01&nbsp;s</small></div><div><b>19&times;</b>smaller update<small>412&nbsp;MB, now&nbsp;22&nbsp;MB</small></div><div><b>8&times;</b>faster search<small>3.4&nbsp;s, now&nbsp;0.4&nbsp;s</small></div></div>
+        <p class="fb on">Onion 4.3.1-1 and RedOnion 4.6.2 Tester 7, <b>now in testing</b>, with the optional Fast boot. Not the stable release above.</p>
+        <a class="go" href="compare.html">See all the comparisons</a>
+        <p class="ko-team"><b>Made by people who love Onion and the Miyoo Mini.</b></p>
       </div>
     </div>
   </div>
