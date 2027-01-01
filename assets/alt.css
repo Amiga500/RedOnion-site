@@ -804,3 +804,18 @@ dialog.search::backdrop { background: rgba(8, 7, 10, 0.72); }
 .panel.wide#trouble { margin-top: 16px; } #trouble li + li { margin-top: 10px; }
 .vs .top5 { margin: 14px 0 0; }
 .foot-col a { padding: 2px 0; }
+
+/* Install: the four ways in, at the top */
+.jump { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
+.jump a { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--dim); font-size: 14px; }
+.jump b { color: var(--accent-hi); font-size: 16px; }
+.jump a:hover { border-color: var(--accent-hi); text-decoration: none; }
+@media (max-width: 800px) { .jump { grid-template-columns: 1fr 1fr; } }
+
+/* The four consoles: large with a click anywhere on their card */
+.devices-list li { cursor: zoom-in; transition: border-color .15s; }
+.devices-list .dev-img { transition: transform .2s; }
+@media (hover: hover) { .devices-list li:hover { border-color: var(--accent-hi); } .devices-list li:hover .dev-img { transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .devices-list .dev-img { transition: none; } }
+dialog.zoom.dev img { width: auto; max-width: 78vw; height: auto; max-height: 84vh; max-height: 84dvh; aspect-ratio: auto; border-radius: 0; filter: drop-shadow(0 18px 40px rgba(0,0,0,.6)); }
+@media (max-width: 700px) { dialog.zoom.dev img { max-width: 88vw; max-height: 74vh; max-height: 74dvh; } }

@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"cyan"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20270101a">
+<link rel="stylesheet" href="assets/alt.css?v=20270101c">
 </head>
 <body>
 
@@ -55,6 +55,13 @@
 <main class="wrap page-alt">
   <p class="lead">For the Miyoo Mini, Mini v4, Mini+ and Mini Flip. Games, saves, BIOS files and themes from Onion still work.</p>
 
+  <nav class="jump" aria-label="On this page">
+    <a href="#switch"><b>I have Onion</b><span>Or I update by hand</span></a>
+    <a href="#new"><b>I have a new card</b><span>Or I start again</span></a>
+    <a href="#updates"><b>I have RedOnion</b><span>Update over Wi-Fi</span></a>
+    <a href="#trouble"><b>Something is wrong</b><span>The most common cases</span></a>
+  </nav>
+
   <div class="notice"><b>Important:</b> always back up your SD card before installing or updating.</div>
 
   <div class="panel wide">
@@ -80,7 +87,7 @@
         <p class="panel-foot">This is also how to update a model without Wi-Fi.</p>
       </div>
 
-      <div class="panel">
+      <div class="panel" id="new">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6zM14 2v6h6"/></svg>New SD card or clean install</h2>
         <ol class="steps">
           <li><b>Back up your SD card</b><span>At least the <code>Roms</code>, <code>Saves</code>, <code>BIOS</code> and <code>Screenshots</code> folders, and the themes you added in <code>Themes</code>.</span></li>
@@ -92,38 +99,29 @@
     </div>
 
     <div class="col">
-      <div class="panel">
+      <div class="panel" id="updates">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18 3v4h-4M6 21v-4h4"/></svg>Updates</h2>
-        <p class="dim">On the Mini+ and Mini Flip, later versions are installed through the OTA application, over Wi-Fi. On the other models, or without Wi-Fi, copy the new release onto the card as described in <a href="#switch">Switching from Onion</a>. The <b>stable</b> channel receives tested releases; the <b>beta</b> channel receives public betas first.</p>
+        <p class="dim">On the Mini+ and Mini Flip, later versions are installed through the OTA Update app, over Wi-Fi. On the other models, or without Wi-Fi, copy the new release onto the card as described in <a href="#switch">Switching from Onion</a>. The <b>stable</b> channel receives tested releases; the <b>beta</b> channel receives public betas first.</p>
       </div>
 
       <div class="panel" id="testers">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6l-5 10a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V2"/></svg>Testers channel</h2>
         <p class="dim">Test builds come before a beta or stable release. They can contain bugs, so use them only if you want to help with testing and report what you find.</p>
         <p class="dim"><b>Any model:</b> download the ZIP from <a href="https://github.com/Amiga500/RedOnion-testers/releases">RedOnion-testers</a> (the file whose name starts with <code>RedOnion-v</code>). Back up your card, then follow <b>steps 3 and 4</b> of <a href="#switch">Switching from Onion or updating by hand</a>, on this page.</p>
-        <p class="dim"><b>Mini+ and Mini Flip, over Wi-Fi:</b> the OTA application only offers stable and beta. An empty file named <code>.otaTesters</code> adds the testers channel to its list:</p>
+        <p class="dim"><b>Mini+ and Mini Flip, over Wi-Fi:</b> the OTA Update app only offers stable and beta. An empty file named <code>.otaTesters</code> adds the testers channel to its list:</p>
         <ol class="steps">
           <li><b>Open the SD card on a computer</b><span>Turn the device off and put the SD card in a computer.</span></li>
           <li><b>Find the config folder</b><span>Open <code>.tmp_update</code>, then <code>config</code>. The folder starts with a dot, so it may be hidden: show hidden files in your file manager.</span></li>
-          <li><b>Create the file</b><span>An empty file named <code>.otaTesters</code>, with no extension: <code>.tmp_update/config/.otaTesters</code>. It only adds the testers channel to the OTA application.</span></li>
-          <li><b>Choose the channel</b><span>Put the card back, turn the device on and open the OTA application: the channel list now includes <b>testers</b>.</span></li>
+          <li><b>Create the file</b><span>An empty file named <code>.otaTesters</code>, with no extension: <code>.tmp_update/config/.otaTesters</code>. It only adds the testers channel to the OTA Update app.</span></li>
+          <li><b>Choose the channel</b><span>Put the card back, turn the device on and open the OTA Update app: the channel list now includes <b>testers</b>.</span></li>
         </ol>
-        <p class="panel-foot">To leave the testers channel, choose stable or beta in the OTA application, then delete the file.</p>
+        <p class="panel-foot">To leave the testers channel, choose stable or beta in the OTA Update app, then delete the file.</p>
         <p class="panel-foot">Testing? Join the <a href="https://discord.gg/tMHGJr4bqA">RedOnion testers chat on Discord</a> to report what you find and follow the next builds.</p>
       </div>
 
       <div class="panel">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-2 0-1.4 1-2 2.2-2H18a3 3 0 0 0 3-3c0-6-4-11-9-11z"/></svg>Themes</h2>
         <p class="dim">Themes already on your card stay when you update. New themes will be listed on the <a href="themes.html">themes page</a> as they are added.</p>
-      </div>
-
-      <div class="panel">
-        <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18v.5"/></svg>Disclaimer</h2>
-        <ul class="dim plain">
-          <li>RedOnion is provided "as is", without warranty, as stated in sections 15 and 16 of the GPL-3.0 licence. The authors and contributors are not responsible for damage to devices, SD cards, batteries or data.</li>
-          <li>Overclocking, undervolting and similar settings run the hardware outside its default limits and may cause instability, data corruption, overheating, faster battery wear or permanent damage. They are used at your own risk.</li>
-          <li>No games or BIOS files are included. Users are responsible for the content on their devices and for complying with local laws.</li>
-        </ul>
       </div>
     </div>
   </div>
@@ -137,6 +135,15 @@
       <li><b>A game leaves a black screen at every start:</b> hold POWER for about 10 seconds until the console turns off. At the next start the menu opens instead of the game.</li>
       <li><b>Something is wrong after an update:</b> back up the card, copy the release again, hold MENU while it starts and choose Reinstall. It resets the settings and removes the apps and emulators you added.</li>
       <li><b>None of these helped:</b> <a href="https://github.com/Amiga500/Onion/issues/new">open an issue</a> or ask on <a href="https://www.reddit.com/r/RedOnionOfficial/">Reddit</a>, with the console model, the RedOnion version, the brand of the card and what you see on the screen.</li>
+    </ul>
+  </div>
+
+  <div class="panel wide">
+    <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18v.5"/></svg>Disclaimer</h2>
+    <ul class="dim plain">
+      <li>RedOnion is provided "as is", without warranty, as stated in sections 15 and 16 of the GPL-3.0 licence. The authors and contributors are not responsible for damage to devices, SD cards, batteries or data.</li>
+      <li>Overclocking, undervolting and similar settings run the hardware outside its default limits and may cause instability, data corruption, overheating, faster battery wear or permanent damage. They are used at your own risk.</li>
+      <li>No games or BIOS files are included. Users are responsible for the content on their devices and for complying with local laws.</li>
     </ul>
   </div>
 

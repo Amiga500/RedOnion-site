@@ -7,9 +7,11 @@
   var d = document.createElement("dialog");
   if (!d.showModal) return;
   var IMAGES = ".nextrel img, .shots img, .items img, .gal img";
-  var at = 0, x0 = null;
+  var DEVICES = ".devices-list .dev-img"; // the consoles: among themselves, with a larger file
+  var at = 0, x0 = null, devices = false;
   function pictures() {
     var had = {};
+    if (devices) return Array.prototype.slice.call(document.querySelectorAll(DEVICES));
     // each picture once, and in Features those of the open folder, in the Gallery those shown
     return Array.prototype.slice.call(document.querySelectorAll(IMAGES)).filter(function (img) {
       return had[img.src] || img.closest("[hidden]") || !img.getClientRects().length ? false : (had[img.src] = true);
@@ -34,21 +36,26 @@
     var fresh = document.createElement("img");
     fresh.decoding = "sync";
     fresh.alt = all[at].alt;
-    fresh.src = all[at].src;
+    fresh.src = all[at].getAttribute("data-big") || all[at].src;
     big.replaceWith(fresh);
     big = fresh;
-    text.textContent = all[at].alt + " (" + (at + 1) + " of " + all.length + ")";
+    text.textContent = devices ? all[at].alt + ". " + all[at].parentNode.querySelector("span").textContent
+      : all[at].alt + " (" + (at + 1) + " of " + all.length + ")";
   }
-  Array.prototype.forEach.call(document.querySelectorAll(IMAGES), function (img) {
+  Array.prototype.forEach.call(document.querySelectorAll(IMAGES + ", " + DEVICES), function (img) {
+    var device = img.matches(DEVICES);
     img.tabIndex = 0;
     img.setAttribute("role", "button");
     img.setAttribute("aria-label", "Enlarge: " + img.alt);
     img.classList.add("zoomable");
     function open() {
+      devices = device;
+      d.classList.toggle("dev", device);
+      d.setAttribute("aria-label", device ? "Console" : "Screenshot");
       show(pictures().map(function (p) { return p.src; }).indexOf(img.src));
       d.showModal();
     }
-    img.addEventListener("click", open);
+    (device ? img.closest("li") : img).addEventListener("click", open);
     img.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
     });

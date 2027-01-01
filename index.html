@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"cyan"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20270101a">
+<link rel="stylesheet" href="assets/alt.css?v=20270101c">
 <link rel="stylesheet" href="assets/home.css?v=20261231a">
 </head>
 <body>
@@ -69,10 +69,10 @@
       <div class="panel">
         <h2 class="label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Supported devices</h2>
         <ul class="devices-list fill">
-          <li><img class="dev-img" src="assets/img/new-plus.webp?v=20261231a" alt="Miyoo Mini+" width="220" height="230"><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
-          <li><img class="dev-img" src="assets/img/new-flip.webp?v=20270101a" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Folding model, with Wi-Fi.</span></div></li>
-          <li><img class="dev-img" src="assets/img/new-v4.webp?v=20270101a" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
-          <li><img class="dev-img" src="assets/img/new-mini.webp?v=20270101a" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-plus.webp?v=20261231a" data-big="assets/img/big-plus.webp?v=20270101a" alt="Miyoo Mini+" width="220" height="230"><div><b>Miyoo Mini+</b><span>Wi-Fi and a larger battery.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-flip.webp?v=20270101a" data-big="assets/img/big-flip.webp?v=20270101a" alt="Miyoo Mini Flip" width="220" height="230"><div><b>Miyoo Mini Flip</b><span>Folding model, with Wi-Fi.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-v4.webp?v=20270101b" data-big="assets/img/big-v4.webp?v=20270101a" alt="Miyoo Mini v4" width="220" height="230"><div><b>Miyoo Mini v4</b><span>Higher-resolution screen.</span></div></li>
+          <li><img class="dev-img" src="assets/img/new-mini.webp?v=20270101b" data-big="assets/img/big-mini.webp?v=20270101a" alt="Miyoo Mini" width="220" height="230"><div><b>Miyoo Mini</b><span>Original model, v2 and v3.</span></div></li>
         </ul>
         <p class="panel-foot">Games, saves, BIOS files and themes from Onion work as they are.</p>
       </div>
@@ -119,7 +119,7 @@
   <section id="downloads">
     <div class="wrap">
       <h2>Other channels</h2>
-      <p class="sub">Public betas and test builds come before the stable release. The OTA application installs them over Wi-Fi.</p>
+      <p class="sub">Public betas and test builds come before the stable release. The OTA Update app installs them over Wi-Fi.</p>
       <div class="cards two">
         <div class="card channel">
           <span class="tag beta">Beta</span>
@@ -147,7 +147,7 @@
         <div><b id="total-testers">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-testers/releases">Test build</a> downloads</span></div>
         <div><b id="total-cores">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-cores/releases">Core package</a> downloads</span></div>
       </div>
-      <p class="fine">Counts from GitHub, including updates installed through the OTA application.</p>
+      <p class="fine">Counts from GitHub, including updates installed through the OTA Update app.</p>
     </div>
   </section>
 
@@ -417,7 +417,7 @@
 <script src="assets/site.js?v=20261231a"></script>
 <script src="assets/fold.js?v=20261229a"></script>
 <script src="assets/shots.js?v=20261226d"></script>
-<script src="assets/zoom.js?v=20261226c"></script>
+<script src="assets/zoom.js?v=20270101a"></script>
 <script data-goatcounter="https://redonion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="assets/search.js?v=20261231a"></script>
 <script src="assets/theme.js?v=20261224a"></script>
