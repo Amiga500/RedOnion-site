@@ -107,41 +107,78 @@
     set(prefix + "-date", "See the GitHub releases page for the current version.");
   }
 
-  // A beta or test build published before the current stable release is
-  // older than it: its card says so and its button goes to the stable one.
-  function olderThanStable(prefix, release, stable) {
-    if (!release || !stable) return;
-    if (new Date(release.published_at) >= new Date(stable.published_at)) return;
-    var el = document.getElementById(prefix + "-older");
-    if (!el) return;
-    el.textContent = "Older than the current stable release.";
-    el.hidden = false;
-    set(prefix + "-link", "Get stable " + version(stable));
-    link(prefix + "-link", "#download");
+  // 4.6.2-tester7 -> Tester 7, 4.7.0-beta1 -> 4.7.0 Beta 1, 4.6.1 -> 4.6.1
+  function shortName(v) {
+    var m = /^(.*)-(tester|beta|b)(\d+)$/.exec(v);
+    return !m ? v : m[2] === "tester" ? "Tester " + m[3] : m[1] + " Beta " + m[3];
+  }
+
+  // The card of a channel: the full package, and the smallest of its small
+  // updates with the version it starts from. That one goes to the guide:
+  // the console chooses the file for the version it has.
+  function files(prefix, release) {
+    var zip = zipAsset(release), box = document.getElementById(prefix + "-small");
+    if (zip) set(prefix + "-size", (zip.size / 1048576).toFixed(0) + " MB");
+    if (!box) return;
+    var small = release.assets.map(function (a) {
+      var m = /^RedOnion-update-(.+?)-\d{8}-to-/.exec(a.name);
+      return m && { from: shortName(m[1]), mb: (a.size / 1048576).toFixed(0) };
+    }).filter(Boolean).sort(function (a, b) { return a.mb - b.mb; });
+    if (!small.length) return;
+    set(prefix + "-small-size", small[0].mb + " MB");
+    set(prefix + "-small-from", "from " + small[0].from + ", over Wi-Fi");
+    if (small.length > 1) box.title = small.map(function (x) { return "From " + x.from + ": " + x.mb + " MB"; }).join("\n");
+    box.hidden = false;
+  }
+
+  // Beta and test build: the newest versions have a card, the first one in
+  // the accent. One published before the stable release, or a test build
+  // before the beta, is a line below; with none left, the stable release.
+  function channels(stable, beta, tester) {
+    function before(a, b) { return a && b && new Date(a.published_at) < new Date(b.published_at); }
+    var box = document.getElementById("channels");
+    if (!box) return;
+    var old = {
+      beta: !beta ? "none" : before(beta, stable) ? "older than the stable " + version(stable) : "",
+      testers: !tester ? "none" : before(tester, stable) ? "older than the stable " + version(stable) : ""
+    };
+    if (!old.testers && !old.beta && before(tester, beta)) old.testers = "older than the beta";
+    var shown = 0;
+    [["beta", beta], ["testers", tester]].forEach(function (x) {
+      var card = document.getElementById(x[0] + "-card"), line = document.getElementById(x[0] + "-old");
+      card.hidden = !!old[x[0]];
+      card.classList.toggle("sel", !card.hidden && shown === 0);
+      if (!card.hidden) { shown++; return; }
+      if (!x[1]) return;
+      line.querySelector("b").textContent = version(x[1]);
+      line.querySelector("b + span").textContent = old[x[0]];
+      line.querySelector("a:last-child").href = x[1].html_url;
+    });
+    box.hidden = !shown;
+    box.classList.toggle("one", shown === 1);
+    document.getElementById("no-test").hidden = shown > 0;
+    document.getElementById("beta-old").hidden = !shown || !beta || !old.beta;
+    document.getElementById("testers-old").hidden = !shown || !tester || !old.testers;
   }
 
   // Stable: the newest normal release. Beta: the newest pre-release.
-  var mainList = releases(MAIN);
-  var stableRelease = mainList.then(function (list) {
-    return list.filter(function (r) { return !r.prerelease; })[0];
-  });
+  var mainList = releases(MAIN), testersList = releases(TESTERS);
 
   mainList.then(function (list) {
     var stable = list.filter(function (r) { return !r.prerelease; })[0];
     var beta = list.filter(function (r) { return r.prerelease; })[0];
     if (stable) fill("stable", stable);
-    if (beta) fill("beta", beta);
-    olderThanStable("beta", beta, stable);
+    if (beta) { fill("beta", beta); files("beta", beta); }
     set("total-main", number(total(list)));
+    testersList.catch(function () { return []; }).then(function (testers) { channels(stable, beta, testers[0]); });
   }).catch(function () {
     unavailable("stable");
     unavailable("beta");
   });
 
-  releases(TESTERS).then(function (list) {
-    if (list[0]) fill("testers", list[0]);
+  testersList.then(function (list) {
+    if (list[0]) { fill("testers", list[0]); files("testers", list[0]); }
     set("total-testers", number(total(list)));
-    stableRelease.then(function (stable) { olderThanStable("testers", list[0], stable); }, function () {});
   }).catch(function () { unavailable("testers"); });
 
   releases(CORES).then(function (list) {

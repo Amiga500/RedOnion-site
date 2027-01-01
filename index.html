@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/img/favicon.png">
 <script>(function(){var A=["red","blue","purple","teal","pink","orange","green","gold","graphite","coral","brown","olive","cyan","navy","fuchsia"];var n=null;try{n=sessionStorage.getItem("accent")}catch(e){}if(A.indexOf(n)<0){var t=new Date(),k=t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate();n={20261225:"blue",20261226:"orange",20261227:"purple",20261230:"blue",20261231:"cyan",20270101:"orange"}[k]||A.filter(function(c){return c!=="graphite"})[Math.floor(Date.now()/864e5)%(A.length-1)]}if(n!=="red")document.documentElement.setAttribute("data-accent",n);try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}})()</script>
 <link rel="stylesheet" href="assets/style.css?v=20261229a">
-<link rel="stylesheet" href="assets/alt.css?v=20270101d">
+<link rel="stylesheet" href="assets/alt.css?v=20270101e">
 <link rel="stylesheet" href="assets/home.css?v=20261231a">
 </head>
 <body>
@@ -118,28 +118,41 @@
     <div class="wrap">
       <h2>Other channels</h2>
       <p class="sub">Public betas and test builds come before the stable release. The OTA Update app installs them over Wi-Fi.</p>
-      <div class="cards two">
-        <div class="card channel">
-          <span class="tag beta">Beta</span>
-          <h3 id="beta-version">Public beta</h3>
-          <p><span id="beta-date">New features before the stable release.</span><br><span class="count" id="beta-count">&nbsp;</span></p>
-          <p id="beta-note">Public betas, for users who want new features first and can report problems.</p>
-          <p class="older" id="beta-older" hidden></p>
-          <a class="btn" id="beta-link" href="https://github.com/Amiga500/Onion/releases">Download</a>
-          <a class="relnotes" id="beta-notes" href="https://github.com/Amiga500/Onion/releases">Release notes</a>
+      <div class="chs" id="channels">
+        <div class="ch sel" id="beta-card">
+          <div class="ch-i">
+            <p class="ch-t">Beta</p>
+            <h3 id="beta-version">Public beta</h3>
+            <p><span id="beta-date">&nbsp;</span> <span class="count" id="beta-count"></span></p>
+            <p>New features before the stable release, for everyone who can report problems.</p>
+          </div>
+          <div class="ch-d">
+            <div class="ch-z">
+              <a id="beta-link" href="https://github.com/Amiga500/Onion/releases"><span>Full package</span><strong id="beta-size">ZIP</strong><i>new card or any version</i></a>
+              <a id="beta-small" href="install.html#updates" hidden><span>Small update</span><strong id="beta-small-size"></strong><i id="beta-small-from"></i></a>
+            </div>
+            <a class="relnotes" id="beta-notes" href="https://github.com/Amiga500/Onion/releases">Release notes</a>
+          </div>
         </div>
-        <div class="card channel">
-          <span class="tag testers">Testers</span>
-          <h3 id="testers-version">Test builds</h3>
-          <p><span id="testers-date">Early builds for testing.</span><br><span class="count" id="testers-count">&nbsp;</span></p>
-          <p>Early builds that may contain bugs. <span class="pc-line"><a href="install.html#testers">How to enable the testers channel</a>.</span> <span class="pc-line">Testers are welcome in the <a href="https://discord.gg/tMHGJr4bqA">testers chat on Discord</a>.</span></p>
-          <p class="older" id="testers-older" hidden></p>
-          <a class="btn" id="testers-link" href="https://github.com/Amiga500/RedOnion-testers/releases">Download</a>
-          <a class="relnotes" id="testers-notes" href="https://github.com/Amiga500/RedOnion-testers/releases">Release notes</a>
+        <div class="ch" id="testers-card">
+          <div class="ch-i">
+            <p class="ch-t">Testers</p>
+            <h3 id="testers-version">Test builds</h3>
+            <p><span id="testers-date">&nbsp;</span> <span class="count" id="testers-count"></span></p>
+            <p>Early builds that may contain bugs. <a href="install.html#testers">How to enable the testers channel</a>. Testers are welcome in the <a href="https://discord.gg/tMHGJr4bqA">testers chat on Discord</a>.</p>
+          </div>
+          <div class="ch-d">
+            <div class="ch-z">
+              <a id="testers-link" href="https://github.com/Amiga500/RedOnion-testers/releases"><span>Full package</span><strong id="testers-size">ZIP</strong><i>new card or any version</i></a>
+              <a id="testers-small" href="install.html#testers" hidden><span>Small update</span><strong id="testers-small-size"></strong><i id="testers-small-from"></i></a>
+            </div>
+            <a class="relnotes" id="testers-notes" href="https://github.com/Amiga500/RedOnion-testers/releases">Release notes</a>
+          </div>
         </div>
       </div>
-
-
+      <p class="ch-old" id="beta-old" hidden><span class="ch-tag">Beta</span> <b></b> <span></span> <a href="https://github.com/Amiga500/Onion/releases">Release notes</a></p>
+      <p class="ch-old" id="testers-old" hidden><span class="ch-tag">Testers</span> <b></b> <span></span> <a href="install.html#testers">How to become a tester</a> <a href="https://github.com/Amiga500/RedOnion-testers/releases">Release notes</a></p>
+      <p class="ch-old" id="no-test" hidden><span>No test version right now: the stable release is the newest.</span> <a href="#download">Get the stable release</a></p>
       <div class="stats three">
         <div><b id="total-main">&ndash;</b><span><a href="https://github.com/Amiga500/Onion/releases">RedOnion</a> downloads</span></div>
         <div><b id="total-testers">&ndash;</b><span><a href="https://github.com/Amiga500/RedOnion-testers/releases">Test build</a> downloads</span></div>
@@ -413,7 +426,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261231a"></script>
+<script src="assets/site.js?v=20270101a"></script>
 <script src="assets/fold.js?v=20261229a"></script>
 <script src="assets/shots.js?v=20261226d"></script>
 <script src="assets/zoom.js?v=20270101a"></script>
