@@ -12,7 +12,7 @@
   // page, group, what to read, where its title is
   var SOURCES = [
     { page: "features.html", group: "Features", items: ".fold .items > li", title: "h3" },
-    { page: "index.html", group: "Coming in 4.6.2", items: "#next .card", title: "h3, figcaption b" },
+    { page: "index.html", group: "Coming in 4.7.0", items: "#next .card", title: "h3, figcaption b" },
     { page: "compare.html", group: "Compared with Onion", items: "main .how > div, main .upd, main .top5", title: "dt, h2, h3" },
     { page: "faq.html", group: "Questions", items: ".faq h3" },
     { page: "install.html", group: "Installation", items: "main .panel", title: "h2" },
