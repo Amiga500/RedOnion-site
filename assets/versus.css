@@ -88,5 +88,6 @@ main.vs h2 + p { color: var(--dim); margin: 0 0 18px; max-width: 68ch; font-size
 main.vs .cmp { --c-onion: inherit; --c-red: inherit; }
 
 /* Compare: the tests are repeated with the stable release. */
-.vs .tests-next { display: flex; align-items: center; justify-content: center; gap: 14px; width: fit-content; max-width: 100%; box-sizing: border-box; margin: 22px auto 26px; padding: 14px 26px; border: 1px solid var(--accent); border-radius: 12px; background: var(--glow); color: var(--text); font-size: 17px; line-height: 1.5; font-weight: 600; text-align: center; }
+.vs .tests-next { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; max-width: 808px; box-sizing: border-box; margin: 22px auto 26px; padding: 14px 26px; border: 1px solid var(--accent); border-radius: 12px; background: var(--glow); color: var(--text); font-size: 17px; line-height: 1.5; font-weight: 600; text-align: center; }
 .vs .tests-next .live-dot { flex: none; background: var(--accent-hi); }
+@media (min-width: 900px) { .vs .tests-next { position: relative; left: -2px; } }
