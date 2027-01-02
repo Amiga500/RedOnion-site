@@ -86,3 +86,7 @@ main.vs h2 + p { color: var(--dim); margin: 0 0 18px; max-width: 68ch; font-size
 @media (max-width: 700px) { .vs .stats.vs3 { grid-template-columns: minmax(0, 1fr); } }
 /* the technical rows, as RedOnion's bars here */
 main.vs .cmp { --c-onion: inherit; --c-red: inherit; }
+
+/* Compare: the tests are repeated with the stable release. */
+.vs .tests-next { display: flex; align-items: center; gap: 14px; max-width: 860px; margin: 18px 0 26px; padding: 14px 20px; border: 1px solid var(--accent); border-left-width: 5px; border-radius: 12px; background: var(--glow); color: var(--text); font-size: 17px; line-height: 1.5; font-weight: 600; }
+.vs .tests-next .live-dot { flex: none; background: var(--accent-hi); }
